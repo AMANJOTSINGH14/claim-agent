@@ -1,0 +1,28 @@
+{
+ "query": {
+  "title": "the little brownie house",
+  "author": null
+ },
+ "retrieved_at": "2026-11-19T12:11:22-0500",
+ "url": "https://openlibrary.org/search.json?title=the+little+brownie+house&fields=key%2Ctitle%2Cauthor_name%2Cfirst_publish_year%2Cedition_count&limit=5",
+ "docs": [
+  {
+   "author_name": [
+    "Enid Blyton"
+   ],
+   "edition_count": 2,
+   "first_publish_year": 2002,
+   "key": "/works/OL1948919W",
+   "title": "The Little Brownie House and Other Stories"
+  },
+  {
+   "author_name": [
+    "Enid Blyton"
+   ],
+   "edition_count": 1,
+   "first_publish_year": 2007,
+   "key": "/works/OL20309354W",
+   "title": "The Little Brownie House"
+  }
+ ]
+}

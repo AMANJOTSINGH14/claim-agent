@@ -1,0 +1,9 @@
+{
+ "query": {
+  "title": "the famous five 6 five on kirrin island again",
+  "author": "enid blyton"
+ },
+ "retrieved_at": "2026-11-19T12:12:00-0500",
+ "url": "https://openlibrary.org/search.json?title=the+famous+five+6+five+on+kirrin+island+again&fields=key%2Ctitle%2Cauthor_name%2Cfirst_publish_year%2Cedition_count&limit=5&author=enid+blyton",
+ "docs": []
+}

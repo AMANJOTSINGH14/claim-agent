@@ -1,0 +1,1014 @@
+{
+ "provenance": {
+  "label": "FIXTURE (recorded provider output)",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "spines-v2",
+  "recorded": "2026-11-19T09:22:53-0500",
+  "source_file": "docs/provider_checks/spines/commons_blyton_shelf/gemini-3.5-flash-lite.json",
+  "image": "commons_blyton_shelf.jpg"
+ },
+ "reading": {
+  "spines": [
+   {
+    "box_2d": [
+     258,
+     25,
+     945,
+     71
+    ],
+    "pose": "upright",
+    "legibility": "legible",
+    "visible_text": "Enid Blyton / THE SMUGGLERS' CAVES / Award",
+    "title_text": "THE SMUGGLERS' CAVES",
+    "author_text": "Enid Blyton",
+    "publisher_text": "Award",
+    "edition_cues": [],
+    "cut_off": false,
+    "confidence": 0.95
+   },
+   {
+    "box_2d": [
+     257,
+     70,
+     948,
+     107
+    ],
+    "pose": "upright",
+    "legibility": "legible",
+    "visible_text": "Enid Blyton / The Secret of CLIFF CASTLE / AWARD",
+    "title_text": "The Secret of CLIFF CASTLE",
+    "author_text": "Enid Blyton",
+    "publisher_text": "AWARD",
+    "edition_cues": [],
+    "cut_off": false,
+    "confidence": 0.95
+   },
+   {
+    "box_2d": [
+     138,
+     32,
+     258,
+     206
+    ],
+    "pose": "horizontal",
+    "legibility": "legible",
+    "visible_text": "Enid Blyton / ADVENTURES OF / THE SIX COUSINS",
+    "title_text": "ADVENTURES OF / THE SIX COUSINS",
+    "author_text": "Enid Blyton",
+    "publisher_text": null,
+    "edition_cues": [],
+    "cut_off": false,
+    "confidence": 0.95
+   },
+   {
+    "box_2d": [
+     256,
+     107,
+     947,
+     144
+    ],
+    "pose": "upright",
+    "legibility": "legible",
+    "visible_text": "Enid Blyton / The Secret of Skytop Hill and other stories / Award",
+    "title_text": "The Secret of Skytop Hill and other stories",
+    "author_text": "Enid Blyton",
+    "publisher_text": "Award",
+    "edition_cues": [],
+    "cut_off": false,
+    "confidence": 0.95
+   },
+   {
+    "box_2d": [
+     251,
+     143,
+     954,
+     182
+    ],
+    "pose": "upright",
+    "legibility": "legible",
+    "visible_text": "Enid Blyton / The Secret of the LOST NECKLACE / AWARD",
+    "title_text": "The Secret of the LOST NECKLACE",
+    "author_text": "Enid Blyton",
+    "publisher_text": "AWARD",
+    "edition_cues": [],
+    "cut_off": false,
+    "confidence": 0.95
+   },
+   {
+    "box_2d": [
+     253,
+     178,
+     954,
+     229
+    ],
+    "pose": "upright",
+    "legibility": "legible",
+    "visible_text": "Enid Blyton / The Wishing Chair Collection / DEAN",
+    "title_text": "The Wishing Chair Collection",
+    "author_text": "Enid Blyton",
+    "publisher_text": "DEAN",
+    "edition_cues": [],
+    "cut_off": false,
+    "confidence": 0.95
+   },
+   {
+    "box_2d": [
+     137,
+     127,
+     264,
+     291
+    ],
+    "pose": "horizontal",
+    "legibility": "legible",
+    "visible_text": "ENTURES OF / SIX COUSINS",
+    "title_text": "ENTURES OF / SIX COUSINS",
+    "author_text": null,
+    "publisher_text": null,
+    "edition_cues": [],
+    "cut_off": true,
+    "confidence": 0.95
+   },
+   {
+    "box_2d": [
+     329,
+     225,
+     956,
+     252
+    ],
+    "pose": "upright",
+    "legibility": "legible",
+    "visible_text": "Enid Blyton's / Bedside Book / The Fairies' Shoemaker / Award",
+    "title_text": "The Fairies' Shoemaker",
+    "author_text": "Enid Blyton's",
+    "publisher_text": "Award",
+    "edition_cues": [],
+    "cut_off": false,
+    "confidence": 0.9
+   },
+   {
+    "box_2d": [
+     326,
+     248,
+     956,
+     279
+    ],
+    "pose": "upright",
+    "legibility": "legible",
+    "visible_text": "Enid Blyton's / Bedside Book / THE / WISHING WAND / Award",
+    "title_text": "THE / WISHING WAND",
+    "author_text": "Enid Blyton's",
+    "publisher_text": "Award",
+    "edition_cues": [],
+    "cut_off": false,
+    "confidence": 0.95
+   },
+   {
+    "box_2d": [
+     337,
+     278,
+     954,
+     301
+    ],
+    "pose": "upright",
+    "legibility": "legible",
+    "visible_text": "The Little Brownie House / Award",
+    "title_text": "The Little Brownie House",
+    "author_text": null,
+    "publisher_text": "Award",
+    "edition_cues": [],
+    "cut_off": false,
+    "confidence": 0.95
+   },
+   {
+    "box_2d": [
+     335,
+     298,
+     954,
+     325
+    ],
+    "pose": "upright",
+    "legibility": "legible",
+    "visible_text": "BROUP / The Bed That Ran Away / AWARD",
+    "title_text": "The Bed That Ran Away",
+    "author_text": null,
+    "publisher_text": "AWARD",
+    "edition_cues": [],
+    "cut_off": false,
+    "confidence": 0.9
+   },
+   {
+    "box_2d": [
+     338,
+     322,
+     957,
+     353
+    ],
+    "pose": "upright",
+    "legibility": "legible",
+    "visible_text": "Mr Pink-Whistle Stories / Award",
+    "title_text": "Mr Pink-Whistle Stories",
+    "author_text": null,
+    "publisher_text": "Award",
+    "edition_cues": [],
+    "cut_off": false,
+    "confidence": 0.95
+   },
+   {
+    "box_2d": [
+     167,
+     317,
+     244,
+     373
+    ],
+    "pose": "horizontal",
+    "legibility": "illegible",
+    "visible_text": "",
+    "title_text": null,
+    "author_text": null,
+    "publisher_text": null,
+    "edition_cues": [],
+    "cut_off": false,
+    "confidence": 0.5
+   },
+   {
+    "box_2d": [
+     338,
+     346,
+     957,
+     377
+    ],
+    "pose": "upright",
+    "legibility": "legible",
+    "visible_text": "THE THREE STRANGE TRAVELLERS / Award",
+    "title_text": "THE THREE STRANGE TRAVELLERS",
+    "author_text": null,
+    "publisher_text": "Award",
+    "edition_cues": [],
+    "cut_off": false,
+    "confidence": 0.95
+   },
+   {
+    "box_2d": [
+     399,
+     372,
+     957,
+     397
+    ],
+    "pose": "upright",
+    "legibility": "legible",
+    "visible_text": "Enid Blyton / THE FAMOUS FIVE / 1 / Five on a / Treasure Island",
+    "title_text": "THE FAMOUS FIVE / 1 / Five on a / Treasure Island",
+    "author_text": "Enid Blyton",
+    "publisher_text": null,
+    "edition_cues": [
+     "1"
+    ],
+    "cut_off": false,
+    "confidence": 0.95
+   },
+   {
+    "box_2d": [
+     399,
+     390,
+     957,
+     415
+    ],
+    "pose": "upright",
+    "legibility": "legible",
+    "visible_text": "Enid Blyton / THE FAMOUS FIVE / 2 / Five Go / Adventuring Again",
+    "title_text": "THE FAMOUS FIVE / 2 / Five Go / Adventuring Again",
+    "author_text": "Enid Blyton",
+    "publisher_text": null,
+    "edition_cues": [
+     "2"
+    ],
+    "cut_off": false,
+    "confidence": 0.95
+   },
+   {
+    "box_2d": [
+     291,
+     318,
+     414,
+     517
+    ],
+    "pose": "horizontal",
+    "legibility": "partial",
+    "visible_text": "Enid Blyton / The Sea of Adventure",
+    "title_text": "The Sea of Adventure",
+    "author_text": "Enid Blyton",
+    "publisher_text": null,
+    "edition_cues": [],
+    "cut_off": false,
+    "confidence": 0.65
+   },
+   {
+    "box_2d": [
+     399,
+     409,
+     957,
+     434
+    ],
+    "pose": "upright",
+    "legibility": "legible",
+    "visible_text": "Enid Blyton / THE FAMOUS FIVE / 3 / Five Run / Away Together",
+    "title_text": "THE FAMOUS FIVE / 3 / Five Run / Away Together",
+    "author_text": "Enid Blyton",
+    "publisher_text": null,
+    "edition_cues": [
+     "3"
+    ],
+    "cut_off": false,
+    "confidence": 0.95
+   },
+   {
+    "box_2d": [
+     224,
+     315,
+     388,
+     540
+    ],
+    "pose": "horizontal",
+    "legibility": "partial",
+    "visible_text": "Enid Blyton / The Secret of Killimoon / AWARD",
+    "title_text": "The Secret of Killimoon",
+    "author_text": "Enid Blyton",
+    "publisher_text": "AWARD",
+    "edition_cues": [],
+    "cut_off": false,
+    "confidence": 0.8
+   },
+   {
+    "box_2d": [
+     169,
+     317,
+     327,
+     540
+    ],
+    "pose": "horizontal",
+    "legibility": "partial",
+    "visible_text": "Enid Blyton / The Mystery of Spiggy Holes / AWARD",
+    "title_text": "The Mystery of Spiggy Holes",
+    "author_text": "Enid Blyton",
+    "publisher_text": "AWARD",
+    "edition_cues": [],
+    "cut_off": false,
+    "confidence": 0.85
+   },
+   {
+    "box_2d": [
+     399,
+     430,
+     957,
+     454
+    ],
+    "pose": "upright",
+    "legibility": "legible",
+    "visible_text": "Enid Blyton / THE FAMOUS FIVE / 4 / Five Go to / Smuggler's Top",
+    "title_text": "THE FAMOUS FIVE / 4 / Five Go to / Smuggler's Top",
+    "author_text": "Enid Blyton",
+    "publisher_text": null,
+    "edition_cues": [
+     "4"
+    ],
+    "cut_off": false,
+    "confidence": 0.95
+   },
+   {
+    "box_2d": [
+     399,
+     450,
+     957,
+     476
+    ],
+    "pose": "upright",
+    "legibility": "legible",
+    "visible_text": "Enid Blyton / THE FAMOUS FIVE / 5 / Five Go Gel / in a Caravan",
+    "title_text": "THE FAMOUS FIVE / 5 / Five Go Gel / in a Caravan",
+    "author_text": "Enid Blyton",
+    "publisher_text": null,
+    "edition_cues": [
+     "5"
+    ],
+    "cut_off": false,
+    "confidence": 0.9
+   },
+   {
+    "box_2d": [
+     399,
+     470,
+     957,
+     496
+    ],
+    "pose": "upright",
+    "legibility": "legible",
+    "visible_text": "Enid Blyton / THE FAMOUS FIVE / 6 / Five on Kirrin / Island Again",
+    "title_text": "THE FAMOUS FIVE / 6 / Five on Kirrin / Island Again",
+    "author_text": "Enid Blyton",
+    "publisher_text": null,
+    "edition_cues": [
+     "6"
+    ],
+    "cut_off": false,
+    "confidence": 0.95
+   },
+   {
+    "box_2d": [
+     351,
+     460,
+     412,
+     519
+    ],
+    "pose": "horizontal",
+    "legibility": "illegible",
+    "visible_text": "",
+    "title_text": null,
+    "author_text": null,
+    "publisher_text": null,
+    "edition_cues": [],
+    "cut_off": true,
+    "confidence": 0.0
+   },
+   {
+    "box_2d": [
+     406,
+     490,
+     963,
+     517
+    ],
+    "pose": "upright",
+    "legibility": "legible",
+    "visible_text": "Enid Blyton / THE FAMOUS FIVE / 3 / Five Go / Off to Camp",
+    "title_text": "THE FAMOUS FIVE / 3 / Five Go / Off to Camp",
+    "author_text": "Enid Blyton",
+    "publisher_text": null,
+    "edition_cues": [
+     "3"
+    ],
+    "cut_off": false,
+    "confidence": 0.95
+   },
+   {
+    "box_2d": [
+     407,
+     508,
+     964,
+     536
+    ],
+    "pose": "upright",
+    "legibility": "legible",
+    "visible_text": "Enid Blyton / THE FAMOUS FIVE / 4 / Five Get / Into Trouble",
+    "title_text": "THE FAMOUS FIVE / 4 / Five Get / Into Trouble",
+    "author_text": "Enid Blyton",
+    "publisher_text": null,
+    "edition_cues": [
+     "4"
+    ],
+    "cut_off": false,
+    "confidence": 0.95
+   },
+   {
+    "box_2d": [
+     410,
+     527,
+     964,
+     555
+    ],
+    "pose": "upright",
+    "legibility": "legible",
+    "visible_text": "Enid Blyton / THE FAMOU… / 5 / Five Fall / Into Adventure",
+    "title_text": "THE FAMOU… / 5 / Five Fall / Into Adventure",
+    "author_text": "Enid Blyton",
+    "publisher_text": null,
+    "edition_cues": [
+     "5"
+    ],
+    "cut_off": false,
+    "confidence": 0.9
+   },
+   {
+    "box_2d": [
+     411,
+     546,
+     967,
+     576
+    ],
+    "pose": "upright",
+    "legibility": "legible",
+    "visible_text": "Enid Blyton / THE FAMOUS FIVE / 6 / Five On a / Hige Together",
+    "title_text": "THE FAMOUS FIVE / 6 / Five On a / Hige Together",
+    "author_text": "Enid Blyton",
+    "publisher_text": null,
+    "edition_cues": [
+     "6"
+    ],
+    "cut_off": false,
+    "confidence": 0.9
+   },
+   {
+    "box_2d": [
+     412,
+     566,
+     966,
+     596
+    ],
+    "pose": "upright",
+    "legibility": "legible",
+    "visible_text": "Enid Blyton / THE FAMOUS FIVE / 7 / Five Have a / Wonderful Time",
+    "title_text": "THE FAMOUS FIVE / 7 / Five Have a / Wonderful Time",
+    "author_text": "Enid Blyton",
+    "publisher_text": null,
+    "edition_cues": [
+     "7"
+    ],
+    "cut_off": false,
+    "confidence": 0.95
+   },
+   {
+    "box_2d": [
+     414,
+     585,
+     967,
+     616
+    ],
+    "pose": "upright",
+    "legibility": "legible",
+    "visible_text": "Enid Blyton / THE FAMOUS FIVE / 8 / Five Go Down / To The Sea",
+    "title_text": "THE FAMOUS FIVE / 8 / Five Go Down / To The Sea",
+    "author_text": "Enid Blyton",
+    "publisher_text": null,
+    "edition_cues": [
+     "8"
+    ],
+    "cut_off": false,
+    "confidence": 0.95
+   },
+   {
+    "box_2d": [
+     116,
+     506,
+     182,
+     704
+    ],
+    "pose": "horizontal",
+    "legibility": "illegible",
+    "visible_text": "",
+    "title_text": null,
+    "author_text": null,
+    "publisher_text": null,
+    "edition_cues": [],
+    "cut_off": false,
+    "confidence": 0.0
+   },
+   {
+    "box_2d": [
+     180,
+     521,
+     260,
+     706
+    ],
+    "pose": "horizontal",
+    "legibility": "legible",
+    "visible_text": "THE SECRET SEVEN",
+    "title_text": "THE SECRET SEVEN",
+    "author_text": null,
+    "publisher_text": null,
+    "edition_cues": [],
+    "cut_off": false,
+    "confidence": 0.95
+   },
+   {
+    "box_2d": [
+     414,
+     605,
+     969,
+     636
+    ],
+    "pose": "upright",
+    "legibility": "legible",
+    "visible_text": "Enid Blyton / THE FAMOUS FIVE / 9 / Five Have / Plenty of Fun",
+    "title_text": "THE FAMOUS FIVE / 9 / Five Have / Plenty of Fun",
+    "author_text": "Enid Blyton",
+    "publisher_text": null,
+    "edition_cues": [
+     "9"
+    ],
+    "cut_off": false,
+    "confidence": 0.95
+   },
+   {
+    "box_2d": [
+     323,
+     538,
+     417,
+     706
+    ],
+    "pose": "horizontal",
+    "legibility": "legible",
+    "visible_text": "THE SECRET SEVEN",
+    "title_text": "THE SECRET SEVEN",
+    "author_text": null,
+    "publisher_text": null,
+    "edition_cues": [],
+    "cut_off": false,
+    "confidence": 0.95
+   },
+   {
+    "box_2d": [
+     260,
+     539,
+     342,
+     706
+    ],
+    "pose": "horizontal",
+    "legibility": "legible",
+    "visible_text": "THE SECRET SEVEN",
+    "title_text": "THE SECRET SEVEN",
+    "author_text": null,
+    "publisher_text": null,
+    "edition_cues": [],
+    "cut_off": false,
+    "confidence": 0.95
+   },
+   {
+    "box_2d": [
+     416,
+     626,
+     970,
+     656
+    ],
+    "pose": "upright",
+    "legibility": "legible",
+    "visible_text": "Enid Blyton / THE FAMOUS FIVE / 10 / Five On a / Secret Trail",
+    "title_text": "THE FAMOUS FIVE / 10 / Five On a / Secret Trail",
+    "author_text": "Enid Blyton",
+    "publisher_text": null,
+    "edition_cues": [
+     "10"
+    ],
+    "cut_off": false,
+    "confidence": 0.95
+   },
+   {
+    "box_2d": [
+     415,
+     644,
+     969,
+     675
+    ],
+    "pose": "upright",
+    "legibility": "partial",
+    "visible_text": "FAMOUS FIVE / Five Get / Into a Fix",
+    "title_text": "FAMOUS FIVE / Five Get / Into a Fix",
+    "author_text": null,
+    "publisher_text": null,
+    "edition_cues": [],
+    "cut_off": false,
+    "confidence": 0.8
+   },
+   {
+    "box_2d": [
+     418,
+     664,
+     972,
+     694
+    ],
+    "pose": "upright",
+    "legibility": "legible",
+    "visible_text": "Enid Blyton / THE FAMOUS FIVE / 12 / Five On / Finisterre Farm",
+    "title_text": "THE FAMOUS FIVE / 12 / Five On / Finisterre Farm",
+    "author_text": "Enid Blyton",
+    "publisher_text": null,
+    "edition_cues": [
+     "12"
+    ],
+    "cut_off": false,
+    "confidence": 0.95
+   },
+   {
+    "box_2d": [
+     418,
+     681,
+     970,
+     709
+    ],
+    "pose": "upright",
+    "legibility": "partial",
+    "visible_text": "FAMOUS FIVE / Five Have a / Mystery to Solve",
+    "title_text": "FAMOUS FIVE / Five Have a / Mystery to Solve",
+    "author_text": null,
+    "publisher_text": null,
+    "edition_cues": [],
+    "cut_off": false,
+    "confidence": 0.8
+   },
+   {
+    "box_2d": [
+     421,
+     698,
+     970,
+     730
+    ],
+    "pose": "upright",
+    "legibility": "partial",
+    "visible_text": "FAMOUS FIVE / Five Are / Together Again",
+    "title_text": "FAMOUS FIVE / Five Are / Together Again",
+    "author_text": null,
+    "publisher_text": null,
+    "edition_cues": [],
+    "cut_off": false,
+    "confidence": 0.8
+   },
+   {
+    "box_2d": [
+     421,
+     714,
+     970,
+     742
+    ],
+    "pose": "upright",
+    "legibility": "partial",
+    "visible_text": "Go A…",
+    "title_text": "Go A…",
+    "author_text": null,
+    "publisher_text": null,
+    "edition_cues": [],
+    "cut_off": false,
+    "confidence": 0.5
+   },
+   {
+    "box_2d": [
+     422,
+     726,
+     972,
+     754
+    ],
+    "pose": "upright",
+    "legibility": "partial",
+    "visible_text": "Secret Seven",
+    "title_text": "Secret Seven",
+    "author_text": null,
+    "publisher_text": null,
+    "edition_cues": [],
+    "cut_off": false,
+    "confidence": 0.6
+   },
+   {
+    "box_2d": [
+     423,
+     737,
+     973,
+     768
+    ],
+    "pose": "upright",
+    "legibility": "partial",
+    "visible_text": "Secret Seven",
+    "title_text": "Secret Seven",
+    "author_text": null,
+    "publisher_text": null,
+    "edition_cues": [],
+    "cut_off": false,
+    "confidence": 0.6
+   },
+   {
+    "box_2d": [
+     421,
+     753,
+     974,
+     781
+    ],
+    "pose": "upright",
+    "legibility": "partial",
+    "visible_text": "Secret Seven Mystery",
+    "title_text": "Secret Seven Mystery",
+    "author_text": null,
+    "publisher_text": null,
+    "edition_cues": [],
+    "cut_off": false,
+    "confidence": 0.7
+   },
+   {
+    "box_2d": [
+     424,
+     772,
+     978,
+     794
+    ],
+    "pose": "upright",
+    "legibility": "partial",
+    "visible_text": "Puzzle for the Secret Seven",
+    "title_text": "Puzzle for the Secret Seven",
+    "author_text": null,
+    "publisher_text": null,
+    "edition_cues": [],
+    "cut_off": false,
+    "confidence": 0.7
+   },
+   {
+    "box_2d": [
+     121,
+     721,
+     163,
+     873
+    ],
+    "pose": "horizontal",
+    "legibility": "illegible",
+    "visible_text": "",
+    "title_text": null,
+    "author_text": null,
+    "publisher_text": null,
+    "edition_cues": [],
+    "cut_off": false,
+    "confidence": 0.0
+   },
+   {
+    "box_2d": [
+     163,
+     721,
+     260,
+     873
+    ],
+    "pose": "horizontal",
+    "legibility": "partial",
+    "visible_text": "MYSTERY",
+    "title_text": "MYSTERY",
+    "author_text": null,
+    "publisher_text": null,
+    "edition_cues": [],
+    "cut_off": false,
+    "confidence": 0.6
+   },
+   {
+    "box_2d": [
+     245,
+     738,
+     290,
+     873
+    ],
+    "pose": "horizontal",
+    "legibility": "illegible",
+    "visible_text": "",
+    "title_text": null,
+    "author_text": null,
+    "publisher_text": null,
+    "edition_cues": [],
+    "cut_off": false,
+    "confidence": 0.0
+   },
+   {
+    "box_2d": [
+     291,
+     738,
+     380,
+     873
+    ],
+    "pose": "horizontal",
+    "legibility": "partial",
+    "visible_text": "St Clare's A…",
+    "title_text": "St Clare's A…",
+    "author_text": null,
+    "publisher_text": null,
+    "edition_cues": [],
+    "cut_off": false,
+    "confidence": 0.7
+   },
+   {
+    "box_2d": [
+     372,
+     789,
+     984,
+     824
+    ],
+    "pose": "upright",
+    "legibility": "legible",
+    "visible_text": "The Six Bad Boys",
+    "title_text": "The Six Bad Boys",
+    "author_text": null,
+    "publisher_text": null,
+    "edition_cues": [],
+    "cut_off": false,
+    "confidence": 0.9
+   },
+   {
+    "box_2d": [
+     379,
+     817,
+     983,
+     849
+    ],
+    "pose": "upright",
+    "legibility": "partial",
+    "visible_text": "Enid Blyton / Those Dreadful Children / Armada",
+    "title_text": "Those Dreadful Children",
+    "author_text": "Enid Blyton",
+    "publisher_text": "Armada",
+    "edition_cues": [],
+    "cut_off": false,
+    "confidence": 0.85
+   },
+   {
+    "box_2d": [
+     383,
+     842,
+     983,
+     876
+    ],
+    "pose": "upright",
+    "legibility": "partial",
+    "visible_text": "Enid Blyton / The Family at Red-Roofs / Armada",
+    "title_text": "The Family at Red-Roofs",
+    "author_text": "Enid Blyton",
+    "publisher_text": "Armada",
+    "edition_cues": [],
+    "cut_off": false,
+    "confidence": 0.85
+   },
+   {
+    "box_2d": [
+     255,
+     794,
+     292,
+     937
+    ],
+    "pose": "horizontal",
+    "legibility": "illegible",
+    "visible_text": "",
+    "title_text": null,
+    "author_text": null,
+    "publisher_text": null,
+    "edition_cues": [],
+    "cut_off": false,
+    "confidence": 0.2
+   },
+   {
+    "box_2d": [
+     290,
+     794,
+     388,
+     938
+    ],
+    "pose": "horizontal",
+    "legibility": "partial",
+    "visible_text": "St Clare's Again",
+    "title_text": "St Clare's Again",
+    "author_text": null,
+    "publisher_text": null,
+    "edition_cues": [],
+    "cut_off": false,
+    "confidence": 0.9
+   },
+   {
+    "box_2d": [
+     383,
+     869,
+     983,
+     905
+    ],
+    "pose": "upright",
+    "legibility": "partial",
+    "visible_text": "Enid Blyton / The Children of Green Meadows / Armada",
+    "title_text": "The Children of Green Meadows",
+    "author_text": "Enid Blyton",
+    "publisher_text": "Armada",
+    "edition_cues": [],
+    "cut_off": false,
+    "confidence": 0.85
+   },
+   {
+    "box_2d": [
+     388,
+     897,
+     983,
+     933
+    ],
+    "pose": "upright",
+    "legibility": "partial",
+    "visible_text": "Enid Blyton / House-at-the-Corner / Armada",
+    "title_text": "House-at-the-Corner",
+    "author_text": "Enid Blyton",
+    "publisher_text": "Armada",
+    "edition_cues": [],
+    "cut_off": false,
+    "confidence": 0.85
+   },
+   {
+    "box_2d": [
+     391,
+     924,
+     988,
+     960
+    ],
+    "pose": "upright",
+    "legibility": "partial",
+    "visible_text": "Enid Blyton / The Put-Em-Rights / Armada",
+    "title_text": "The Put-Em-Rights",
+    "author_text": "Enid Blyton",
+    "publisher_text": "Armada",
+    "edition_cues": [],
+    "cut_off": false,
+    "confidence": 0.85
+   }
+  ],
+  "notes": "The image has some noise and compression artifacts, but the text on the book spines remains quite legible. | Some slight noise or blur is present across the image, but all spines are clearly legible. | The image has a grainy texture and some areas are slightly blurry. | The image is slightly grainy with some glare and partially obscured titles at the edges. | The image is grainy and has low resolution, making some smaller text partially illegible. | The image is slightly grainy and dark, but the book spines are readable with some blur."
+ }
+}

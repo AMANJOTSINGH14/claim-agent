@@ -1,0 +1,209 @@
+{
+ "source_run": "sw-20261120-183023-ba951a",
+ "captured_at": "2026-11-20T18:30:23-05:00",
+ "home_market": "US",
+ "second_market": "GB",
+ "books": [
+  {
+   "book_id": "pb-0001",
+   "title": "With",
+   "local": {
+    "amount": "19.99",
+    "currency": "USD",
+    "source": "Barnes & Noble",
+    "url": "https://www.barnesandnoble.com/w/with-skye-jethani/1102583538?ean=9781595553799",
+    "retrieved_at": "2026-11-20T15:08:08-0500",
+    "converted": false,
+    "original": null,
+    "fx": null,
+    "condition": "new",
+    "price_type": "asking price (retail listing)",
+    "match_basis": "same work, ISBN 9781595553799 (2011 edition) - an equivalent copy, not necessarily the claimant's edition"
+   },
+   "other": {
+    "amount": "14.24",
+    "currency": "GBP",
+    "source": "Bookshop.org UK",
+    "url": "https://uk.bookshop.org/p/books/with-reimagining-the-way-you-relate-to-god-skye-jethani/9b305a750919b02e?ean=9781595553799",
+    "retrieved_at": "2026-11-20T15:08:28-0500",
+    "converted": false,
+    "original": null,
+    "fx": null,
+    "condition": "new",
+    "price_type": "asking price (retail listing)",
+    "match_basis": "same work, ISBN 9781595553799 (2011 edition) - an equivalent copy, not necessarily the claimant's edition"
+   }
+  },
+  {
+   "book_id": "pb-0002",
+   "title": "The Ikigai Journey",
+   "local": {
+    "amount": "15.99",
+    "currency": "USD",
+    "source": "Barnes & Noble",
+    "url": "https://www.barnesandnoble.com/w/the-ikigai-journey-hector-garcia/1135161120?ean=9784805315996",
+    "retrieved_at": "2026-11-20T15:08:08-0500",
+    "converted": false,
+    "original": null,
+    "fx": null,
+    "condition": "new",
+    "price_type": "asking price (retail listing)",
+    "match_basis": "same work, ISBN 9784805315996 (2020 edition) - an equivalent copy, not necessarily the claimant's edition"
+   },
+   "other": {
+    "amount": "13.29",
+    "currency": "GBP",
+    "source": "Bookshop.org UK",
+    "url": "https://uk.bookshop.org/p/books/the-ikigai-journey-a-practical-guide-to-finding-happiness-and-purpose-the-japanese-way-francesc-miralles/8d9c53a4e07c879c?ean=9784805315996",
+    "retrieved_at": "2026-11-20T15:08:28-0500",
+    "converted": false,
+    "original": null,
+    "fx": null,
+    "condition": "new",
+    "price_type": "asking price (retail listing)",
+    "match_basis": "same work, ISBN 9784805315996 (2020 edition) - an equivalent copy, not necessarily the claimant's edition"
+   }
+  },
+  {
+   "book_id": "pb-0003",
+   "title": "No God but one",
+   "local": {
+    "amount": "22.99",
+    "currency": "USD",
+    "source": "Barnes & Noble",
+    "url": "https://www.barnesandnoble.com/w/no-god-but-one-nabeel-qureshi/1122965060?ean=9780310522553",
+    "retrieved_at": "2026-11-20T15:08:08-0500",
+    "converted": false,
+    "original": null,
+    "fx": null,
+    "condition": "new",
+    "price_type": "asking price (retail listing)",
+    "match_basis": "same work, ISBN 9780310522553 (2016 edition) - an equivalent copy, not necessarily the claimant's edition"
+   },
+   "other": {
+    "amount": "14.24",
+    "currency": "GBP",
+    "source": "Bookshop.org UK",
+    "url": "https://uk.bookshop.org/p/books/no-god-but-one-allah-or-jesus-a-former-muslim-investigates-the-evidence-for-islam-and-christianity-nabeel-qureshi/7fdc245cb544c2a9?ean=9780310522553",
+    "retrieved_at": "2026-11-20T15:08:29-0500",
+    "converted": false,
+    "original": null,
+    "fx": null,
+    "condition": "new",
+    "price_type": "asking price (retail listing)",
+    "match_basis": "same work, ISBN 9780310522553 (2016 edition) - an equivalent copy, not necessarily the claimant's edition"
+   }
+  },
+  {
+   "book_id": "pb-0004",
+   "title": "Disciplines of a godly man",
+   "local": {
+    "amount": "18.99",
+    "currency": "USD",
+    "source": "Barnes & Noble",
+    "url": "https://www.barnesandnoble.com/w/disciplines-of-a-godly-man-r-kent-hughes/1116961797?ean=9781433561306",
+    "retrieved_at": "2026-11-20T15:08:12-0500",
+    "converted": false,
+    "original": null,
+    "fx": null,
+    "condition": "new",
+    "price_type": "asking price (retail listing)",
+    "match_basis": "same work, ISBN 9781433561306 (2019 edition) - an equivalent copy, not necessarily the claimant's edition"
+   },
+   "other": {
+    "amount": "13.29",
+    "currency": "GBP",
+    "source": "Bookshop.org UK",
+    "url": "https://uk.bookshop.org/p/books/disciplines-of-a-godly-man-r-kent-hughes/89e015dc741f8904?ean=9781433561306",
+    "retrieved_at": "2026-11-20T15:08:33-0500",
+    "converted": false,
+    "original": null,
+    "fx": null,
+    "condition": "new",
+    "price_type": "asking price (retail listing)",
+    "match_basis": "same work, ISBN 9781433561306 (2019 edition) - an equivalent copy, not necessarily the claimant's edition"
+   }
+  },
+  {
+   "book_id": "pb-0006",
+   "title": "Every Man's Bible",
+   "local": {
+    "amount": "59.99",
+    "currency": "USD",
+    "source": "Barnes & Noble",
+    "url": "https://www.barnesandnoble.com/w/every-mans-bible-nlt-new-living-translation/1148105595?ean=9781496466341",
+    "retrieved_at": "2026-11-20T15:08:52-0500",
+    "converted": false,
+    "original": null,
+    "fx": null,
+    "condition": "new",
+    "price_type": "asking price (retail listing)",
+    "match_basis": "same work, ISBN 9781496466341 (year unknown edition) - an equivalent copy, not necessarily the claimant's edition; binding seen on the spine: leather-like; cheapest equivalent edition with that binding"
+   },
+   "other": {
+    "amount": "45.62",
+    "currency": "GBP",
+    "source": "Barnes & Noble",
+    "url": "https://www.barnesandnoble.com/w/every-mans-bible-nlt-new-living-translation/1148105595?ean=9781496466341",
+    "retrieved_at": "2026-11-20T15:08:52-0500",
+    "converted": true,
+    "original": {
+     "amount": "59.99",
+     "currency": "USD"
+    },
+    "fx": {
+     "amount": "45.62",
+     "rate": "0.760380",
+     "from": "USD",
+     "to": "GBP",
+     "rate_date": "2026-11-19",
+     "source": "ECB euro foreign exchange reference rates (cross via EUR)",
+     "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
+    },
+    "condition": "new",
+    "price_type": "asking price (retail listing)",
+    "match_basis": "same work, ISBN 9781496466341 (year unknown edition) - an equivalent copy, not necessarily the claimant's edition; binding seen on the spine: leather-like; cheapest equivalent edition with that binding"
+   }
+  },
+  {
+   "book_id": "pb-0007",
+   "title": "The Hiding Place",
+   "local": {
+    "amount": "24.99",
+    "currency": "USD",
+    "source": "Barnes & Noble",
+    "url": "https://www.barnesandnoble.com/w/the-hiding-place-corrie-ten-boom/1116615493?ean=9780800730024",
+    "retrieved_at": "2026-11-20T14:56:27-0500",
+    "converted": false,
+    "original": null,
+    "fx": null,
+    "condition": "new",
+    "price_type": "asking price (retail listing)",
+    "match_basis": "same work, ISBN 9780800730024 (2023 edition) - an equivalent copy, not necessarily the claimant's edition"
+   },
+   "other": {
+    "amount": "17.09",
+    "currency": "GBP",
+    "source": "Bookshop.org UK",
+    "url": "https://uk.bookshop.org/p/books/the-hiding-place-a-graphic-novel-corrie-ten-boom/a5b7cbb429d5f109?ean=9780800762544",
+    "retrieved_at": "2026-11-20T15:08:31-0500",
+    "converted": false,
+    "original": null,
+    "fx": null,
+    "condition": "new",
+    "price_type": "asking price (retail listing)",
+    "match_basis": "same work, ISBN 9780800762544 (2024 edition) - an equivalent copy, not necessarily the claimant's edition"
+   }
+  },
+  {
+   "book_id": "pb-0008",
+   "title": "Holy Bible",
+   "local": {
+    "missing": "no_equivalent_binding"
+   },
+   "other": {
+    "missing": "no_equivalent_binding"
+   }
+  }
+ ]
+}

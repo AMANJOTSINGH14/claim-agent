@@ -1,0 +1,56 @@
+{
+ "query": {
+  "title": "five run away together",
+  "author": "enid blyton"
+ },
+ "retrieved_at": "2026-11-19T12:11:54-0500",
+ "url": "https://openlibrary.org/search.json?title=five+run+away+together&fields=key%2Ctitle%2Cauthor_name%2Cfirst_publish_year%2Cedition_count&limit=5&author=enid+blyton",
+ "docs": [
+  {
+   "author_name": [
+    "Enid Blyton"
+   ],
+   "edition_count": 52,
+   "first_publish_year": 1942,
+   "key": "/works/OL1948504W",
+   "title": "Five Run Away Together"
+  },
+  {
+   "author_name": [
+    "Enid Blyton"
+   ],
+   "edition_count": 4,
+   "first_publish_year": 1994,
+   "key": "/works/OL1949714W",
+   "title": "Five on a treasure island / Five go adventuring again / Five run away together"
+  },
+  {
+   "author_name": [
+    "Enid Blyton"
+   ],
+   "edition_count": 1,
+   "first_publish_year": 1993,
+   "key": "/works/OL1948630W",
+   "title": "Five Run Away Together / Five Go to Smuggler's Top"
+  },
+  {
+   "author_name": [
+    "Enid Blyton"
+   ],
+   "edition_count": 1,
+   "first_publish_year": 2024,
+   "key": "/works/OL37829443W",
+   "title": "Famous Five Graphic Novel : Five Run Away Together"
+  },
+  {
+   "author_name": [
+    "Enid Blyton",
+    "Eileen Soper"
+   ],
+   "edition_count": 3,
+   "first_publish_year": 1997,
+   "key": "/works/OL39110611W",
+   "title": "Five Run Away Together"
+  }
+ ]
+}

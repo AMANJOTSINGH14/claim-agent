@@ -1,0 +1,37 @@
+{
+ "query": {
+  "title": "the secret of cliff castle",
+  "author": "enid blyton"
+ },
+ "retrieved_at": "2026-11-19T12:10:01-0500",
+ "url": "https://openlibrary.org/search.json?title=the+secret+of+cliff+castle&fields=key%2Ctitle%2Cauthor_name%2Cfirst_publish_year%2Cedition_count&limit=5&author=enid+blyton",
+ "docs": [
+  {
+   "author_name": [
+    "Enid Blyton"
+   ],
+   "edition_count": 3,
+   "first_publish_year": 1997,
+   "key": "/works/OL1949408W",
+   "title": "The Secret of Cliff Castle"
+  },
+  {
+   "author_name": [
+    "Enid Blyton"
+   ],
+   "edition_count": 5,
+   "first_publish_year": 1959,
+   "key": "/works/OL1949124W",
+   "title": "The secret of Cliff Castle, and, Smuggler Ben"
+  },
+  {
+   "author_name": [
+    "Enid Blyton"
+   ],
+   "edition_count": 4,
+   "first_publish_year": 1999,
+   "key": "/works/OL1949409W",
+   "title": "The Secret of Cliff Castle and Other Stories"
+  }
+ ]
+}

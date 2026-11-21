@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Library Claim Sweep</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header>
+    <h1>Library claim sweep</h1>
+    <span id="modeBadge" class="badge" hidden></span>
+    <span id="sweepId" class="muted"></span>
+  </header>
+
+  <section id="startPanel" class="panel">
+    <p>Walk through your home library once while you talk to the assistant. Photos are saved as evidence and a claim packet is built when you finish.</p>
+    <div id="accessRow" class="row" hidden>
+      <label for="accessCode">Access code</label>
+      <input id="accessCode" inputmode="numeric" autocomplete="off" size="8">
+    </div>
+    <div class="row">
+      <button id="startLive" class="primary">Start sweep</button>
+      <button id="startFixture">Offline fixture sweep (test data)</button>
+    </div>
+  </section>
+
+  <section id="callPanel" class="panel" hidden>
+    <div class="camera">
+      <video id="preview" autoplay muted playsinline></video>
+      <span id="callStatus" class="pill">Not connected</span>
+    </div>
+    <p id="agentSays" class="says" aria-live="polite"></p>
+    <div class="row">
+      <button id="callBtn" class="primary">Start call (camera + microphone)</button>
+      <button id="finishBtn" class="danger">Finish</button>
+    </div>
+    <p id="captureStatus" class="muted" role="status"></p>
+    <p id="measurementStatus" role="status" hidden></p>
+    <details id="fallback">
+      <summary>Can't talk or no camera? Use buttons instead</summary>
+      <div class="row">
+        <label for="country">Country</label>
+        <select id="country">
+          <option value="">Choose…</option>
+          <option value="US">United States (USD)</option>
+          <option value="GB">United Kingdom (GBP)</option>
+          <option value="CA">Canada (CAD)</option>
+          <option value="AU">Australia (AUD)</option>
+          <option value="IE">Ireland (EUR)</option>
+          <option value="DE">Germany (EUR)</option>
+          <option value="IN">India (INR)</option>
+        </select>
+        <button id="confirmLocale">Confirm</button>
+      </div>
+      <div class="row">
+        <label class="button" for="frameInput">Take / choose shelf photo</label>
+        <input id="frameInput" type="file" accept="image/jpeg" capture="environment" hidden>
+        <button id="fixtureFrame" hidden>Use fixture frame</button>
+        <button id="snapBtn" type="button">Take photo now</button>
+      </div>
+      <form id="scaleForm" class="row">
+        <label for="squareMm">Measured card square (mm)</label>
+        <input id="squareMm" inputmode="decimal" size="6" placeholder="30.0">
+        <label for="cardLongMm">or plain card long side (mm)</label>
+        <input id="cardLongMm" inputmode="decimal" size="6" placeholder="85.6">
+        <label for="paperW">wall page width × height (mm)</label>
+        <input id="paperW" inputmode="decimal" size="5" placeholder="210">
+        <input id="paperH" inputmode="decimal" size="5" placeholder="297" aria-label="wall page height (mm)">
+        <button type="submit">Save</button>
+      </form>
+      <form id="textForm" class="row">
+        <input id="textInput" placeholder="Type to the assistant" autocomplete="off">
+        <button type="submit">Send</button>
+      </form>
+    </details>
+  </section>
+
+  <section id="transcriptPanel" class="panel" hidden>
+    <h2>Conversation</h2>
+    <ol id="transcript" class="transcript"></ol>
+  </section>
+
+  <section id="inventoryPanel" class="panel" hidden>
+    <h2>Live inventory <span id="counts" class="muted"></span></h2>
+    <ul id="frames" class="frames"></ul>
+    <ol id="books" class="books"></ol>
+  </section>
+
+  <section id="packetPanel" class="panel" hidden>
+    <h2>Claim packet</h2>
+    <p id="packetStatus" role="status"></p>
+    <p id="packetLinks" hidden>
+      <a id="reportLink" target="_blank" rel="noopener">Open report</a> ·
+      <a id="zipLink">Download packet (.zip)</a>
+    </p>
+  </section>
+
+  <canvas id="work" hidden></canvas>
+  <script src="/static/app.js"></script>
+</body>
+</html>

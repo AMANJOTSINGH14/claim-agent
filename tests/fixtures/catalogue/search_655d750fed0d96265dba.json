@@ -1,0 +1,55 @@
+{
+ "query": {
+  "title": "five on a treasure island",
+  "author": "enid blyton"
+ },
+ "retrieved_at": "2026-11-19T12:11:40-0500",
+ "url": "https://openlibrary.org/search.json?title=five+on+a+treasure+island&fields=key%2Ctitle%2Cauthor_name%2Cfirst_publish_year%2Cedition_count&limit=5&author=enid+blyton",
+ "docs": [
+  {
+   "author_name": [
+    "Enid Blyton"
+   ],
+   "edition_count": 85,
+   "first_publish_year": 1942,
+   "key": "/works/OL1948704W",
+   "title": "Five on a Treasure Island"
+  },
+  {
+   "author_name": [
+    "Enid Blyton"
+   ],
+   "edition_count": 4,
+   "first_publish_year": 1994,
+   "key": "/works/OL1949714W",
+   "title": "Five on a treasure island / Five go adventuring again / Five run away together"
+  },
+  {
+   "author_name": [
+    "Enid Blyton"
+   ],
+   "edition_count": 3,
+   "first_publish_year": 1986,
+   "key": "/works/OL1948631W",
+   "title": "Five on a Treasure Island / Five Go Adventuring Again"
+  },
+  {
+   "author_name": [
+    "Enid Blyton"
+   ],
+   "edition_count": 1,
+   "first_publish_year": 2004,
+   "key": "/works/OL16250963W",
+   "title": "Five on a treasure island / Five go adventuring again / Five go to billycock hill"
+  },
+  {
+   "author_name": [
+    "Enid Blyton"
+   ],
+   "edition_count": 2,
+   "first_publish_year": 1942,
+   "key": "/works/OL45018509W",
+   "title": "Five On A Treasure Island"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "query": {
+  "title": "five get into trouble",
+  "author": "enid blyton"
+ },
+ "retrieved_at": "2026-11-19T12:12:04-0500",
+ "url": "https://openlibrary.org/search.json?title=five+get+into+trouble&fields=key%2Ctitle%2Cauthor_name%2Cfirst_publish_year%2Cedition_count&limit=5&author=enid+blyton",
+ "docs": [
+  {
+   "author_name": [
+    "Enid Blyton"
+   ],
+   "edition_count": 35,
+   "first_publish_year": 1949,
+   "key": "/works/OL1948661W",
+   "title": "Five get into trouble"
+  },
+  {
+   "author_name": [
+    "Enid Blyton"
+   ],
+   "edition_count": 2,
+   "first_publish_year": 2005,
+   "key": "/works/OL20679129W",
+   "title": "Five go off to camp / Five get into trouble / Five fall into adventure"
+  },
+  {
+   "author_name": [
+    "Enid Blyton"
+   ],
+   "edition_count": 1,
+   "first_publish_year": 2005,
+   "key": "/works/OL16250964W",
+   "title": "The Further Adventures of the Famous Five (Five Get into Trouble / Five on Finniston Farm / Five Are Together Again)"
+  },
+  {
+   "author_name": [
+    "Enid Blyton"
+   ],
+   "edition_count": 2,
+   "first_publish_year": 1989,
+   "key": "/works/OL1948629W",
+   "title": "Five go off to camp ; Five get into trouble"
+  },
+  {
+   "author_name": [
+    "enid blyton"
+   ],
+   "edition_count": 1,
+   "first_publish_year": 1949,
+   "key": "/works/OL43200918W",
+   "title": "Five Get Into Trouble"
+  }
+ ]
+}

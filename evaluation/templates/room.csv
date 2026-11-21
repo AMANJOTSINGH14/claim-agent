@@ -1,0 +1,8 @@
+key,value,notes
+floor_length_m,,wall-to-wall at floor level (tape)
+floor_width_m,,wall-to-wall at floor level (tape)
+ceiling_height_m,,floor to ceiling (tape)
+floor_area_m2,,only if the room is not a rectangle (sum of rectangles)
+perimeter_m,,only if the room is not a rectangle
+wall_area_m2,,optional; default = perimeter x ceiling height (openings not subtracted)
+walls_shown_width_m,,only without floor lengths: total width (tape) of the walls shown whole in the sweep

@@ -1,0 +1,46 @@
+{
+ "query": {
+  "title": "the three strange travellers",
+  "author": null
+ },
+ "retrieved_at": "2026-11-19T12:11:32-0500",
+ "url": "https://openlibrary.org/search.json?title=the+three+strange+travellers&fields=key%2Ctitle%2Cauthor_name%2Cfirst_publish_year%2Cedition_count&limit=5",
+ "docs": [
+  {
+   "author_name": [
+    "Enid Blyton"
+   ],
+   "edition_count": 2,
+   "first_publish_year": 2000,
+   "key": "/works/OL1949557W",
+   "title": "The Three Strange Travellers"
+  },
+  {
+   "author_name": [
+    "Enid Blyton"
+   ],
+   "edition_count": 1,
+   "first_publish_year": 2006,
+   "key": "/works/OL37999191W",
+   "title": "The Three Strange Travellers and other stories"
+  },
+  {
+   "author_name": [
+    "Robinson Crusoe"
+   ],
+   "edition_count": 5,
+   "first_publish_year": 2018,
+   "key": "/works/OL24362303W",
+   "title": "The Farther Adventures of Robinson Crusoe; Being the Second and Last Part of His Life, and of the Strange Surprising Account of His Travels Round Three Parts of the Globe"
+  },
+  {
+   "author_name": [
+    "Daniel Defoe"
+   ],
+   "edition_count": 1,
+   "first_publish_year": 2018,
+   "key": "/works/OL24793543W",
+   "title": "The Farther Adventures of Robinson Crusoe, Being the Second and Last Part of His Life, and Strange Surprizing Accounts of His Travels Round Three ... the Second Edition. to Which Is Added a Map"
+  }
+ ]
+}

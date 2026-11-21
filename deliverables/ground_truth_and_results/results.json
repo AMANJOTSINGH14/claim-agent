@@ -1,0 +1,525 @@
+{
+  "sweep_id": "sw-20261120-232219-4ca088",
+  "label": "official",
+  "packet": "data/sweeps/sw-20261120-232219-4ca088/packet/claim_packet.json",
+  "scored_at": "2026-11-20T23:33:42-0500",
+  "price_sheet": "prices.csv",
+  "metrics": [
+    {
+      "metric": "1. physical book count within 5%",
+      "numerator": 8,
+      "denominator": 8,
+      "observed": 0.0,
+      "target": "<= 0.05",
+      "pass": true,
+      "note": "predicted physical books incl. claimant-excluded"
+    },
+    {
+      "metric": "2. identification: >=70% of human-legible spines correct, <=3% confidently wrong",
+      "numerator": 7,
+      "denominator": 8,
+      "observed": {
+        "correct": 0.875,
+        "confidently_wrong": 0.0,
+        "confidently_wrong_count": 0
+      },
+      "target": ">= 0.70 and <= 0.03",
+      "pass": true,
+      "confidence_policy": "confident = status identified (independently verified spine text + Open Library match >= 0.86); denominator = spines the operator marked human-legible",
+      "rows": [
+        {
+          "truth": "U1/S1/1",
+          "truth_title": "Mark (Crossway)",
+          "predicted": "pb-0007",
+          "predicted_title": null,
+          "result": "not identified / missing"
+        },
+        {
+          "truth": "U1/S1/2",
+          "truth_title": "Disciplines of a Godly Man",
+          "predicted": "pb-0008",
+          "predicted_title": "Disciplines of a godly man",
+          "result": "correct"
+        },
+        {
+          "truth": "U1/S1/3",
+          "truth_title": "No God but One: Allah or Jesus?",
+          "predicted": "pb-0004",
+          "predicted_title": "No God but one",
+          "result": "correct"
+        },
+        {
+          "truth": "U1/S1/4",
+          "truth_title": "With: Reimagining the Way You Relate to God",
+          "predicted": "pb-0005",
+          "predicted_title": "With",
+          "result": "correct"
+        },
+        {
+          "truth": "U1/S1/5",
+          "truth_title": "The Ikigai Journey",
+          "predicted": "pb-0003",
+          "predicted_title": "The Ikigai Journey",
+          "result": "correct"
+        },
+        {
+          "truth": "U1/S1/6",
+          "truth_title": "The Hiding Place",
+          "predicted": "pb-0001",
+          "predicted_title": "The Hiding Place",
+          "result": "correct"
+        },
+        {
+          "truth": "U1/S1/7",
+          "truth_title": "Holy Bible, New King James Version",
+          "predicted": "pb-0002",
+          "predicted_title": "Holy Bible",
+          "result": "correct"
+        },
+        {
+          "truth": "U1/S1/8",
+          "truth_title": "Every Man's Bible",
+          "predicted": "pb-0006",
+          "predicted_title": "Every Man's Bible",
+          "result": "correct"
+        }
+      ],
+      "exclusions": "0 not human-legible"
+    },
+    {
+      "metric": "3. spine height and thickness within 15%",
+      "numerator": 6,
+      "denominator": 8,
+      "observed": 0.75,
+      "target": "within 15% on both, per book",
+      "pass": false,
+      "rows": [
+        {
+          "truth": "U1/S1/1",
+          "title": "Mark (Crossway)",
+          "predicted": "pb-0007",
+          "height_mm": [
+            "200",
+            198.0
+          ],
+          "height_err": 0.01,
+          "thickness_mm": [
+            "8",
+            8.0
+          ],
+          "thickness_err": 0.0,
+          "pass": true
+        },
+        {
+          "truth": "U1/S1/2",
+          "title": "Disciplines of a Godly Man",
+          "predicted": "pb-0008",
+          "height_mm": [
+            "225",
+            229.0
+          ],
+          "height_err": 0.018,
+          "thickness_mm": [
+            "20",
+            20.0
+          ],
+          "thickness_err": 0.0,
+          "pass": true
+        },
+        {
+          "truth": "U1/S1/3",
+          "title": "No God but One: Allah or Jesus?",
+          "predicted": "pb-0004",
+          "height_mm": [
+            "210",
+            207.0
+          ],
+          "height_err": 0.014,
+          "thickness_mm": [
+            "17",
+            16.0
+          ],
+          "thickness_err": 0.059,
+          "pass": true
+        },
+        {
+          "truth": "U1/S1/4",
+          "title": "With: Reimagining the Way You Relate to God",
+          "predicted": "pb-0005",
+          "height_mm": [
+            "210",
+            208.0
+          ],
+          "height_err": 0.01,
+          "thickness_mm": [
+            "16",
+            14.0
+          ],
+          "thickness_err": 0.125,
+          "pass": true
+        },
+        {
+          "truth": "U1/S1/5",
+          "title": "The Ikigai Journey",
+          "predicted": "pb-0003",
+          "height_mm": [
+            "200",
+            196.0
+          ],
+          "height_err": 0.02,
+          "thickness_mm": [
+            "20",
+            18.0
+          ],
+          "thickness_err": 0.1,
+          "pass": true
+        },
+        {
+          "truth": "U1/S1/6",
+          "title": "The Hiding Place",
+          "predicted": "pb-0001",
+          "height_mm": [
+            "175",
+            157.0
+          ],
+          "height_err": 0.103,
+          "thickness_mm": [
+            "18",
+            13.0
+          ],
+          "thickness_err": 0.278,
+          "pass": false
+        },
+        {
+          "truth": "U1/S1/7",
+          "title": "Holy Bible, New King James Version",
+          "predicted": "pb-0002",
+          "height_mm": [
+            "170",
+            161.0
+          ],
+          "height_err": 0.053,
+          "thickness_mm": [
+            "35",
+            46.0
+          ],
+          "thickness_err": 0.314,
+          "pass": false
+        },
+        {
+          "truth": "U1/S1/8",
+          "title": "Every Man's Bible",
+          "predicted": "pb-0006",
+          "height_mm": [
+            "205",
+            210.0
+          ],
+          "height_err": 0.024,
+          "thickness_mm": [
+            "40",
+            35.0
+          ],
+          "thickness_err": 0.125,
+          "pass": true
+        }
+      ],
+      "share_bar": true,
+      "note": "a missing measurement counts as a fail"
+    },
+    {
+      "metric": "4. book prices within 25% (new asking prices)",
+      "numerator": 6,
+      "denominator": 8,
+      "observed": 0.75,
+      "target": "within 25% per hand-checked book",
+      "pass": false,
+      "rows": [
+        {
+          "truth": "U1/S1/1",
+          "title": "Mark (Crossway)",
+          "truth_new": "6.99 USD",
+          "truth_url": "https://www.barnesandnoble.com/w/esv-scripture-journal-crossway/1127194511?ean=9781433560859",
+          "truth_date": "2026-11-20",
+          "predicted": null,
+          "predicted_url": null,
+          "predicted_date": null,
+          "rel_error": null,
+          "pass": false,
+          "missing_quote": true,
+          "source_type_mismatch": false
+        },
+        {
+          "truth": "U1/S1/2",
+          "title": "Disciplines of a Godly Man",
+          "truth_new": "18.99 USD",
+          "truth_url": "https://www.barnesandnoble.com/w/disciplines-of-a-godly-man-r-kent-hughes/1116961797?ean=9781433561306",
+          "truth_date": "2026-11-20",
+          "predicted": "18.99 USD",
+          "predicted_url": "https://www.barnesandnoble.com/w/disciplines-of-a-godly-man-r-kent-hughes/1116961797?ean=9781433561306",
+          "predicted_date": "2026-11-20T15:08:12-0500",
+          "rel_error": 0.0,
+          "pass": true,
+          "missing_quote": false,
+          "source_type_mismatch": false
+        },
+        {
+          "truth": "U1/S1/3",
+          "title": "No God but One: Allah or Jesus?",
+          "truth_new": "19.99 USD",
+          "truth_url": "https://www.gospelpublishers.com/usa/product/no-god-but-one/",
+          "truth_date": "2026-11-19",
+          "predicted": "22.99 USD",
+          "predicted_url": "https://www.barnesandnoble.com/w/no-god-but-one-nabeel-qureshi/1122965060?ean=9780310522553",
+          "predicted_date": "2026-11-20T15:08:08-0500",
+          "rel_error": 0.15,
+          "pass": true,
+          "missing_quote": false,
+          "source_type_mismatch": false
+        },
+        {
+          "truth": "U1/S1/4",
+          "title": "With: Reimagining the Way You Relate to God",
+          "truth_new": "19.99 USD",
+          "truth_url": "https://www.barnesandnoble.com/w/with-skye-jethani/1102583538?ean=9781595553799",
+          "truth_date": "2026-11-20",
+          "predicted": "19.99 USD",
+          "predicted_url": "https://www.barnesandnoble.com/w/with-skye-jethani/1102583538?ean=9781595553799",
+          "predicted_date": "2026-11-20T15:08:08-0500",
+          "rel_error": 0.0,
+          "pass": true,
+          "missing_quote": false,
+          "source_type_mismatch": false
+        },
+        {
+          "truth": "U1/S1/5",
+          "title": "The Ikigai Journey",
+          "truth_new": "15.99 USD",
+          "truth_url": "https://www.barnesandnoble.com/w/the-ikigai-journey-hector-garcia/1135161120?ean=9784805315996",
+          "truth_date": "2026-11-20",
+          "predicted": "15.99 USD",
+          "predicted_url": "https://www.barnesandnoble.com/w/the-ikigai-journey-hector-garcia/1135161120?ean=9784805315996",
+          "predicted_date": "2026-11-20T15:08:08-0500",
+          "rel_error": 0.0,
+          "pass": true,
+          "missing_quote": false,
+          "source_type_mismatch": false
+        },
+        {
+          "truth": "U1/S1/6",
+          "title": "The Hiding Place",
+          "truth_new": "9.99 USD",
+          "truth_url": "https://www.barnesandnoble.com/w/the-hiding-place-corrie-ten-boom/1137831747?ean=9780553256697",
+          "truth_date": "2026-11-20",
+          "predicted": "9.99 USD",
+          "predicted_url": "https://www.barnesandnoble.com/w/the-hiding-place-corrie-ten-boom/1137831747?ean=9780553256697",
+          "predicted_date": "2026-11-20T15:08:07-0500",
+          "rel_error": 0.0,
+          "pass": true,
+          "missing_quote": false,
+          "source_type_mismatch": false
+        },
+        {
+          "truth": "U1/S1/7",
+          "title": "Holy Bible, New King James Version",
+          "truth_new": "24.99 USD",
+          "truth_url": "https://www.barnesandnoble.com/w/nkjv-thinline-bible-compact-leathersoft-burgundy-red-letter-comfort-print-thomas-nelson/1141620654?ean=9780718075552",
+          "truth_date": "2026-11-20",
+          "predicted": null,
+          "predicted_url": null,
+          "predicted_date": null,
+          "rel_error": null,
+          "pass": false,
+          "missing_quote": true,
+          "source_type_mismatch": false
+        },
+        {
+          "truth": "U1/S1/8",
+          "title": "Every Man's Bible",
+          "truth_new": "59.99 USD",
+          "truth_url": "https://www.barnesandnoble.com/w/every-mans-bible-nlt-deluxe-messenger-edition-new-living-translation/1148105594?ean=9781414381084",
+          "truth_date": "2026-11-20",
+          "predicted": "59.99 USD",
+          "predicted_url": "https://www.barnesandnoble.com/w/every-mans-bible-nlt-new-living-translation/1148105595?ean=9781496466341",
+          "predicted_date": "2026-11-20T15:08:52-0500",
+          "rel_error": 0.0,
+          "pass": true,
+          "missing_quote": false,
+          "source_type_mismatch": false
+        }
+      ],
+      "share_bar": true,
+      "coverage": "6/8 with a predicted quote"
+    },
+    {
+      "metric": "5. >=80% of non-book items found with the correct category",
+      "numerator": 8,
+      "denominator": 9,
+      "observed": 0.8889,
+      "target": ">= 0.80",
+      "pass": true,
+      "rows": [
+        {
+          "truth": "phone",
+          "truth_category": "electronics",
+          "predicted": "it-0005",
+          "predicted_description": "black smartphone",
+          "predicted_category": "electronics",
+          "match_basis": "description",
+          "similarity": 1.0,
+          "pass": true,
+          "unmatched_same_category": null
+        },
+        {
+          "truth": "laptop",
+          "truth_category": "electronics",
+          "predicted": "it-0010",
+          "predicted_description": "black laptop",
+          "predicted_category": "electronics",
+          "match_basis": "description",
+          "similarity": 1.0,
+          "pass": true,
+          "unmatched_same_category": null
+        },
+        {
+          "truth": "lamp",
+          "truth_category": "lamp",
+          "predicted": "it-0011",
+          "predicted_description": "cylindrical table lamp",
+          "predicted_category": "lamp",
+          "match_basis": "description",
+          "similarity": 1.0,
+          "pass": true,
+          "unmatched_same_category": null
+        },
+        {
+          "truth": "chair",
+          "truth_category": "furniture",
+          "predicted": "it-0009",
+          "predicted_description": "black folding chair",
+          "predicted_category": "furniture",
+          "match_basis": "description",
+          "similarity": 1.0,
+          "pass": true,
+          "unmatched_same_category": null
+        },
+        {
+          "truth": "face wash",
+          "truth_category": "other",
+          "predicted": null,
+          "predicted_description": null,
+          "predicted_category": null,
+          "match_basis": null,
+          "similarity": null,
+          "pass": false,
+          "unmatched_same_category": [
+            "hand holding a white card",
+            "tube of lotion",
+            "cardboard box",
+            "laundry detergent bottle",
+            "small cardboard box",
+            "cardboard box"
+          ]
+        },
+        {
+          "truth": "body wash",
+          "truth_category": "other",
+          "predicted": "it-0004",
+          "predicted_description": "large white body wash bottle",
+          "predicted_category": "other",
+          "match_basis": "description",
+          "similarity": 1.0,
+          "pass": true,
+          "unmatched_same_category": null
+        },
+        {
+          "truth": "wallet",
+          "truth_category": "other",
+          "predicted": "it-0007",
+          "predicted_description": "brown leather wallet",
+          "predicted_category": "other",
+          "match_basis": "description",
+          "similarity": 1.0,
+          "pass": true,
+          "unmatched_same_category": null
+        },
+        {
+          "truth": "headset",
+          "truth_category": "electronics",
+          "predicted": "it-0006",
+          "predicted_description": "black over-ear headphones",
+          "predicted_category": "electronics",
+          "match_basis": "category only (check by hand)",
+          "similarity": 0.0,
+          "pass": true,
+          "unmatched_same_category": null
+        },
+        {
+          "truth": "pen",
+          "truth_category": "other",
+          "predicted": "it-0003",
+          "predicted_description": "blue marker pen",
+          "predicted_category": "other",
+          "match_basis": "description",
+          "similarity": 1.0,
+          "pass": true,
+          "unmatched_same_category": null
+        }
+      ],
+      "extra_predicted_items": 8,
+      "note": "paired by description; a shared category alone pairs only specific categories, never 'other'; unpaired truth items list unpaired predictions of their category for a hand check"
+    },
+    {
+      "metric": "6. floor area within 10%",
+      "numerator": null,
+      "denominator": null,
+      "observed": null,
+      "target": "<= 0.1",
+      "pass": null,
+      "note": "withheld: ['shelved wall area: no shelving unit measured', 'floor area: fewer than two walls measured', 'wall area: needs the room perimeter and the ceiling height']"
+    },
+    {
+      "metric": "7. wall area within 15% (walls shown only; no floor measured)",
+      "numerator": 2.31,
+      "denominator": 2.156,
+      "observed": 0.0714,
+      "target": "<= 0.15",
+      "pass": true,
+      "note": null
+    },
+    {
+      "metric": "8. complete packet under 5 minutes after Finish",
+      "numerator": 84.81,
+      "denominator": 300,
+      "observed": 84.81,
+      "target": "< 300 s",
+      "pass": true
+    }
+  ],
+  "pairing": {
+    "U1/S1": "region-1/row-1"
+  },
+  "unpaired_predicted_rows": [],
+  "rows_paired_in_reverse": [],
+  "truth_warnings": [],
+  "extras": {
+    "ceiling_height": {
+      "truth_m": 2.27,
+      "predicted_m": 2.3,
+      "rel_error": 0.0132,
+      "note": null
+    },
+    "floor_width": {
+      "truth_m": 0.9,
+      "predicted_m": 0.84,
+      "rel_error": 0.0667
+    }
+  },
+  "extra_predicted_books": [],
+  "sample_sizes": {
+    "books": 8,
+    "legible": 8,
+    "spines_measured": 8,
+    "prices_checked": 8,
+    "items": 9
+  }
+}

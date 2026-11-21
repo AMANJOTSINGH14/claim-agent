@@ -1,0 +1,9 @@
+{
+ "query": {
+  "title": "the famous five 4 five go to smuggler's top",
+  "author": "enid blyton"
+ },
+ "retrieved_at": "2026-11-19T12:11:55-0500",
+ "url": "https://openlibrary.org/search.json?title=the+famous+five+4+five+go+to+smuggler%27s+top&fields=key%2Ctitle%2Cauthor_name%2Cfirst_publish_year%2Cedition_count&limit=5&author=enid+blyton",
+ "docs": []
+}

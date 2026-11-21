@@ -1,0 +1,19 @@
+{
+ "query": {
+  "title": "the bed that ran away",
+  "author": null
+ },
+ "retrieved_at": "2026-11-19T12:11:25-0500",
+ "url": "https://openlibrary.org/search.json?title=the+bed+that+ran+away&fields=key%2Ctitle%2Cauthor_name%2Cfirst_publish_year%2Cedition_count&limit=5",
+ "docs": [
+  {
+   "author_name": [
+    "Enid Blyton"
+   ],
+   "edition_count": 3,
+   "first_publish_year": 2000,
+   "key": "/works/OL1948219W",
+   "title": "The Bed That Ran Away and Other Stories"
+  }
+ ]
+}

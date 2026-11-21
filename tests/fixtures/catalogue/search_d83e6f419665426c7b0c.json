@@ -1,0 +1,28 @@
+{
+ "query": {
+  "title": "the six bad boys",
+  "author": null
+ },
+ "retrieved_at": "2026-11-19T12:12:10-0500",
+ "url": "https://openlibrary.org/search.json?title=the+six+bad+boys&fields=key%2Ctitle%2Cauthor_name%2Cfirst_publish_year%2Cedition_count&limit=5",
+ "docs": [
+  {
+   "author_name": [
+    "Enid Blyton"
+   ],
+   "edition_count": 9,
+   "first_publish_year": 1951,
+   "key": "/works/OL1949467W",
+   "title": "The six bad boys"
+  },
+  {
+   "author_name": [
+    "Enid Blyton"
+   ],
+   "edition_count": 1,
+   "first_publish_year": 1955,
+   "key": "/works/OL38912991W",
+   "title": "The Six Bad Boys"
+  }
+ ]
+}

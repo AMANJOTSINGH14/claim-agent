@@ -1,0 +1,28 @@
+{
+ "query": {
+  "title": "adventures of the six cousins",
+  "author": "enid blyton"
+ },
+ "retrieved_at": "2026-11-19T12:10:04-0500",
+ "url": "https://openlibrary.org/search.json?title=adventures+of+the+six+cousins&fields=key%2Ctitle%2Cauthor_name%2Cfirst_publish_year%2Cedition_count&limit=5&author=enid+blyton",
+ "docs": [
+  {
+   "author_name": [
+    "Enid Blyton"
+   ],
+   "edition_count": 3,
+   "first_publish_year": 1997,
+   "key": "/works/OL1948179W",
+   "title": "Adventures of the Six Cousins"
+  },
+  {
+   "author_name": [
+    "Enid Blyton"
+   ],
+   "edition_count": 1,
+   "first_publish_year": 1991,
+   "key": "/works/OL37808535W",
+   "title": "A Bumper Book of Enid Blyton Animal Stories (The Children at Green Meadows / Six Cousins at Mistletoe Farm / More Adventures on Willow Farm)"
+  }
+ ]
+}

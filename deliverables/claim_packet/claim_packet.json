@@ -1,0 +1,4160 @@
+{
+  "schema_version": "claim-packet-v0.1",
+  "label": "live sweep",
+  "sweep": {
+    "id": "sw-20261120-232219-4ca088",
+    "captured_at": "2026-11-20T23:22:19-05:00",
+    "device": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6.1 Mobile/15E148 Safari/604.1",
+    "duration_s": 122.5,
+    "country": "US",
+    "currency": "USD",
+    "mode": "live"
+  },
+  "room": {
+    "length_m": null,
+    "width_m": 0.84,
+    "height_m": 2.3,
+    "floor_area_m2": null,
+    "floor_area_ft2": null,
+    "wall_area_m2": null,
+    "wall_area_ft2": null,
+    "shelved_wall_area_m2": null,
+    "shelved_wall_area_ft2": null,
+    "scale_method": "a sheet of paper (180 x 240 mm, measured by the claimant) stuck flat on each wall; page and wall corners located in the photo, page edges refined; planar homography (no depth sensor); ceiling-edge measurements use architectural lines to constrain perspective",
+    "confidence": null,
+    "shape": null,
+    "supporting_photos": [
+      "fr-0013",
+      "fr-0014"
+    ],
+    "walls_measured": 1,
+    "withheld": [
+      "shelved wall area: no shelving unit measured",
+      "floor area: fewer than two walls measured",
+      "wall area: needs the room perimeter and the ceiling height"
+    ],
+    "walls_shown": [
+      {
+        "photo": "fr-0013",
+        "width_m": 1.01,
+        "height_m": 2.3,
+        "area_m2": 2.31
+      }
+    ],
+    "walls_shown_area_m2": 2.31,
+    "walls_shown_area_ft2": 24.9,
+    "measurements": [
+      {
+        "photo": "fr-0001",
+        "kind": "unit",
+        "ok": false,
+        "reason": "not all unit corners visible (top_left, top_right)",
+        "model": "gemini-3.1-flash-lite",
+        "cache": "fresh",
+        "reference": "id_card"
+      },
+      {
+        "photo": "fr-0013",
+        "kind": "wall",
+        "ok": false,
+        "reason": "not all wall corners visible (model said hidden)",
+        "model": "gemini-3.1-flash-lite",
+        "cache": "hit",
+        "reference": "paper"
+      },
+      {
+        "photo": "fr-0013",
+        "kind": "wall_height",
+        "ok": true,
+        "height_m": 2.283,
+        "height_points_yx_1000": {
+          "floor_below": [
+            835,
+            515
+          ],
+          "ceiling_above": [
+            40,
+            515
+          ]
+        },
+        "width_m": 1.012,
+        "ceiling_ends_px": [
+          [
+            428.7891540527344,
+            169.00978088378906
+          ],
+          [
+            1916.439697265625,
+            130.51670837402344
+          ]
+        ],
+        "plane_px_to_mm": [
+          [
+            0.776150867750191,
+            0.00698848258235477,
+            -831.3508528844162
+          ],
+          [
+            -0.015188725364621906,
+            0.7210740974171386,
+            -813.1242053745368
+          ],
+          [
+            -1.9975528501825e-06,
+            -7.996877237958162e-05,
+            1.1556974000469937
+          ]
+        ],
+        "width_basis": "ceiling junctions and page scale constrained by architectural lines",
+        "model": "gemini-3.1-flash-lite",
+        "cache": "hit",
+        "reference": "paper"
+      },
+      {
+        "photo": "fr-0013",
+        "kind": "floor_width",
+        "reference": "paper",
+        "ok": true,
+        "floor_width_m": 0.844,
+        "floor_points_yx_1000": {
+          "floor_left": [
+            845,
+            275
+          ],
+          "floor_right": [
+            845,
+            725
+          ]
+        },
+        "basis": "floor corners checked against the measured wall junctions and the page scale",
+        "model": "gemini-3.1-flash-lite",
+        "cache": "fresh"
+      },
+      {
+        "photo": "fr-0014",
+        "kind": "wall",
+        "ok": false,
+        "reason": "not all wall corners visible (model said hidden)",
+        "model": "gemini-3.1-flash-lite",
+        "cache": "hit",
+        "reference": "paper"
+      },
+      {
+        "photo": "fr-0014",
+        "kind": "wall_height",
+        "ok": true,
+        "height_m": 2.309,
+        "height_points_yx_1000": {
+          "floor_below": [
+            905,
+            515
+          ],
+          "ceiling_above": [
+            142,
+            515
+          ]
+        },
+        "width_m": 1.003,
+        "ceiling_ends_px": [
+          [
+            507.5809631347656,
+            550.4619750976562
+          ],
+          [
+            1853.671875,
+            530.5153198242188
+          ]
+        ],
+        "plane_px_to_mm": [
+          [
+            0.7939774400138224,
+            0.016863334351179166,
+            -871.4908192603019
+          ],
+          [
+            -0.026173661345895365,
+            0.7590957365692852,
+            -1058.1423539023297
+          ],
+          [
+            -9.078777858111578e-07,
+            -4.8465651036278345e-05,
+            1.0940345579983304
+          ]
+        ],
+        "width_basis": "ceiling junctions and page scale constrained by architectural lines",
+        "model": "gemini-3.1-flash-lite",
+        "cache": "hit",
+        "reference": "paper"
+      },
+      {
+        "photo": "fr-0014",
+        "kind": "floor_width",
+        "reference": "paper",
+        "ok": true,
+        "floor_width_m": 0.914,
+        "floor_points_yx_1000": {
+          "floor_left": [
+            915,
+            253
+          ],
+          "floor_right": [
+            915,
+            745
+          ]
+        },
+        "basis": "floor corners checked against the measured wall junctions and the page scale",
+        "model": "gemini-3.1-flash-lite",
+        "cache": "fresh"
+      },
+      {
+        "wall": "fr-0013",
+        "same_wall_photos": [
+          "fr-0013",
+          "fr-0014"
+        ],
+        "why": [
+          "the photos align (pages masked out)"
+        ]
+      }
+    ],
+    "floor_width_m": 0.84,
+    "floor_width_photo": "fr-0013",
+    "width_basis": "floor width along the wall photographed"
+  },
+  "books": [
+    {
+      "id": "pb-0001",
+      "frame_id": "fr-0004",
+      "shelf": "region-1/row-1",
+      "position": 6,
+      "position_order": "top to bottom",
+      "status": "identified",
+      "title": "The Hiding Place",
+      "author": "Corrie ten Boom, Elizabeth Sherrill, John Sherrill, John Scherrill, Jill De Haan, Daniel Strange",
+      "edition": null,
+      "isbn": null,
+      "isbn_basis": null,
+      "publisher": "BANTAM BOOKS NONFICTION",
+      "spine_height_cm": 15.7,
+      "spine_thickness_cm": 1.3,
+      "id_confidence": 1.0,
+      "replacement_cost": {
+        "amount": "9.99",
+        "currency": "USD",
+        "source": "Barnes & Noble",
+        "url": "https://www.barnesandnoble.com/w/the-hiding-place-corrie-ten-boom/1137831747?ean=9780553256697",
+        "retrieved_at": "2026-11-20T15:08:07-0500",
+        "converted": false,
+        "original": null,
+        "fx": null,
+        "condition": "new",
+        "price_type": "asking price (retail listing)",
+        "match_basis": "same work, ISBN 9780553256697 (1984 edition) - an equivalent copy, not necessarily the claimant's edition"
+      },
+      "used_value": null,
+      "observed": {
+        "box_2d": [
+          573,
+          123,
+          614,
+          708
+        ],
+        "pose": "horizontal",
+        "legibility": "legible",
+        "visible_text": "CORRIE TEN BOOM / THE HIDING PLACE / BANTAM BOOKS NONFICTION",
+        "title_text": "THE HIDING PLACE",
+        "author_text": "CORRIE TEN BOOM",
+        "publisher_text": "BANTAM BOOKS NONFICTION",
+        "edition_cues": [],
+        "binding": "paperback",
+        "cut_off": false,
+        "confidence": 0.95,
+        "reader": [
+          {
+            "tile": [
+              0,
+              2160
+            ],
+            "tile_sha256": "671195a828a4e1d33ccb30553ff2f8f3a4b33b6c7fe69ab79958cb29e7395043",
+            "model": "gemini-3.1-flash-lite",
+            "cache": "fresh",
+            "answered_at": "2026-11-20T23:23:21-05:00",
+            "latency_s": 7.91,
+            "usage": {
+              "prompt": 1299,
+              "response": 1246,
+              "thoughts": null,
+              "total": 2545
+            },
+            "attempts": [
+              "ok"
+            ]
+          }
+        ],
+        "reader_version": "spines-v3+94d0bae485",
+        "verification": {
+          "verifier_text": "THE HIDING PLACE CORRIE TEN BOOM BANTAM BOOKS NONFICTION",
+          "title_support": 1.0,
+          "text_support": 1.0,
+          "verified": true
+        },
+        "crop_ref": "crops/fr-0004/000.jpg",
+        "frame_id": "fr-0004",
+        "index": 0,
+        "text_verified": true
+      },
+      "identification": {
+        "matched": true,
+        "score": 1.0,
+        "catalogue": "openlibrary",
+        "lookup_source": "cache",
+        "lookup_url": "https://openlibrary.org/search.json?title=the+hiding+place&fields=key%2Ctitle%2Cauthor_name%2Cfirst_publish_year%2Cedition_count&limit=5&author=corrie+ten+boom",
+        "retrieved_at": "2026-11-19T12:19:48-0500",
+        "reason": null,
+        "work_key": "/works/OL1915012W",
+        "title": "The Hiding Place",
+        "authors": [
+          "Corrie ten Boom",
+          "Elizabeth Sherrill",
+          "John Sherrill",
+          "John Scherrill",
+          "Jill De Haan",
+          "Daniel Strange"
+        ],
+        "first_publish_year": 1971,
+        "query": "THE HIDING PLACE"
+      },
+      "seen_in": [
+        "fr-0001",
+        "fr-0003",
+        "fr-0004",
+        "fr-0007"
+      ],
+      "sightings": [
+        {
+          "frame_id": "fr-0001",
+          "index": 0,
+          "visible_text": "CORRIE TEN / OM / THE HIDING PLACE / BANTAM BOOKS NONFICTION",
+          "publisher_text": "BANTAM BOOKS NONFICTION",
+          "legibility": "legible",
+          "text_verified": true,
+          "box_2d": [
+            672,
+            128,
+            714,
+            771
+          ],
+          "crop_ref": "crops/fr-0001/000.jpg"
+        },
+        {
+          "frame_id": "fr-0003",
+          "index": 1,
+          "visible_text": "CORRIE / TEN / BOOM / THE HIDING PLACE / NONFICTION",
+          "publisher_text": null,
+          "legibility": "legible",
+          "text_verified": true,
+          "box_2d": [
+            663,
+            84,
+            707,
+            701
+          ],
+          "crop_ref": "crops/fr-0003/001.jpg"
+        },
+        {
+          "frame_id": "fr-0004",
+          "index": 0,
+          "visible_text": "CORRIE TEN BOOM / THE HIDING PLACE / BANTAM BOOKS NONFICTION",
+          "publisher_text": "BANTAM BOOKS NONFICTION",
+          "legibility": "legible",
+          "text_verified": true,
+          "box_2d": [
+            573,
+            123,
+            614,
+            708
+          ],
+          "crop_ref": "crops/fr-0004/000.jpg"
+        },
+        {
+          "frame_id": "fr-0007",
+          "index": 0,
+          "visible_text": "CORRIE TEN OM / THE HIDING PLACE / BANTAM BOOKS NONFICTION",
+          "publisher_text": "BANTAM BOOKS NONFICTION",
+          "legibility": "legible",
+          "text_verified": true,
+          "box_2d": [
+            402,
+            213,
+            455,
+            781
+          ],
+          "crop_ref": "crops/fr-0007/000.jpg"
+        }
+      ],
+      "claimant_statements": [],
+      "flags": [],
+      "review_reason": null,
+      "measurement": {
+        "basis": "bank-card-size card in fr-0001 on the shelf plane of region-1",
+        "scale_basis": "bank-card-size card assumed to be the standard 85.60 x 53.98 mm (ISO/IEC 7810 ID-1; not measured)",
+        "edge_refined": true,
+        "frame_id": "fr-0001",
+        "thickness_frames": [
+          "fr-0003",
+          "fr-0004",
+          "fr-0007"
+        ]
+      },
+      "frame_ref": "frames/fr-0004.jpg",
+      "pricing": {
+        "market": "US",
+        "status": "priced",
+        "editions_considered": 1,
+        "comparables": [
+          {
+            "retailer": "Barnes & Noble",
+            "url": "https://www.barnesandnoble.com/w/?ean=9780553256697",
+            "isbn": "9780553256697",
+            "status": "fetched",
+            "retrieved_at": "2026-11-20T15:08:07-0500",
+            "http": 200,
+            "offers": [
+              {
+                "amount": "9.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "The Hiding Place: The Triumphant True Story of Corrie Ten Boom",
+                "format": "Paperback",
+                "verified": true,
+                "rejected_because": []
+              },
+              {
+                "amount": "9.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "The Hiding Place: The Triumphant True Story of Corrie Ten Boom",
+                "format": null,
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN"
+                ]
+              }
+            ],
+            "cache": "hit",
+            "edition_year": 1984,
+            "edition_format": "Mass Market Paperback"
+          }
+        ],
+        "used_value_status": "no_source: used market values require a separate used-price lookup"
+      }
+    },
+    {
+      "id": "pb-0002",
+      "frame_id": "fr-0001",
+      "shelf": "region-1/row-1",
+      "position": 7,
+      "position_order": "top to bottom",
+      "status": "identified",
+      "title": "Holy Bible",
+      "author": "KJV",
+      "edition": null,
+      "isbn": null,
+      "isbn_basis": null,
+      "publisher": null,
+      "spine_height_cm": 16.1,
+      "spine_thickness_cm": 4.6,
+      "id_confidence": 1.0,
+      "replacement_cost": null,
+      "used_value": null,
+      "observed": {
+        "box_2d": [
+          718,
+          121,
+          836,
+          779
+        ],
+        "pose": "horizontal",
+        "legibility": "legible",
+        "visible_text": "NKJV / NEW KING JAMES VERSION / HOLY BIBLE",
+        "title_text": "HOLY BIBLE",
+        "author_text": null,
+        "publisher_text": null,
+        "edition_cues": [
+          "NEW KING JAMES VERSION"
+        ],
+        "binding": "leather_like",
+        "cut_off": false,
+        "confidence": 1.0,
+        "reader": [
+          {
+            "tile": [
+              0,
+              2160
+            ],
+            "tile_sha256": "2ca02ce36f844d310bc37e1d19b0e1bca53c987b6fa1bbbef54f81d5d924d4e2",
+            "model": "gemini-3.1-flash-lite",
+            "cache": "fresh",
+            "answered_at": "2026-11-20T23:23:12-05:00",
+            "latency_s": 13.81,
+            "usage": {
+              "prompt": 1299,
+              "response": 1267,
+              "thoughts": null,
+              "total": 2566
+            },
+            "attempts": [
+              "ok"
+            ]
+          }
+        ],
+        "reader_version": "spines-v3+94d0bae485",
+        "verification": {
+          "verifier_text": "NEW KING JAMES VERSION HOLY BIBLE",
+          "title_support": 1.0,
+          "text_support": 0.86,
+          "verified": true
+        },
+        "crop_ref": "crops/fr-0001/001.jpg",
+        "frame_id": "fr-0001",
+        "index": 1,
+        "text_verified": true
+      },
+      "identification": {
+        "matched": true,
+        "score": 1.0,
+        "catalogue": "openlibrary",
+        "lookup_source": "cache",
+        "lookup_url": "https://openlibrary.org/search.json?title=holy+bible&fields=key%2Ctitle%2Cauthor_name%2Cfirst_publish_year%2Cedition_count&limit=5",
+        "retrieved_at": "2026-11-20T15:07:27-0500",
+        "reason": null,
+        "work_key": "/works/OL21880441W",
+        "title": "Holy Bible",
+        "authors": [
+          "KJV"
+        ],
+        "first_publish_year": 2002,
+        "query": "HOLY BIBLE"
+      },
+      "seen_in": [
+        "fr-0001",
+        "fr-0003",
+        "fr-0004",
+        "fr-0007"
+      ],
+      "sightings": [
+        {
+          "frame_id": "fr-0001",
+          "index": 1,
+          "visible_text": "NKJV / NEW KING JAMES VERSION / HOLY BIBLE",
+          "publisher_text": null,
+          "legibility": "legible",
+          "text_verified": true,
+          "box_2d": [
+            718,
+            121,
+            836,
+            779
+          ],
+          "crop_ref": "crops/fr-0001/001.jpg"
+        },
+        {
+          "frame_id": "fr-0003",
+          "index": 0,
+          "visible_text": "NEW / KING JAMES / VERSION / HOLY / BIBLE",
+          "publisher_text": null,
+          "legibility": "legible",
+          "text_verified": true,
+          "box_2d": [
+            697,
+            74,
+            822,
+            706
+          ],
+          "crop_ref": "crops/fr-0003/000.jpg"
+        },
+        {
+          "frame_id": "fr-0004",
+          "index": 1,
+          "visible_text": "NKJV / NEW KING JAMES VERSION / HOLY BIBLE",
+          "publisher_text": null,
+          "legibility": "legible",
+          "text_verified": true,
+          "box_2d": [
+            614,
+            118,
+            716,
+            713
+          ],
+          "crop_ref": "crops/fr-0004/001.jpg"
+        },
+        {
+          "frame_id": "fr-0007",
+          "index": 1,
+          "visible_text": "NKJV / NEW KING JAMES VERSION / HOLY BIBLE",
+          "publisher_text": null,
+          "legibility": "legible",
+          "text_verified": true,
+          "box_2d": [
+            447,
+            214,
+            547,
+            781
+          ],
+          "crop_ref": "crops/fr-0007/001.jpg"
+        }
+      ],
+      "claimant_statements": [],
+      "flags": [],
+      "review_reason": null,
+      "measurement": {
+        "basis": "bank-card-size card in fr-0001 on the shelf plane of region-1",
+        "scale_basis": "bank-card-size card assumed to be the standard 85.60 x 53.98 mm (ISO/IEC 7810 ID-1; not measured)",
+        "edge_refined": false,
+        "frame_id": "fr-0001"
+      },
+      "frame_ref": "frames/fr-0001.jpg",
+      "pricing": {
+        "market": "US",
+        "status": "no_edition_with_isbn",
+        "editions_considered": 0,
+        "comparables": [],
+        "foreign_comparables": [],
+        "used_value_status": "no_source: used market values require a separate used-price lookup"
+      }
+    },
+    {
+      "id": "pb-0003",
+      "frame_id": "fr-0003",
+      "shelf": "region-1/row-1",
+      "position": 5,
+      "position_order": "top to bottom",
+      "status": "identified",
+      "title": "The Ikigai Journey",
+      "author": "Héctor García, Francesc Miralles",
+      "edition": null,
+      "isbn": null,
+      "isbn_basis": null,
+      "publisher": "TUTTLE",
+      "spine_height_cm": 19.6,
+      "spine_thickness_cm": 1.8,
+      "id_confidence": 1.0,
+      "replacement_cost": {
+        "amount": "15.99",
+        "currency": "USD",
+        "source": "Barnes & Noble",
+        "url": "https://www.barnesandnoble.com/w/the-ikigai-journey-hector-garcia/1135161120?ean=9784805315996",
+        "retrieved_at": "2026-11-20T15:08:08-0500",
+        "converted": false,
+        "original": null,
+        "fx": null,
+        "condition": "new",
+        "price_type": "asking price (retail listing)",
+        "match_basis": "same work, ISBN 9784805315996 (2020 edition) - an equivalent copy, not necessarily the claimant's edition"
+      },
+      "used_value": null,
+      "observed": {
+        "box_2d": [
+          594,
+          56,
+          665,
+          825
+        ],
+        "pose": "horizontal",
+        "legibility": "legible",
+        "visible_text": "TUTTLE / The IKIGAI Journey / Garcia / Miralles",
+        "title_text": "The IKIGAI Journey",
+        "author_text": "Garcia / Miralles",
+        "publisher_text": "TUTTLE",
+        "edition_cues": [],
+        "binding": "hardcover",
+        "cut_off": false,
+        "confidence": 0.98,
+        "reader": [
+          {
+            "tile": [
+              0,
+              2160
+            ],
+            "tile_sha256": "f2fa9c20f8ce4cce1772e4e8ae375c2ee87dedc1b53d7e319b271301be578e7b",
+            "model": "gemini-3.1-flash-lite",
+            "cache": "fresh",
+            "answered_at": "2026-11-20T23:23:15-05:00",
+            "latency_s": 7.47,
+            "usage": {
+              "prompt": 1299,
+              "response": 1238,
+              "thoughts": null,
+              "total": 2537
+            },
+            "attempts": [
+              "ok"
+            ]
+          }
+        ],
+        "reader_version": "spines-v3+94d0bae485",
+        "verification": {
+          "verifier_text": "The IKIGAI Journey Garcia Miralles TUTTLE",
+          "title_support": 1.0,
+          "text_support": 1.0,
+          "verified": true
+        },
+        "crop_ref": "crops/fr-0003/002.jpg",
+        "frame_id": "fr-0003",
+        "index": 2,
+        "text_verified": true
+      },
+      "identification": {
+        "matched": true,
+        "score": 1.0,
+        "catalogue": "openlibrary",
+        "lookup_source": "cache",
+        "lookup_url": "https://openlibrary.org/search.json?title=the+ikigai+journey&fields=key%2Ctitle%2Cauthor_name%2Cfirst_publish_year%2Cedition_count&limit=5&author=garcia+miralles",
+        "retrieved_at": "2026-11-20T15:07:37-0500",
+        "reason": null,
+        "work_key": "/works/OL21660362W",
+        "title": "The Ikigai Journey",
+        "authors": [
+          "Héctor García",
+          "Francesc Miralles"
+        ],
+        "first_publish_year": 2020,
+        "query": "The IKIGAI Journey"
+      },
+      "seen_in": [
+        "fr-0001",
+        "fr-0003",
+        "fr-0004",
+        "fr-0007"
+      ],
+      "sightings": [
+        {
+          "frame_id": "fr-0001",
+          "index": 2,
+          "visible_text": "TUTTLE / The IKIGAI Journey / García Miralles",
+          "publisher_text": "TUTTLE",
+          "legibility": "legible",
+          "text_verified": true,
+          "box_2d": [
+            604,
+            98,
+            667,
+            903
+          ],
+          "crop_ref": "crops/fr-0001/002.jpg"
+        },
+        {
+          "frame_id": "fr-0003",
+          "index": 2,
+          "visible_text": "TUTTLE / The IKIGAI Journey / Garcia / Miralles",
+          "publisher_text": "TUTTLE",
+          "legibility": "legible",
+          "text_verified": true,
+          "box_2d": [
+            594,
+            56,
+            665,
+            825
+          ],
+          "crop_ref": "crops/fr-0003/002.jpg"
+        },
+        {
+          "frame_id": "fr-0004",
+          "index": 3,
+          "visible_text": "TUTTLE / The IKIGAI Journey / Garcia Miralles",
+          "publisher_text": "TUTTLE",
+          "legibility": "legible",
+          "text_verified": true,
+          "box_2d": [
+            513,
+            96,
+            573,
+            827
+          ],
+          "crop_ref": "crops/fr-0004/003.jpg"
+        },
+        {
+          "frame_id": "fr-0007",
+          "index": 3,
+          "visible_text": "TUTTLE / The IKIGAI Journey / Garcia Miralles",
+          "publisher_text": "TUTTLE",
+          "legibility": "legible",
+          "text_verified": true,
+          "box_2d": [
+            349,
+            185,
+            405,
+            906
+          ],
+          "crop_ref": "crops/fr-0007/003.jpg"
+        }
+      ],
+      "claimant_statements": [],
+      "flags": [],
+      "review_reason": null,
+      "measurement": {
+        "basis": "bank-card-size card in fr-0001 on the shelf plane of region-1",
+        "scale_basis": "bank-card-size card assumed to be the standard 85.60 x 53.98 mm (ISO/IEC 7810 ID-1; not measured)",
+        "edge_refined": true,
+        "frame_id": "fr-0001",
+        "thickness_frames": [
+          "fr-0001",
+          "fr-0003",
+          "fr-0004",
+          "fr-0007"
+        ]
+      },
+      "frame_ref": "frames/fr-0003.jpg",
+      "pricing": {
+        "market": "US",
+        "status": "priced",
+        "editions_considered": 2,
+        "comparables": [
+          {
+            "retailer": "Barnes & Noble",
+            "url": "https://www.barnesandnoble.com/w/?ean=9780804855334",
+            "isbn": "9780804855334",
+            "status": "no_offer",
+            "retrieved_at": "2026-11-20T15:08:07-0500",
+            "http": 404,
+            "offers": [],
+            "cache": "hit",
+            "edition_year": 2021,
+            "edition_format": "hardcover"
+          },
+          {
+            "retailer": "Barnes & Noble",
+            "url": "https://www.barnesandnoble.com/w/?ean=9784805315996",
+            "isbn": "9784805315996",
+            "status": "fetched",
+            "retrieved_at": "2026-11-20T15:08:08-0500",
+            "http": 200,
+            "offers": [
+              {
+                "amount": "15.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "The Ikigai Journey: A Practical Guide to Finding Happiness and Purpose the Japanese Way",
+                "format": "Hardcover",
+                "verified": true,
+                "rejected_because": []
+              },
+              {
+                "amount": "19.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "The Ikigai Journey: A Practical Guide to Finding Happiness and Purpose the Japanese Way",
+                "format": "AudiobookFormat",
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN",
+                  "digital or audio edition of a physical book"
+                ]
+              },
+              {
+                "amount": "19.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "The Ikigai Journey: A Practical Guide to Finding Happiness and Purpose the Japanese Way",
+                "format": "AudiobookFormat",
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN",
+                  "digital or audio edition of a physical book"
+                ]
+              },
+              {
+                "amount": "15.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "Ikigai Journey: A Practical Guide to Finding Happiness and Purpose the Japanese Way",
+                "format": "EBook",
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN",
+                  "digital or audio edition of a physical book"
+                ]
+              },
+              {
+                "amount": "15.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "The Ikigai Journey: A Practical Guide to Finding Happiness and Purpose the Japanese Way",
+                "format": null,
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN"
+                ]
+              }
+            ],
+            "cache": "hit",
+            "edition_year": 2020,
+            "edition_format": null
+          }
+        ],
+        "used_value_status": "no_source: used market values require a separate used-price lookup"
+      }
+    },
+    {
+      "id": "pb-0004",
+      "frame_id": "fr-0004",
+      "shelf": "region-1/row-1",
+      "position": 3,
+      "position_order": "top to bottom",
+      "status": "identified",
+      "title": "No God but one",
+      "author": "Nabeel Qureshi",
+      "edition": null,
+      "isbn": null,
+      "isbn_basis": null,
+      "publisher": "ZON DER VAN",
+      "spine_height_cm": 20.7,
+      "spine_thickness_cm": 1.6,
+      "id_confidence": 1.0,
+      "replacement_cost": {
+        "amount": "22.99",
+        "currency": "USD",
+        "source": "Barnes & Noble",
+        "url": "https://www.barnesandnoble.com/w/no-god-but-one-nabeel-qureshi/1122965060?ean=9780310522553",
+        "retrieved_at": "2026-11-20T15:08:08-0500",
+        "converted": false,
+        "original": null,
+        "fx": null,
+        "condition": "new",
+        "price_type": "asking price (retail listing)",
+        "match_basis": "same work, ISBN 9780310522553 (2016 edition) - an equivalent copy, not necessarily the claimant's edition"
+      },
+      "used_value": null,
+      "observed": {
+        "box_2d": [
+          381,
+          81,
+          463,
+          863
+        ],
+        "pose": "horizontal",
+        "legibility": "legible",
+        "visible_text": "NO GOD BUT ONE / QURESHI / ZON DER VAN",
+        "title_text": "NO GOD BUT ONE",
+        "author_text": "QURESHI",
+        "publisher_text": "ZON DER VAN",
+        "edition_cues": [],
+        "binding": "hardcover",
+        "cut_off": false,
+        "confidence": 0.95,
+        "reader": [
+          {
+            "tile": [
+              0,
+              2160
+            ],
+            "tile_sha256": "671195a828a4e1d33ccb30553ff2f8f3a4b33b6c7fe69ab79958cb29e7395043",
+            "model": "gemini-3.1-flash-lite",
+            "cache": "fresh",
+            "answered_at": "2026-11-20T23:23:21-05:00",
+            "latency_s": 7.91,
+            "usage": {
+              "prompt": 1299,
+              "response": 1246,
+              "thoughts": null,
+              "total": 2545
+            },
+            "attempts": [
+              "ok"
+            ]
+          }
+        ],
+        "reader_version": "spines-v3+94d0bae485",
+        "verification": {
+          "verifier_text": "NO GOD BUT ONE QURESHI ZONDERVAN",
+          "title_support": 1.0,
+          "text_support": 0.62,
+          "verified": true
+        },
+        "crop_ref": "crops/fr-0004/004.jpg",
+        "frame_id": "fr-0004",
+        "index": 4,
+        "text_verified": true
+      },
+      "identification": {
+        "matched": true,
+        "score": 1.0,
+        "catalogue": "openlibrary",
+        "lookup_source": "cache",
+        "lookup_url": "https://openlibrary.org/search.json?title=no+god+but+one&fields=key%2Ctitle%2Cauthor_name%2Cfirst_publish_year%2Cedition_count&limit=5&author=qureshi",
+        "retrieved_at": "2026-11-20T15:07:39-0500",
+        "reason": null,
+        "work_key": "/works/OL20040612W",
+        "title": "No God but one",
+        "authors": [
+          "Nabeel Qureshi"
+        ],
+        "first_publish_year": 2016,
+        "query": "NO GOD BUT ONE"
+      },
+      "seen_in": [
+        "fr-0001",
+        "fr-0003",
+        "fr-0004",
+        "fr-0007"
+      ],
+      "sightings": [
+        {
+          "frame_id": "fr-0001",
+          "index": 3,
+          "visible_text": "NO GO / QURESHI / ZON DER VAN",
+          "publisher_text": "ZON DER VAN",
+          "legibility": "legible",
+          "text_verified": true,
+          "box_2d": [
+            464,
+            82,
+            543,
+            936
+          ],
+          "crop_ref": "crops/fr-0001/003.jpg"
+        },
+        {
+          "frame_id": "fr-0003",
+          "index": 4,
+          "visible_text": "NO GOD BUT ONE / QURESHI / ZONDERVAN",
+          "publisher_text": "ZONDERVAN",
+          "legibility": "legible",
+          "text_verified": true,
+          "box_2d": [
+            482,
+            44,
+            545,
+            858
+          ],
+          "crop_ref": "crops/fr-0003/004.jpg"
+        },
+        {
+          "frame_id": "fr-0004",
+          "index": 4,
+          "visible_text": "NO GOD BUT ONE / QURESHI / ZON DER VAN",
+          "publisher_text": "ZON DER VAN",
+          "legibility": "legible",
+          "text_verified": true,
+          "box_2d": [
+            381,
+            81,
+            463,
+            863
+          ],
+          "crop_ref": "crops/fr-0004/004.jpg"
+        },
+        {
+          "frame_id": "fr-0007",
+          "index": 4,
+          "visible_text": "NO GOD BUT ONE / QURESHI / ZONDERVAN",
+          "publisher_text": "ZONDERVAN",
+          "legibility": "legible",
+          "text_verified": true,
+          "box_2d": [
+            208,
+            163,
+            295,
+            948
+          ],
+          "crop_ref": "crops/fr-0007/004.jpg"
+        }
+      ],
+      "claimant_statements": [],
+      "flags": [],
+      "review_reason": null,
+      "measurement": {
+        "basis": "bank-card-size card in fr-0001 on the shelf plane of region-1",
+        "scale_basis": "bank-card-size card assumed to be the standard 85.60 x 53.98 mm (ISO/IEC 7810 ID-1; not measured)",
+        "edge_refined": true,
+        "frame_id": "fr-0003",
+        "thickness_frames": [
+          "fr-0003",
+          "fr-0004",
+          "fr-0007"
+        ]
+      },
+      "frame_ref": "frames/fr-0004.jpg",
+      "pricing": {
+        "market": "US",
+        "status": "priced",
+        "editions_considered": 1,
+        "comparables": [
+          {
+            "retailer": "Barnes & Noble",
+            "url": "https://www.barnesandnoble.com/w/?ean=9780310522553",
+            "isbn": "9780310522553",
+            "status": "fetched",
+            "retrieved_at": "2026-11-20T15:08:08-0500",
+            "http": 200,
+            "offers": [
+              {
+                "amount": "22.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "No God but One: Allah or Jesus?: A Former Muslim Investigates the Evidence for Islam and Christianity",
+                "format": "Paperback",
+                "verified": true,
+                "rejected_because": []
+              },
+              {
+                "amount": "29.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "No God but One: Allah or Jesus?: A Former Muslim Investigates the Evidence for Islam and Christianity",
+                "format": "AudiobookFormat",
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN",
+                  "digital or audio edition of a physical book"
+                ]
+              },
+              {
+                "amount": "29.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "No God but One: Allah or Jesus?: A Former Muslim Investigates the Evidence for Islam and Christianity",
+                "format": "AudiobookFormat",
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN",
+                  "digital or audio edition of a physical book"
+                ]
+              },
+              {
+                "amount": "3.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "No God but One: Allah or Jesus? (with Bonus Content): A Former Muslim Investigates the Evidence for Islam and Christiani",
+                "format": "EBook",
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN",
+                  "digital or audio edition of a physical book"
+                ]
+              },
+              {
+                "amount": "41.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "OutOfStock",
+                "name": "No God but One: Allah or Jesus?: A Former Muslim Investigates the Evidence for Islam and Christianity",
+                "format": "Paperback",
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN"
+                ],
+                "related_print_isbn": "9798212669399"
+              },
+              {
+                "amount": "22.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "No God but One: Allah or Jesus?: A Former Muslim Investigates the Evidence for Islam and Christianity",
+                "format": null,
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN"
+                ]
+              }
+            ],
+            "cache": "hit",
+            "edition_year": 2016,
+            "edition_format": null
+          }
+        ],
+        "used_value_status": "no_source: used market values require a separate used-price lookup"
+      }
+    },
+    {
+      "id": "pb-0005",
+      "frame_id": "fr-0001",
+      "shelf": "region-1/row-1",
+      "position": 4,
+      "position_order": "top to bottom",
+      "status": "identified",
+      "title": "With",
+      "author": "Skye Jethani",
+      "edition": null,
+      "isbn": null,
+      "isbn_basis": null,
+      "publisher": "THOMAS NELSON",
+      "spine_height_cm": 20.8,
+      "spine_thickness_cm": 1.4,
+      "id_confidence": 1.0,
+      "replacement_cost": {
+        "amount": "19.99",
+        "currency": "USD",
+        "source": "Barnes & Noble",
+        "url": "https://www.barnesandnoble.com/w/with-skye-jethani/1102583538?ean=9781595553799",
+        "retrieved_at": "2026-11-20T15:08:08-0500",
+        "converted": false,
+        "original": null,
+        "fx": null,
+        "condition": "new",
+        "price_type": "asking price (retail listing)",
+        "match_basis": "same work, ISBN 9781595553799 (2011 edition) - an equivalent copy, not necessarily the claimant's edition"
+      },
+      "used_value": null,
+      "observed": {
+        "box_2d": [
+          534,
+          84,
+          597,
+          939
+        ],
+        "pose": "horizontal",
+        "legibility": "legible",
+        "visible_text": "THOMAS NELSON / SKYE JETHANI / REIMAGINING THE WAY / YOU RELATE TO GOD / with",
+        "title_text": "REIMAGINING THE WAY YOU RELATE TO GOD",
+        "author_text": "SKYE JETHANI",
+        "publisher_text": "THOMAS NELSON",
+        "edition_cues": [],
+        "binding": "hardcover",
+        "cut_off": false,
+        "confidence": 1.0,
+        "reader": [
+          {
+            "tile": [
+              0,
+              2160
+            ],
+            "tile_sha256": "2ca02ce36f844d310bc37e1d19b0e1bca53c987b6fa1bbbef54f81d5d924d4e2",
+            "model": "gemini-3.1-flash-lite",
+            "cache": "fresh",
+            "answered_at": "2026-11-20T23:23:12-05:00",
+            "latency_s": 13.81,
+            "usage": {
+              "prompt": 1299,
+              "response": 1267,
+              "thoughts": null,
+              "total": 2566
+            },
+            "attempts": [
+              "ok"
+            ]
+          }
+        ],
+        "reader_version": "spines-v3+94d0bae485",
+        "verification": {
+          "verifier_text": "SKYE JETHANI REIMAGINING THE WAY YOU RELATE TO GOD with",
+          "title_support": 1.0,
+          "text_support": 0.83,
+          "verified": true
+        },
+        "crop_ref": "crops/fr-0001/004.jpg",
+        "frame_id": "fr-0001",
+        "index": 4,
+        "text_verified": true
+      },
+      "identification": {
+        "matched": true,
+        "score": 1.0,
+        "catalogue": "openlibrary",
+        "lookup_source": "cache",
+        "lookup_url": "https://openlibrary.org/search.json?title=with&author=skye+jethani&limit=10&fields=key%2Ctitle%2Csubtitle%2Cauthor_name%2Cfirst_publish_year%2Cedition_count",
+        "retrieved_at": "2026-11-20T15:07:47-0500",
+        "reason": null,
+        "work_key": "/works/OL21774333W",
+        "title": "With",
+        "authors": [
+          "Skye Jethani"
+        ],
+        "first_publish_year": 2011,
+        "query": "with",
+        "basis": "one spine line is the catalogue title; the other lines are exactly its subtitle; author agrees"
+      },
+      "seen_in": [
+        "fr-0001",
+        "fr-0003",
+        "fr-0004",
+        "fr-0007"
+      ],
+      "sightings": [
+        {
+          "frame_id": "fr-0001",
+          "index": 4,
+          "visible_text": "THOMAS NELSON / SKYE JETHANI / REIMAGINING THE WAY / YOU RELATE TO GOD / with",
+          "publisher_text": "THOMAS NELSON",
+          "legibility": "legible",
+          "text_verified": true,
+          "box_2d": [
+            534,
+            84,
+            597,
+            939
+          ],
+          "crop_ref": "crops/fr-0001/004.jpg"
+        },
+        {
+          "frame_id": "fr-0003",
+          "index": 5,
+          "visible_text": "THOMAS NELSON / SKYE JETHANI / REIMAGINING THE WAY / YOU RELATE TO GOD / with",
+          "publisher_text": "THOMAS NELSON",
+          "legibility": "legible",
+          "text_verified": true,
+          "box_2d": [
+            538,
+            46,
+            594,
+            861
+          ],
+          "crop_ref": "crops/fr-0003/005.jpg"
+        },
+        {
+          "frame_id": "fr-0004",
+          "index": 6,
+          "visible_text": "THOMAS NELSON / SKYE JETHANI / with / REIMAGINING THE WAY YOU RELATE TO GOD",
+          "publisher_text": "THOMAS NELSON",
+          "legibility": "legible",
+          "text_verified": true,
+          "box_2d": [
+            453,
+            84,
+            513,
+            863
+          ],
+          "crop_ref": "crops/fr-0004/006.jpg"
+        },
+        {
+          "frame_id": "fr-0007",
+          "index": 5,
+          "visible_text": "THOMAS NELSON / SKYE JETHANI / REIMAGINING THE WAY YOU RELATE TO GOD / with",
+          "publisher_text": "THOMAS NELSON",
+          "legibility": "legible",
+          "text_verified": true,
+          "box_2d": [
+            282,
+            171,
+            345,
+            947
+          ],
+          "crop_ref": "crops/fr-0007/005.jpg"
+        }
+      ],
+      "claimant_statements": [],
+      "flags": [],
+      "review_reason": null,
+      "measurement": {
+        "basis": "bank-card-size card in fr-0001 on the shelf plane of region-1",
+        "scale_basis": "bank-card-size card assumed to be the standard 85.60 x 53.98 mm (ISO/IEC 7810 ID-1; not measured)",
+        "edge_refined": true,
+        "frame_id": "fr-0003",
+        "thickness_frames": [
+          "fr-0001",
+          "fr-0003",
+          "fr-0007"
+        ]
+      },
+      "frame_ref": "frames/fr-0001.jpg",
+      "pricing": {
+        "market": "US",
+        "status": "priced",
+        "editions_considered": 2,
+        "comparables": [
+          {
+            "retailer": "Barnes & Noble",
+            "url": "https://www.barnesandnoble.com/w/?ean=9781595553799",
+            "isbn": "9781595553799",
+            "status": "fetched",
+            "retrieved_at": "2026-11-20T15:08:08-0500",
+            "http": 200,
+            "offers": [
+              {
+                "amount": "17.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "With: Reimagining the Way You Relate to God",
+                "format": "AudiobookFormat",
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN",
+                  "digital or audio edition of a physical book"
+                ]
+              },
+              {
+                "amount": "19.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "With: Reimagining the Way You Relate to God",
+                "format": "Paperback",
+                "verified": true,
+                "rejected_because": []
+              },
+              {
+                "amount": "12.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "With: Reimagining the Way You Relate to God",
+                "format": "EBook",
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN",
+                  "digital or audio edition of a physical book"
+                ]
+              },
+              {
+                "amount": "19.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "With: Reimagining the Way You Relate to God",
+                "format": null,
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN"
+                ]
+              }
+            ],
+            "cache": "hit",
+            "edition_year": 2011,
+            "edition_format": null
+          },
+          {
+            "retailer": "Barnes & Noble",
+            "url": "https://www.barnesandnoble.com/w/?ean=9781595553805",
+            "isbn": "9781595553805",
+            "status": "no_matching_offer",
+            "retrieved_at": "2026-11-20T15:08:10-0500",
+            "http": 200,
+            "offers": [
+              {
+                "amount": "17.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "With: Reimagining the Way You Relate to God",
+                "format": "AudiobookFormat",
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN",
+                  "digital or audio edition of a physical book"
+                ]
+              },
+              {
+                "amount": "19.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": null,
+                "name": "With: Reimagining the Way You Relate to God",
+                "format": "Paperback",
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN"
+                ],
+                "related_print_isbn": "9781595553799"
+              },
+              {
+                "amount": "12.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "With: Reimagining the Way You Relate to God",
+                "format": "EBook",
+                "verified": false,
+                "rejected_because": [
+                  "digital or audio edition of a physical book"
+                ]
+              },
+              {
+                "amount": "12.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "With: Reimagining the Way You Relate to God",
+                "format": null,
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN"
+                ]
+              }
+            ],
+            "cache": "hit",
+            "edition_year": 2011,
+            "edition_format": null
+          }
+        ],
+        "used_value_status": "no_source: used market values require a separate used-price lookup"
+      }
+    },
+    {
+      "id": "pb-0006",
+      "frame_id": "fr-0007",
+      "shelf": "region-1/row-1",
+      "position": 8,
+      "position_order": "top to bottom",
+      "status": "identified",
+      "title": "Every Man's Bible",
+      "author": "Dean Merrill, Stephen Arterburn",
+      "edition": null,
+      "isbn": null,
+      "isbn_basis": null,
+      "publisher": "Tyndale",
+      "spine_height_cm": 21.0,
+      "spine_thickness_cm": 3.5,
+      "id_confidence": 1.0,
+      "replacement_cost": {
+        "amount": "59.99",
+        "currency": "USD",
+        "source": "Barnes & Noble",
+        "url": "https://www.barnesandnoble.com/w/every-mans-bible-nlt-new-living-translation/1148105595?ean=9781496466341",
+        "retrieved_at": "2026-11-20T15:08:52-0500",
+        "converted": false,
+        "original": null,
+        "fx": null,
+        "condition": "new",
+        "price_type": "asking price (retail listing)",
+        "match_basis": "same work, ISBN 9781496466341 (year unknown edition) - an equivalent copy, not necessarily the claimant's edition; binding seen on the spine: leather-like; cheapest equivalent edition with that binding"
+      },
+      "used_value": null,
+      "observed": {
+        "box_2d": [
+          542,
+          201,
+          695,
+          919
+        ],
+        "pose": "horizontal",
+        "legibility": "legible",
+        "visible_text": "Tyndale / NLT / every man's Bible",
+        "title_text": "every man's Bible",
+        "author_text": null,
+        "publisher_text": "Tyndale",
+        "edition_cues": [
+          "NLT"
+        ],
+        "binding": "leather_like",
+        "cut_off": false,
+        "confidence": 0.98,
+        "reader": [
+          {
+            "tile": [
+              0,
+              2160
+            ],
+            "tile_sha256": "8d31d2c76ccc63c3999179dd612910b9413a0289992ab0ab5225d6d3bbf38d93",
+            "model": "gemini-3.1-flash-lite",
+            "cache": "fresh",
+            "answered_at": "2026-11-20T23:23:34-05:00",
+            "latency_s": 6.84,
+            "usage": {
+              "prompt": 1299,
+              "response": 1294,
+              "thoughts": null,
+              "total": 2593
+            },
+            "attempts": [
+              "ok"
+            ]
+          }
+        ],
+        "reader_version": "spines-v3+94d0bae485",
+        "verification": {
+          "verifier_text": "every man's Bible NLT",
+          "title_support": 1.0,
+          "text_support": 0.8,
+          "verified": true
+        },
+        "crop_ref": "crops/fr-0007/006.jpg",
+        "frame_id": "fr-0007",
+        "index": 6,
+        "text_verified": true
+      },
+      "identification": {
+        "matched": true,
+        "score": 1.0,
+        "catalogue": "openlibrary",
+        "lookup_source": "cache",
+        "lookup_url": "https://openlibrary.org/search.json?title=every+man%27s+bible&fields=key%2Ctitle%2Cauthor_name%2Cfirst_publish_year%2Cedition_count&limit=5",
+        "retrieved_at": "2026-11-20T15:07:53-0500",
+        "reason": null,
+        "work_key": "/works/OL21809628W",
+        "title": "Every Man's Bible",
+        "authors": [
+          "Dean Merrill",
+          "Stephen Arterburn"
+        ],
+        "first_publish_year": 2012,
+        "query": "every man's Bible"
+      },
+      "seen_in": [
+        "fr-0001",
+        "fr-0003",
+        "fr-0004",
+        "fr-0007"
+      ],
+      "sightings": [
+        {
+          "frame_id": "fr-0001",
+          "index": 5,
+          "visible_text": "NLT / every man's Bible",
+          "publisher_text": null,
+          "legibility": "legible",
+          "text_verified": true,
+          "box_2d": [
+            813,
+            87,
+            1000,
+            948
+          ],
+          "crop_ref": "crops/fr-0001/005.jpg"
+        },
+        {
+          "frame_id": "fr-0003",
+          "index": 3,
+          "visible_text": "NLT / every man's Bible",
+          "publisher_text": null,
+          "legibility": "legible",
+          "text_verified": true,
+          "box_2d": [
+            783,
+            39,
+            998,
+            861
+          ],
+          "crop_ref": "crops/fr-0003/003.jpg"
+        },
+        {
+          "frame_id": "fr-0004",
+          "index": 5,
+          "visible_text": "Tyndale / every man's Bible / NLT",
+          "publisher_text": "Tyndale",
+          "legibility": "legible",
+          "text_verified": true,
+          "box_2d": [
+            693,
+            88,
+            882,
+            858
+          ],
+          "crop_ref": "crops/fr-0004/005.jpg"
+        },
+        {
+          "frame_id": "fr-0007",
+          "index": 6,
+          "visible_text": "Tyndale / NLT / every man's Bible",
+          "publisher_text": "Tyndale",
+          "legibility": "legible",
+          "text_verified": true,
+          "box_2d": [
+            542,
+            201,
+            695,
+            919
+          ],
+          "crop_ref": "crops/fr-0007/006.jpg"
+        }
+      ],
+      "claimant_statements": [],
+      "flags": [],
+      "review_reason": null,
+      "measurement": {
+        "basis": "bank-card-size card in fr-0001 on the shelf plane of region-1",
+        "scale_basis": "bank-card-size card assumed to be the standard 85.60 x 53.98 mm (ISO/IEC 7810 ID-1; not measured)",
+        "edge_refined": true,
+        "frame_id": "fr-0004",
+        "thickness_frames": [
+          "fr-0004",
+          "fr-0007"
+        ]
+      },
+      "frame_ref": "frames/fr-0007.jpg",
+      "pricing": {
+        "market": "US",
+        "status": "priced",
+        "editions_considered": 21,
+        "comparables": [
+          {
+            "retailer": "Barnes & Noble",
+            "url": "https://www.barnesandnoble.com/w/?ean=9781496433589",
+            "isbn": "9781496433589",
+            "status": "fetched",
+            "retrieved_at": "2026-11-20T15:08:07-0500",
+            "http": 200,
+            "offers": [
+              {
+                "amount": "79.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "Every Man's Bible NLT, Large Print, TuTone (LeatherLike, Brown/Tan, Indexed)",
+                "format": null,
+                "verified": false,
+                "rejected_because": [
+                  "large-print edition unsupported by spine evidence"
+                ]
+              }
+            ],
+            "cache": "hit",
+            "edition_year": 2018,
+            "edition_format": null
+          },
+          {
+            "retailer": "Barnes & Noble",
+            "url": "https://www.barnesandnoble.com/w/?ean=9781496433541",
+            "isbn": "9781496433541",
+            "status": "fetched",
+            "retrieved_at": "2026-11-20T15:08:38-0500",
+            "http": 200,
+            "offers": [
+              {
+                "amount": "79.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "Every Man's Bible NIV, Large Print, TuTone (LeatherLike, Onyx/Black, Indexed)",
+                "format": null,
+                "verified": false,
+                "rejected_because": [
+                  "large-print edition unsupported by spine evidence"
+                ]
+              }
+            ],
+            "cache": "hit",
+            "edition_year": 2018,
+            "edition_format": null
+          },
+          {
+            "retailer": "Barnes & Noble",
+            "url": "https://www.barnesandnoble.com/w/?ean=9781496433572",
+            "isbn": "9781496433572",
+            "status": "fetched",
+            "retrieved_at": "2026-11-20T15:08:09-0500",
+            "http": 200,
+            "offers": [
+              {
+                "amount": "69.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": null,
+                "name": "Every Man's Bible NLT, Large Print, TuTone (LeatherLike, Brown/Tan)",
+                "format": "Paperback",
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN",
+                  "large-print edition unsupported by spine evidence"
+                ],
+                "related_print_isbn": "9781496407672"
+              },
+              {
+                "amount": "69.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": null,
+                "name": "Every Man's Bible NLT, Large Print, TuTone (LeatherLike, Black/Onyx)",
+                "format": "Paperback",
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN",
+                  "large-print edition unsupported by spine evidence"
+                ],
+                "related_print_isbn": "9781496409140"
+              },
+              {
+                "amount": "79.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": null,
+                "name": "Every Man's Bible NLT, Large Print, TuTone (LeatherLike, Brown/Tan, Indexed)",
+                "format": "Paperback",
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN",
+                  "large-print edition unsupported by spine evidence"
+                ]
+              },
+              {
+                "amount": "79.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "Every Man's Bible NLT, Large Print, TuTone (LeatherLike, Black/Onyx, Indexed)",
+                "format": "Hardcover",
+                "verified": false,
+                "rejected_because": [
+                  "large-print edition unsupported by spine evidence"
+                ]
+              },
+              {
+                "amount": "79.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "Every Man's Bible NLT, Large Print, TuTone (LeatherLike, Black/Onyx, Indexed)",
+                "format": null,
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN",
+                  "large-print edition unsupported by spine evidence"
+                ]
+              }
+            ],
+            "cache": "hit",
+            "edition_year": 2018,
+            "edition_format": null
+          },
+          {
+            "retailer": "Barnes & Noble",
+            "url": "https://www.barnesandnoble.com/w/?ean=9781496433534",
+            "isbn": "9781496433534",
+            "status": "fetched",
+            "retrieved_at": "2026-11-20T15:08:40-0500",
+            "http": 200,
+            "offers": [
+              {
+                "amount": "79.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "Every Man's Bible NIV, Large Print, TuTone (LeatherLike, Black/Tan, Indexed)",
+                "format": "Hardcover",
+                "verified": false,
+                "rejected_because": [
+                  "large-print edition unsupported by spine evidence"
+                ]
+              },
+              {
+                "amount": "69.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": null,
+                "name": "Every Man's Bible NIV, Large Print, TuTone (LeatherLike, Onyx/Black)",
+                "format": "Paperback",
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN",
+                  "large-print edition unsupported by spine evidence"
+                ],
+                "related_print_isbn": "9781496409133"
+              },
+              {
+                "amount": "69.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": null,
+                "name": "Every Man's Bible NIV, Large Print, TuTone (LeatherLike, Black/Tan)",
+                "format": "Paperback",
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN",
+                  "large-print edition unsupported by spine evidence"
+                ],
+                "related_print_isbn": "9781496407696"
+              },
+              {
+                "amount": "79.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": null,
+                "name": "Every Man's Bible NIV, Large Print, TuTone (LeatherLike, Onyx/Black, Indexed)",
+                "format": "Paperback",
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN",
+                  "large-print edition unsupported by spine evidence"
+                ]
+              },
+              {
+                "amount": "79.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "Every Man's Bible NIV, Large Print, TuTone (LeatherLike, Black/Tan, Indexed)",
+                "format": null,
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN",
+                  "large-print edition unsupported by spine evidence"
+                ]
+              }
+            ],
+            "cache": "hit",
+            "edition_year": 2018,
+            "edition_format": null
+          },
+          {
+            "retailer": "Barnes & Noble",
+            "url": "https://www.barnesandnoble.com/w/?ean=9781496409140",
+            "isbn": "9781496409140",
+            "status": "fetched",
+            "retrieved_at": "2026-11-20T15:08:41-0500",
+            "http": 200,
+            "offers": [
+              {
+                "amount": "69.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "Every Man's Bible NLT, Large Print, TuTone (LeatherLike, Black/Onyx)",
+                "format": null,
+                "verified": false,
+                "rejected_because": [
+                  "large-print edition unsupported by spine evidence"
+                ]
+              }
+            ],
+            "cache": "hit",
+            "edition_year": 2015,
+            "edition_format": null
+          },
+          {
+            "retailer": "Barnes & Noble",
+            "url": "https://www.barnesandnoble.com/w/?ean=9781496409133",
+            "isbn": "9781496409133",
+            "status": "fetched",
+            "retrieved_at": "2026-11-20T15:08:43-0500",
+            "http": 200,
+            "offers": [
+              {
+                "amount": "69.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "Every Man's Bible NIV, Large Print, TuTone (LeatherLike, Onyx/Black)",
+                "format": null,
+                "verified": false,
+                "rejected_because": [
+                  "large-print edition unsupported by spine evidence"
+                ]
+              }
+            ],
+            "cache": "hit",
+            "edition_year": 2015,
+            "edition_format": null
+          },
+          {
+            "retailer": "Barnes & Noble",
+            "url": "https://www.barnesandnoble.com/w/?ean=9781496407696",
+            "isbn": "9781496407696",
+            "status": "fetched",
+            "retrieved_at": "2026-11-20T15:08:44-0500",
+            "http": 200,
+            "offers": [
+              {
+                "amount": "69.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "Every Man's Bible NIV, Large Print, TuTone (LeatherLike, Black/Tan)",
+                "format": null,
+                "verified": false,
+                "rejected_because": [
+                  "large-print edition unsupported by spine evidence"
+                ]
+              }
+            ],
+            "cache": "hit",
+            "edition_year": 2015,
+            "edition_format": null
+          },
+          {
+            "retailer": "Barnes & Noble",
+            "url": "https://www.barnesandnoble.com/w/?ean=9781496407672",
+            "isbn": "9781496407672",
+            "status": "fetched",
+            "retrieved_at": "2026-11-20T15:08:17-0500",
+            "http": 200,
+            "offers": [
+              {
+                "amount": "69.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "Every Man's Bible NLT, Large Print, TuTone (LeatherLike, Brown/Tan)",
+                "format": null,
+                "verified": false,
+                "rejected_because": [
+                  "large-print edition unsupported by spine evidence"
+                ]
+              }
+            ],
+            "cache": "hit",
+            "edition_year": 2015,
+            "edition_format": null
+          },
+          {
+            "retailer": "Barnes & Noble",
+            "url": "https://www.barnesandnoble.com/w/?ean=9781414385105",
+            "isbn": "9781414385105",
+            "status": "fetched",
+            "retrieved_at": "2026-11-20T15:08:46-0500",
+            "http": 200,
+            "offers": [
+              {
+                "amount": "59.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "Every Man's Bible NIV, Deluxe Journeyman Edition (LeatherLike, Tan)",
+                "format": "Hardcover",
+                "verified": false,
+                "rejected_because": [
+                  "different Bible translation (NIV) from the spine (NLT)"
+                ]
+              },
+              {
+                "amount": "69.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": null,
+                "name": "Every Man's Bible NIV, Deluxe Journeyman Edition (LeatherLike, Tan, Indexed)",
+                "format": "Hardcover",
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN",
+                  "different Bible translation (NIV) from the spine (NLT)"
+                ]
+              },
+              {
+                "amount": "59.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "Every Man's Bible NIV, Deluxe Journeyman Edition (LeatherLike, Tan)",
+                "format": null,
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN",
+                  "different Bible translation (NIV) from the spine (NLT)"
+                ]
+              }
+            ],
+            "cache": "hit",
+            "edition_year": 2014,
+            "edition_format": null
+          },
+          {
+            "retailer": "Barnes & Noble",
+            "url": "https://www.barnesandnoble.com/w/?ean=9781414379296",
+            "isbn": "9781414379296",
+            "status": "no_offer",
+            "retrieved_at": "2026-11-20T15:08:47-0500",
+            "http": 404,
+            "offers": [],
+            "cache": "hit",
+            "edition_year": 2012,
+            "edition_format": null
+          },
+          {
+            "retailer": "Barnes & Noble",
+            "url": "https://www.barnesandnoble.com/w/?ean=9781414379289",
+            "isbn": "9781414379289",
+            "status": "no_matching_offer",
+            "retrieved_at": "2026-11-20T15:08:48-0500",
+            "http": 200,
+            "offers": [
+              {
+                "amount": "34.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": null,
+                "name": "Every Man's Bible NLT (Hardcover)",
+                "format": "Hardcover",
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN"
+                ],
+                "related_print_isbn": "9781414381046"
+              },
+              {
+                "amount": "69.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": null,
+                "name": "Every Man's Bible NLT (LeatherLike, East-West Grey, Indexed)",
+                "format": "Hardcover",
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN"
+                ]
+              },
+              {
+                "amount": "59.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": null,
+                "name": "Every Man's Bible NLT (LeatherLike, East-West Grey)",
+                "format": "Hardcover",
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN"
+                ],
+                "related_print_isbn": "9781496466341"
+              },
+              {
+                "amount": "26.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "Every Man's Bible NLT",
+                "format": "EBook",
+                "verified": false,
+                "rejected_because": [
+                  "digital or audio edition of a physical book"
+                ]
+              },
+              {
+                "amount": "26.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "Every Man's Bible NLT",
+                "format": null,
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN"
+                ]
+              }
+            ],
+            "cache": "hit",
+            "edition_year": 2012,
+            "edition_format": null
+          },
+          {
+            "retailer": "Barnes & Noble",
+            "url": "https://www.barnesandnoble.com/w/?ean=9781414379272",
+            "isbn": "9781414379272",
+            "status": "no_offer",
+            "retrieved_at": "2026-11-20T15:08:49-0500",
+            "http": 404,
+            "offers": [],
+            "cache": "hit",
+            "edition_year": 2012,
+            "edition_format": null
+          },
+          {
+            "retailer": "Barnes & Noble",
+            "url": "https://www.barnesandnoble.com/w/?ean=9781496433565",
+            "isbn": "9781496433565",
+            "status": "fetched",
+            "retrieved_at": "2026-11-20T13:31:20-0500",
+            "http": 200,
+            "offers": [
+              {
+                "amount": "59.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": null,
+                "name": "Every Man's Bible NIV, Deluxe Journeyman Edition (LeatherLike, Tan)",
+                "format": "Hardcover",
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN",
+                  "indexed edition unsupported by spine evidence"
+                ],
+                "related_print_isbn": "9781414385105"
+              },
+              {
+                "amount": "69.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "Every Man's Bible NIV, Deluxe Journeyman Edition (LeatherLike, Tan, Indexed)",
+                "format": "Hardcover",
+                "verified": false,
+                "rejected_because": [
+                  "indexed edition unsupported by spine evidence"
+                ]
+              },
+              {
+                "amount": "69.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "Every Man's Bible NIV, Deluxe Journeyman Edition (LeatherLike, Tan, Indexed)",
+                "format": null,
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN",
+                  "indexed edition unsupported by spine evidence"
+                ]
+              }
+            ],
+            "cache": "hit",
+            "edition_year": 2018,
+            "edition_format": null,
+            "edition_source": "openlibrary-duplicate"
+          },
+          {
+            "retailer": "Barnes & Noble",
+            "url": "https://www.barnesandnoble.com/w/?ean=9781496433596",
+            "isbn": "9781496433596",
+            "status": "fetched",
+            "retrieved_at": "2026-11-20T13:31:22-0500",
+            "http": 200,
+            "offers": [
+              {
+                "amount": "59.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "OutOfStock",
+                "name": "Every Man's Bible NLT, Deluxe Messenger Edition (LeatherLike, Brown)",
+                "format": "Hardcover",
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN",
+                  "indexed edition unsupported by spine evidence"
+                ],
+                "related_print_isbn": "9781414381084"
+              },
+              {
+                "amount": "75.66",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "Every Man's Bible NLT, Deluxe Messenger Edition (LeatherLike, Brown, Indexed)",
+                "format": "Hardcover",
+                "verified": false,
+                "rejected_because": [
+                  "indexed edition unsupported by spine evidence"
+                ]
+              },
+              {
+                "amount": "75.66",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "Every Man's Bible NLT, Deluxe Messenger Edition (LeatherLike, Brown, Indexed)",
+                "format": null,
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN",
+                  "indexed edition unsupported by spine evidence"
+                ]
+              }
+            ],
+            "cache": "hit",
+            "edition_year": 2018,
+            "edition_format": null,
+            "edition_source": "openlibrary-duplicate"
+          },
+          {
+            "retailer": "Barnes & Noble",
+            "url": "https://www.barnesandnoble.com/w/?ean=9781496433558",
+            "isbn": "9781496433558",
+            "status": "fetched",
+            "retrieved_at": "2026-11-20T13:31:23-0500",
+            "http": 200,
+            "offers": [
+              {
+                "amount": "69.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "Every Man's Bible NIV, Deluxe Heritage Edition, TuTone (LeatherLike, Brown/Tan, Indexed)",
+                "format": "Hardcover",
+                "verified": false,
+                "rejected_because": [
+                  "indexed edition unsupported by spine evidence"
+                ]
+              },
+              {
+                "amount": "59.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": null,
+                "name": "Every Man's Bible NIV, Deluxe Heritage Edition, TuTone (LeatherLike, Brown/Tan)",
+                "format": "Hardcover",
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN",
+                  "indexed edition unsupported by spine evidence"
+                ],
+                "related_print_isbn": "9781414381107"
+              },
+              {
+                "amount": "69.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "Every Man's Bible NIV, Deluxe Heritage Edition, TuTone (LeatherLike, Brown/Tan, Indexed)",
+                "format": null,
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN",
+                  "indexed edition unsupported by spine evidence"
+                ]
+              }
+            ],
+            "cache": "hit",
+            "edition_year": 2018,
+            "edition_format": null,
+            "edition_source": "openlibrary-duplicate"
+          },
+          {
+            "retailer": "Barnes & Noble",
+            "url": "https://www.barnesandnoble.com/w/?ean=9781414381053",
+            "isbn": "9781414381053",
+            "status": "no_offer",
+            "retrieved_at": "2026-11-20T13:31:25-0500",
+            "http": 404,
+            "offers": [],
+            "cache": "hit",
+            "edition_year": 2014,
+            "edition_format": null,
+            "edition_source": "openlibrary-duplicate"
+          },
+          {
+            "retailer": "Barnes & Noble",
+            "url": "https://www.barnesandnoble.com/w/?ean=9781414381046",
+            "isbn": "9781414381046",
+            "status": "fetched",
+            "retrieved_at": "2026-11-20T15:08:51-0500",
+            "http": 200,
+            "offers": [
+              {
+                "amount": "34.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "Every Man's Bible NLT (Hardcover)",
+                "format": "Hardcover",
+                "verified": true,
+                "rejected_because": []
+              },
+              {
+                "amount": "69.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": null,
+                "name": "Every Man's Bible NLT (LeatherLike, East-West Grey, Indexed)",
+                "format": "Hardcover",
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN"
+                ]
+              },
+              {
+                "amount": "59.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": null,
+                "name": "Every Man's Bible NLT (LeatherLike, East-West Grey)",
+                "format": "Hardcover",
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN"
+                ],
+                "related_print_isbn": "9781496466341"
+              },
+              {
+                "amount": "26.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "Every Man's Bible NLT",
+                "format": "EBook",
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN",
+                  "digital or audio edition of a physical book"
+                ]
+              },
+              {
+                "amount": "34.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "Every Man's Bible NLT (Hardcover)",
+                "format": null,
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN"
+                ]
+              }
+            ],
+            "cache": "hit",
+            "edition_year": 2013,
+            "edition_format": null,
+            "edition_source": "openlibrary-duplicate"
+          },
+          {
+            "retailer": "Barnes & Noble",
+            "url": "https://www.barnesandnoble.com/w/?ean=9781414381060",
+            "isbn": "9781414381060",
+            "status": "no_offer",
+            "retrieved_at": "2026-11-20T13:31:28-0500",
+            "http": 404,
+            "offers": [],
+            "cache": "hit",
+            "edition_year": 2013,
+            "edition_format": null,
+            "edition_source": "openlibrary-duplicate"
+          },
+          {
+            "retailer": "Barnes & Noble",
+            "url": "https://www.barnesandnoble.com/w/?ean=9781496466341",
+            "final_url": "https://www.barnesandnoble.com/w/every-mans-bible-nlt-new-living-translation/1148105595?ean=9781496466341",
+            "isbn": "9781496466341",
+            "market": "US",
+            "retrieved_at": "2026-11-20T15:08:52-0500",
+            "status": "fetched",
+            "http": 200,
+            "error": null,
+            "offers": [
+              {
+                "amount": "34.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": null,
+                "name": "Every Man's Bible NLT (Hardcover)",
+                "format": "Hardcover",
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN"
+                ],
+                "related_print_isbn": "9781414381046"
+              },
+              {
+                "amount": "69.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": null,
+                "name": "Every Man's Bible NLT (LeatherLike, East-West Grey, Indexed)",
+                "format": "Hardcover",
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN"
+                ]
+              },
+              {
+                "amount": "59.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "Every Man's Bible NLT (LeatherLike, East-West Grey)",
+                "format": "Hardcover",
+                "verified": true,
+                "rejected_because": []
+              },
+              {
+                "amount": "26.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "Every Man's Bible NLT",
+                "format": "EBook",
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN",
+                  "digital or audio edition of a physical book"
+                ]
+              },
+              {
+                "amount": "59.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "Every Man's Bible NLT (LeatherLike, East-West Grey)",
+                "format": null,
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN"
+                ]
+              }
+            ],
+            "cache": "hit",
+            "edition_source": "retailer print format of the same work",
+            "related_to_isbn": "9781414381046"
+          },
+          {
+            "retailer": "Barnes & Noble",
+            "url": "https://www.barnesandnoble.com/w/?ean=9781414381084",
+            "final_url": "https://www.barnesandnoble.com/w/every-mans-bible-nlt-deluxe-messenger-edition-new-living-translation/1148105594?ean=9781414381084",
+            "isbn": "9781414381084",
+            "market": "US",
+            "retrieved_at": "2026-11-20T16:37:33-0500",
+            "status": "fetched",
+            "http": 200,
+            "error": null,
+            "offers": [
+              {
+                "amount": "59.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "OutOfStock",
+                "name": "Every Man's Bible NLT, Deluxe Messenger Edition (LeatherLike, Brown)",
+                "format": "Hardcover",
+                "verified": true,
+                "rejected_because": []
+              },
+              {
+                "amount": "75.66",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": null,
+                "name": "Every Man's Bible NLT, Deluxe Messenger Edition (LeatherLike, Brown, Indexed)",
+                "format": "Hardcover",
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN"
+                ]
+              },
+              {
+                "amount": "59.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "OutOfStock",
+                "name": "Every Man's Bible NLT, Deluxe Messenger Edition (LeatherLike, Brown)",
+                "format": null,
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN"
+                ]
+              }
+            ],
+            "cache": "hit",
+            "edition_source": "retailer print format of the same work",
+            "related_to_isbn": "9781496433596"
+          },
+          {
+            "retailer": "Barnes & Noble",
+            "url": "https://www.barnesandnoble.com/w/?ean=9781414381107",
+            "final_url": "https://www.barnesandnoble.com/w/every-mans-bible-niv-deluxe-heritage-edition-tutone-tyndale/1143013035?ean=9781414381107",
+            "isbn": "9781414381107",
+            "market": "US",
+            "retrieved_at": "2026-11-20T16:37:35-0500",
+            "status": "fetched",
+            "http": 200,
+            "error": null,
+            "offers": [
+              {
+                "amount": "69.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": null,
+                "name": "Every Man's Bible NIV, Deluxe Heritage Edition, TuTone (LeatherLike, Brown/Tan, Indexed)",
+                "format": "Hardcover",
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN"
+                ]
+              },
+              {
+                "amount": "59.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "Every Man's Bible NIV, Deluxe Heritage Edition, TuTone (LeatherLike, Brown/Tan)",
+                "format": "Hardcover",
+                "verified": false,
+                "rejected_because": [
+                  "different Bible translation (NIV) from the spine (NLT)"
+                ]
+              },
+              {
+                "amount": "59.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "Every Man's Bible NIV, Deluxe Heritage Edition, TuTone (LeatherLike, Brown/Tan)",
+                "format": null,
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN"
+                ]
+              }
+            ],
+            "cache": "hit",
+            "edition_source": "retailer print format of the same work",
+            "related_to_isbn": "9781496433558"
+          }
+        ],
+        "used_value_status": "no_source: used market values require a separate used-price lookup"
+      }
+    },
+    {
+      "id": "pb-0007",
+      "frame_id": "fr-0004",
+      "shelf": "region-1/row-1",
+      "position": 1,
+      "position_order": "top to bottom",
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "edition": null,
+      "isbn": null,
+      "isbn_basis": null,
+      "publisher": "CROSSWAY",
+      "spine_height_cm": 19.8,
+      "spine_thickness_cm": 0.8,
+      "id_confidence": null,
+      "replacement_cost": null,
+      "used_value": null,
+      "observed": {
+        "box_2d": [
+          282,
+          77,
+          332,
+          830
+        ],
+        "pose": "horizontal",
+        "legibility": "legible",
+        "visible_text": "MARK / CROSSWAY",
+        "title_text": "MARK",
+        "author_text": null,
+        "publisher_text": "CROSSWAY",
+        "edition_cues": [],
+        "binding": "hardcover",
+        "cut_off": false,
+        "confidence": 0.95,
+        "reader": [
+          {
+            "tile": [
+              0,
+              2160
+            ],
+            "tile_sha256": "671195a828a4e1d33ccb30553ff2f8f3a4b33b6c7fe69ab79958cb29e7395043",
+            "model": "gemini-3.1-flash-lite",
+            "cache": "fresh",
+            "answered_at": "2026-11-20T23:23:21-05:00",
+            "latency_s": 7.91,
+            "usage": {
+              "prompt": 1299,
+              "response": 1246,
+              "thoughts": null,
+              "total": 2545
+            },
+            "attempts": [
+              "ok"
+            ]
+          }
+        ],
+        "reader_version": "spines-v3+94d0bae485",
+        "verification": {
+          "verifier_text": "MARK CROSSWAY",
+          "title_support": 1.0,
+          "text_support": 1.0,
+          "verified": true
+        },
+        "crop_ref": "crops/fr-0004/002.jpg",
+        "frame_id": "fr-0004",
+        "index": 2,
+        "text_verified": true
+      },
+      "identification": {
+        "matched": false,
+        "score": 0.8,
+        "catalogue": "openlibrary",
+        "lookup_source": "cache",
+        "lookup_url": "https://openlibrary.org/search.json?title=mark&fields=key%2Ctitle%2Cauthor_name%2Cfirst_publish_year%2Cedition_count&limit=5",
+        "retrieved_at": "2026-11-20T15:07:35-0500",
+        "reason": null,
+        "work_key": "/works/OL5805254W",
+        "title": "Marked",
+        "authors": [
+          "P. C. Cast",
+          "Kristin Cast"
+        ],
+        "first_publish_year": 2007,
+        "query": "MARK",
+        "google_books": "Google Books HTTP 429"
+      },
+      "seen_in": [
+        "fr-0001",
+        "fr-0003",
+        "fr-0004",
+        "fr-0007"
+      ],
+      "sightings": [
+        {
+          "frame_id": "fr-0001",
+          "index": 6,
+          "visible_text": "MARK",
+          "publisher_text": null,
+          "legibility": "legible",
+          "text_verified": true,
+          "box_2d": [
+            355,
+            635,
+            387,
+            893
+          ],
+          "crop_ref": "crops/fr-0001/006.jpg"
+        },
+        {
+          "frame_id": "fr-0003",
+          "index": 6,
+          "visible_text": "MARK",
+          "publisher_text": null,
+          "legibility": "legible",
+          "text_verified": true,
+          "box_2d": [
+            369,
+            125,
+            408,
+            822
+          ],
+          "crop_ref": "crops/fr-0003/006.jpg"
+        },
+        {
+          "frame_id": "fr-0004",
+          "index": 2,
+          "visible_text": "MARK / CROSSWAY",
+          "publisher_text": "CROSSWAY",
+          "legibility": "legible",
+          "text_verified": true,
+          "box_2d": [
+            282,
+            77,
+            332,
+            830
+          ],
+          "crop_ref": "crops/fr-0004/002.jpg"
+        },
+        {
+          "frame_id": "fr-0007",
+          "index": 2,
+          "visible_text": "MARK / CROSSWAY",
+          "publisher_text": "CROSSWAY",
+          "legibility": "legible",
+          "text_verified": true,
+          "box_2d": [
+            97,
+            152,
+            145,
+            925
+          ],
+          "crop_ref": "crops/fr-0007/002.jpg"
+        }
+      ],
+      "claimant_statements": [],
+      "flags": [],
+      "review_reason": "no catalogue match (best score 0.8)",
+      "measurement": {
+        "basis": "bank-card-size card in fr-0001 on the shelf plane of region-1",
+        "scale_basis": "bank-card-size card assumed to be the standard 85.60 x 53.98 mm (ISO/IEC 7810 ID-1; not measured)",
+        "edge_refined": true,
+        "frame_id": "fr-0007"
+      },
+      "frame_ref": "frames/fr-0004.jpg",
+      "pricing": {
+        "status": "not_identified",
+        "used_value_status": null
+      }
+    },
+    {
+      "id": "pb-0008",
+      "frame_id": "fr-0003",
+      "shelf": "region-1/row-1",
+      "position": 2,
+      "position_order": "top to bottom",
+      "status": "identified",
+      "title": "Disciplines of a godly man",
+      "author": "R. Kent Hughes",
+      "edition": null,
+      "isbn": null,
+      "isbn_basis": null,
+      "publisher": "CROSSWAY",
+      "spine_height_cm": 22.9,
+      "spine_thickness_cm": 2.0,
+      "id_confidence": 1.0,
+      "replacement_cost": {
+        "amount": "18.99",
+        "currency": "USD",
+        "source": "Barnes & Noble",
+        "url": "https://www.barnesandnoble.com/w/disciplines-of-a-godly-man-r-kent-hughes/1116961797?ean=9781433561306",
+        "retrieved_at": "2026-11-20T15:08:12-0500",
+        "converted": false,
+        "original": null,
+        "fx": null,
+        "condition": "new",
+        "price_type": "asking price (retail listing)",
+        "match_basis": "same work, ISBN 9781433561306 (2019 edition) - an equivalent copy, not necessarily the claimant's edition"
+      },
+      "used_value": null,
+      "observed": {
+        "box_2d": [
+          390,
+          28,
+          492,
+          930
+        ],
+        "pose": "horizontal",
+        "legibility": "legible",
+        "visible_text": "CROSSWAY / Hughes / DISCIPLINES of a GODLY MAN",
+        "title_text": "DISCIPLINES of a GODLY MAN",
+        "author_text": "Hughes",
+        "publisher_text": "CROSSWAY",
+        "edition_cues": [],
+        "binding": "hardcover",
+        "cut_off": false,
+        "confidence": 0.98,
+        "reader": [
+          {
+            "tile": [
+              0,
+              2160
+            ],
+            "tile_sha256": "f2fa9c20f8ce4cce1772e4e8ae375c2ee87dedc1b53d7e319b271301be578e7b",
+            "model": "gemini-3.1-flash-lite",
+            "cache": "fresh",
+            "answered_at": "2026-11-20T23:23:15-05:00",
+            "latency_s": 7.47,
+            "usage": {
+              "prompt": 1299,
+              "response": 1238,
+              "thoughts": null,
+              "total": 2537
+            },
+            "attempts": [
+              "ok"
+            ]
+          }
+        ],
+        "reader_version": "spines-v3+94d0bae485",
+        "verification": {
+          "verifier_text": "DISCIPLINES of a GODLY MAN Hughes",
+          "title_support": 1.0,
+          "text_support": 0.83,
+          "verified": true
+        },
+        "crop_ref": "crops/fr-0003/007.jpg",
+        "frame_id": "fr-0003",
+        "index": 7,
+        "text_verified": true
+      },
+      "identification": {
+        "matched": true,
+        "score": 1.0,
+        "catalogue": "openlibrary",
+        "lookup_source": "cache",
+        "lookup_url": "https://openlibrary.org/search.json?title=disciplines+of+a+godly+man&fields=key%2Ctitle%2Cauthor_name%2Cfirst_publish_year%2Cedition_count&limit=5&author=hughes",
+        "retrieved_at": "2026-11-20T15:08:02-0500",
+        "reason": null,
+        "work_key": "/works/OL16007923W",
+        "title": "Disciplines of a godly man",
+        "authors": [
+          "R. Kent Hughes"
+        ],
+        "first_publish_year": 2001,
+        "query": "DISCIPLINES of a GODLY MAN"
+      },
+      "seen_in": [
+        "fr-0001",
+        "fr-0003",
+        "fr-0004",
+        "fr-0007"
+      ],
+      "sightings": [
+        {
+          "frame_id": "fr-0001",
+          "index": 7,
+          "visible_text": "DISCIPLINE",
+          "publisher_text": null,
+          "legibility": "legible",
+          "text_verified": true,
+          "box_2d": [
+            378,
+            635,
+            435,
+            998
+          ],
+          "crop_ref": "crops/fr-0001/007.jpg"
+        },
+        {
+          "frame_id": "fr-0003",
+          "index": 7,
+          "visible_text": "CROSSWAY / Hughes / DISCIPLINES of a GODLY MAN",
+          "publisher_text": "CROSSWAY",
+          "legibility": "legible",
+          "text_verified": true,
+          "box_2d": [
+            390,
+            28,
+            492,
+            930
+          ],
+          "crop_ref": "crops/fr-0003/007.jpg"
+        },
+        {
+          "frame_id": "fr-0004",
+          "index": 7,
+          "visible_text": "CROSSWAY / Hughes / DISCIPLINES of a GODLY MAN",
+          "publisher_text": "CROSSWAY",
+          "legibility": "legible",
+          "text_verified": true,
+          "box_2d": [
+            305,
+            64,
+            397,
+            933
+          ],
+          "crop_ref": "crops/fr-0004/007.jpg"
+        },
+        {
+          "frame_id": "fr-0007",
+          "index": 7,
+          "visible_text": "CROSSWAY / Hughes / DISCIPLINES of a GODLY MAN",
+          "publisher_text": "CROSSWAY",
+          "legibility": "legible",
+          "text_verified": true,
+          "box_2d": [
+            121,
+            143,
+            235,
+            999
+          ],
+          "crop_ref": "crops/fr-0007/007.jpg"
+        }
+      ],
+      "claimant_statements": [],
+      "flags": [],
+      "review_reason": null,
+      "measurement": {
+        "basis": "bank-card-size card in fr-0001 on the shelf plane of region-1",
+        "scale_basis": "bank-card-size card assumed to be the standard 85.60 x 53.98 mm (ISO/IEC 7810 ID-1; not measured)",
+        "edge_refined": true,
+        "frame_id": "fr-0003",
+        "thickness_frames": [
+          "fr-0001",
+          "fr-0003",
+          "fr-0004",
+          "fr-0007"
+        ]
+      },
+      "frame_ref": "frames/fr-0003.jpg",
+      "pricing": {
+        "market": "US",
+        "status": "priced",
+        "editions_considered": 5,
+        "comparables": [
+          {
+            "retailer": "Barnes & Noble",
+            "url": "https://www.barnesandnoble.com/w/?ean=9781581342864",
+            "isbn": "9781581342864",
+            "status": "no_offer",
+            "retrieved_at": "2026-11-20T15:08:10-0500",
+            "http": 404,
+            "offers": [],
+            "cache": "hit",
+            "edition_year": 2001,
+            "edition_format": "Hardcover"
+          },
+          {
+            "retailer": "Barnes & Noble",
+            "url": "https://www.barnesandnoble.com/w/?ean=9781433569043",
+            "isbn": "9781433569043",
+            "status": "fetched",
+            "retrieved_at": "2026-11-20T15:08:11-0500",
+            "http": 200,
+            "offers": [
+              {
+                "amount": "18.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": null,
+                "name": "Disciplines of a Godly Man (Updated Edition)",
+                "format": "Paperback",
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN"
+                ],
+                "related_print_isbn": "9781433561306"
+              },
+              {
+                "amount": "17.58",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "Disciplines of a Godly Man (Updated Edition)",
+                "format": "AudiobookFormat",
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN",
+                  "digital or audio edition of a physical book"
+                ]
+              },
+              {
+                "amount": "27.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "Disciplines of a Godly Man (Updated Edition)",
+                "format": "Hardcover",
+                "verified": true,
+                "rejected_because": []
+              },
+              {
+                "amount": "17.58",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "Disciplines of a Godly Man (Updated Edition)",
+                "format": "AudiobookFormat",
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN",
+                  "digital or audio edition of a physical book"
+                ]
+              },
+              {
+                "amount": "9.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "Disciplines of a Godly Man (Updated Edition)",
+                "format": "EBook",
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN",
+                  "digital or audio edition of a physical book"
+                ]
+              },
+              {
+                "amount": "16.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "Disciplines of a Godly Man",
+                "format": "EBook",
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN",
+                  "digital or audio edition of a physical book"
+                ]
+              },
+              {
+                "amount": "16.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "OutOfStock",
+                "name": "Disciplines of a Godly Man",
+                "format": "Paperback",
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN"
+                ]
+              },
+              {
+                "amount": "27.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "Disciplines of a Godly Man (Updated Edition)",
+                "format": null,
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN"
+                ]
+              }
+            ],
+            "cache": "hit",
+            "edition_year": 2019,
+            "edition_format": "Hardcover",
+            "edition_source": "openlibrary-duplicate"
+          },
+          {
+            "retailer": "Barnes & Noble",
+            "url": "https://www.barnesandnoble.com/w/?ean=9781433561306",
+            "isbn": "9781433561306",
+            "status": "fetched",
+            "retrieved_at": "2026-11-20T15:08:12-0500",
+            "http": 200,
+            "offers": [
+              {
+                "amount": "18.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "Disciplines of a Godly Man (Updated Edition)",
+                "format": "Paperback",
+                "verified": true,
+                "rejected_because": []
+              },
+              {
+                "amount": "17.58",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "Disciplines of a Godly Man (Updated Edition)",
+                "format": "AudiobookFormat",
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN",
+                  "digital or audio edition of a physical book"
+                ]
+              },
+              {
+                "amount": "27.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": null,
+                "name": "Disciplines of a Godly Man (Updated Edition)",
+                "format": "Hardcover",
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN"
+                ],
+                "related_print_isbn": "9781433569043"
+              },
+              {
+                "amount": "17.58",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "Disciplines of a Godly Man (Updated Edition)",
+                "format": "AudiobookFormat",
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN",
+                  "digital or audio edition of a physical book"
+                ]
+              },
+              {
+                "amount": "9.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "Disciplines of a Godly Man (Updated Edition)",
+                "format": "EBook",
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN",
+                  "digital or audio edition of a physical book"
+                ]
+              },
+              {
+                "amount": "16.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "Disciplines of a Godly Man",
+                "format": "EBook",
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN",
+                  "digital or audio edition of a physical book"
+                ]
+              },
+              {
+                "amount": "16.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "OutOfStock",
+                "name": "Disciplines of a Godly Man",
+                "format": "Paperback",
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN"
+                ]
+              },
+              {
+                "amount": "18.99",
+                "currency": "USD",
+                "condition": "NewCondition",
+                "availability": "InStock",
+                "name": "Disciplines of a Godly Man (Updated Edition)",
+                "format": null,
+                "verified": false,
+                "rejected_because": [
+                  "different edition/ISBN"
+                ]
+              }
+            ],
+            "cache": "hit",
+            "edition_year": 2019,
+            "edition_format": null,
+            "edition_source": "openlibrary-duplicate"
+          },
+          {
+            "retailer": "Barnes & Noble",
+            "url": "https://www.barnesandnoble.com/w/?ean=9781433561320",
+            "isbn": "9781433561320",
+            "status": "no_offer",
+            "retrieved_at": "2026-11-20T15:08:14-0500",
+            "http": 404,
+            "offers": [],
+            "cache": "hit",
+            "edition_year": 2019,
+            "edition_format": null,
+            "edition_source": "openlibrary-duplicate"
+          },
+          {
+            "retailer": "Barnes & Noble",
+            "url": "https://www.barnesandnoble.com/w/?ean=9781433577406",
+            "isbn": "9781433577406",
+            "status": "no_offer",
+            "retrieved_at": "2026-11-20T15:08:15-0500",
+            "http": 404,
+            "offers": [],
+            "cache": "hit",
+            "edition_year": 2019,
+            "edition_format": "paperback",
+            "edition_source": "openlibrary-duplicate"
+          }
+        ],
+        "used_value_status": "no_source: used market values require a separate used-price lookup"
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "it-0001",
+      "category": "other",
+      "description": "hand holding a white card",
+      "brand_model": null,
+      "material": null,
+      "frame_ref": "frames/fr-0003.jpg",
+      "dimensions_cm": null,
+      "dimensions_basis": "no metric scale valid for this object",
+      "status": "needs_appraisal",
+      "replacement_cost": null,
+      "confidence": 0.95,
+      "art_status": null,
+      "claimant_statements": [],
+      "seen_in": [
+        "fr-0003"
+      ],
+      "pricing_note": "no comparable price source for other in US"
+    },
+    {
+      "id": "it-0002",
+      "category": "shelving",
+      "description": "white shelf unit",
+      "brand_model": null,
+      "material": null,
+      "frame_ref": "frames/fr-0007.jpg",
+      "dimensions_cm": {
+        "w": 31.3,
+        "h": 50.6,
+        "d": null
+      },
+      "dimensions_basis": "front measured on the scale card's plane (depth not measurable from the front)",
+      "status": "range",
+      "replacement_cost": {
+        "low": "49.99",
+        "high": "79.99",
+        "currency": "USD",
+        "source": "IKEA (comparable new items)",
+        "url": "https://www.ikea.com/us/en/p/kallax-shelf-unit-white-20631639/",
+        "retrieved_at": "2026-11-19T19:59:08-0500",
+        "evidence": [
+          {
+            "end": "low",
+            "name": "KALLAX, Shelf unit, white, 30 1/8x30 1/8 \"",
+            "amount": "49.99",
+            "url": "https://www.ikea.com/us/en/p/kallax-shelf-unit-white-20631639/",
+            "retrieved_at": "2026-11-19T19:59:08-0500"
+          },
+          {
+            "end": "high",
+            "name": "KALLAX, Shelf unit, brown-red, 57 5/8x15 3/8x30 1/8 \"",
+            "amount": "79.99",
+            "url": "https://www.ikea.com/us/en/p/kallax-shelf-unit-brown-red-20604141/",
+            "retrieved_at": "2026-11-19T19:59:08-0500"
+          }
+        ],
+        "basis": "25th-75th percentile of 9 comparable listings in category 'shelving'; similar new item, not the claimant's exact item"
+      },
+      "confidence": 0.95,
+      "art_status": null,
+      "claimant_statements": [],
+      "seen_in": [
+        "fr-0007"
+      ],
+      "pricing_note": null
+    },
+    {
+      "id": "it-0003",
+      "category": "other",
+      "description": "blue marker pen",
+      "brand_model": null,
+      "material": "plastic",
+      "frame_ref": "frames/fr-0008.jpg",
+      "dimensions_cm": null,
+      "dimensions_basis": "no metric scale valid for this object",
+      "status": "needs_appraisal",
+      "replacement_cost": null,
+      "confidence": 0.95,
+      "art_status": null,
+      "claimant_statements": [],
+      "seen_in": [
+        "fr-0008",
+        "fr-0010"
+      ],
+      "pricing_note": "no comparable price source for other in US"
+    },
+    {
+      "id": "it-0004",
+      "category": "other",
+      "description": "large white body wash bottle",
+      "brand_model": null,
+      "material": "plastic",
+      "frame_ref": "frames/fr-0008.jpg",
+      "dimensions_cm": null,
+      "dimensions_basis": "no metric scale valid for this object",
+      "status": "needs_appraisal",
+      "replacement_cost": null,
+      "confidence": 0.95,
+      "art_status": null,
+      "claimant_statements": [],
+      "seen_in": [
+        "fr-0008",
+        "fr-0010"
+      ],
+      "pricing_note": "no comparable price source for other in US"
+    },
+    {
+      "id": "it-0005",
+      "category": "electronics",
+      "description": "black smartphone",
+      "brand_model": null,
+      "material": null,
+      "frame_ref": "frames/fr-0008.jpg",
+      "dimensions_cm": null,
+      "dimensions_basis": "no metric scale valid for this object",
+      "status": "needs_appraisal",
+      "replacement_cost": null,
+      "confidence": 0.95,
+      "art_status": null,
+      "claimant_statements": [],
+      "seen_in": [
+        "fr-0008",
+        "fr-0010"
+      ],
+      "pricing_note": "no comparable price source for electronics in US"
+    },
+    {
+      "id": "it-0006",
+      "category": "electronics",
+      "description": "black over-ear headphones",
+      "brand_model": null,
+      "material": "plastic",
+      "frame_ref": "frames/fr-0008.jpg",
+      "dimensions_cm": null,
+      "dimensions_basis": "no metric scale valid for this object",
+      "status": "needs_appraisal",
+      "replacement_cost": null,
+      "confidence": 0.95,
+      "art_status": null,
+      "claimant_statements": [],
+      "seen_in": [
+        "fr-0008",
+        "fr-0010"
+      ],
+      "pricing_note": "no comparable price source for electronics in US"
+    },
+    {
+      "id": "it-0007",
+      "category": "other",
+      "description": "brown leather wallet",
+      "brand_model": null,
+      "material": "leather",
+      "frame_ref": "frames/fr-0008.jpg",
+      "dimensions_cm": null,
+      "dimensions_basis": "no metric scale valid for this object",
+      "status": "needs_appraisal",
+      "replacement_cost": null,
+      "confidence": 0.95,
+      "art_status": null,
+      "claimant_statements": [],
+      "seen_in": [
+        "fr-0008"
+      ],
+      "pricing_note": "no comparable price source for other in US"
+    },
+    {
+      "id": "it-0008",
+      "category": "other",
+      "description": "tube of lotion",
+      "brand_model": null,
+      "material": "plastic",
+      "frame_ref": "frames/fr-0010.jpg",
+      "dimensions_cm": null,
+      "dimensions_basis": "no metric scale valid for this object",
+      "status": "needs_appraisal",
+      "replacement_cost": null,
+      "confidence": 0.95,
+      "art_status": null,
+      "claimant_statements": [],
+      "seen_in": [
+        "fr-0010"
+      ],
+      "pricing_note": "no comparable price source for other in US"
+    },
+    {
+      "id": "it-0009",
+      "category": "furniture",
+      "description": "black folding chair",
+      "brand_model": null,
+      "material": "metal",
+      "frame_ref": "frames/fr-0012.jpg",
+      "dimensions_cm": null,
+      "dimensions_basis": "no metric scale valid for this object",
+      "status": "range",
+      "replacement_cost": {
+        "low": "50",
+        "high": "125",
+        "currency": "USD",
+        "source": "IKEA (comparable new items)",
+        "url": "https://www.ikea.com/us/en/p/vihals-chair-green-tibbleby-gray-green-90595124/",
+        "retrieved_at": "2026-11-19T19:27:52-0500",
+        "evidence": [
+          {
+            "end": "low",
+            "name": "VIHALS, Chair, green/Tibbleby gray-green",
+            "amount": "50",
+            "url": "https://www.ikea.com/us/en/p/vihals-chair-green-tibbleby-gray-green-90595124/",
+            "retrieved_at": "2026-11-19T19:27:52-0500"
+          },
+          {
+            "end": "high",
+            "name": "ODGER, Chair, anthracite",
+            "amount": "125",
+            "url": "https://www.ikea.com/us/en/p/odger-chair-anthracite-50457313/",
+            "retrieved_at": "2026-11-19T19:27:52-0500"
+          }
+        ],
+        "basis": "25th-75th percentile of 24 comparable listings in category 'furniture:chair'; similar new item, not the claimant's exact item"
+      },
+      "confidence": 0.98,
+      "art_status": null,
+      "claimant_statements": [],
+      "seen_in": [
+        "fr-0011",
+        "fr-0012"
+      ],
+      "pricing_note": null
+    },
+    {
+      "id": "it-0010",
+      "category": "electronics",
+      "description": "black laptop",
+      "brand_model": "HP Pavilion",
+      "material": "plastic",
+      "frame_ref": "frames/fr-0012.jpg",
+      "dimensions_cm": null,
+      "dimensions_basis": "no metric scale valid for this object",
+      "status": "needs_appraisal",
+      "replacement_cost": null,
+      "confidence": 0.99,
+      "art_status": null,
+      "claimant_statements": [],
+      "seen_in": [
+        "fr-0011",
+        "fr-0012"
+      ],
+      "pricing_note": "no comparable price source for electronics in US"
+    },
+    {
+      "id": "it-0011",
+      "category": "lamp",
+      "description": "cylindrical table lamp",
+      "brand_model": null,
+      "material": "fabric",
+      "frame_ref": "frames/fr-0012.jpg",
+      "dimensions_cm": null,
+      "dimensions_basis": "no metric scale valid for this object",
+      "status": "range",
+      "replacement_cost": {
+        "low": "22.99",
+        "high": "79.99",
+        "currency": "USD",
+        "source": "IKEA (comparable new items)",
+        "url": "https://www.ikea.com/us/en/p/lersta-floor-reading-lamp-aluminum-chrome-effect-20110903/",
+        "retrieved_at": "2026-11-19T19:28:08-0500",
+        "evidence": [
+          {
+            "end": "low",
+            "name": "LERSTA, Floor/reading lamp, aluminum chrome effect",
+            "amount": "22.99",
+            "url": "https://www.ikea.com/us/en/p/lersta-floor-reading-lamp-aluminum-chrome-effect-20110903/",
+            "retrieved_at": "2026-11-19T19:28:08-0500"
+          },
+          {
+            "end": "high",
+            "name": "LAUTERS, Floor lamp, ash/white",
+            "amount": "79.99",
+            "url": "https://www.ikea.com/us/en/p/lauters-floor-lamp-ash-white-00405048/",
+            "retrieved_at": "2026-11-19T19:28:08-0500"
+          }
+        ],
+        "basis": "25th-75th percentile of 23 comparable listings in category 'lamp'; similar new item, not the claimant's exact item"
+      },
+      "confidence": 0.95,
+      "art_status": null,
+      "claimant_statements": [],
+      "seen_in": [
+        "fr-0011",
+        "fr-0012"
+      ],
+      "pricing_note": null
+    },
+    {
+      "id": "it-0012",
+      "category": "appliance",
+      "description": "air conditioner unit",
+      "brand_model": null,
+      "material": "plastic",
+      "frame_ref": "frames/fr-0012.jpg",
+      "dimensions_cm": null,
+      "dimensions_basis": "no metric scale valid for this object",
+      "status": "needs_appraisal",
+      "replacement_cost": null,
+      "confidence": 0.95,
+      "art_status": null,
+      "claimant_statements": [],
+      "seen_in": [
+        "fr-0012"
+      ],
+      "pricing_note": "no comparable price source for appliance in US"
+    },
+    {
+      "id": "it-0013",
+      "category": "other",
+      "description": "cardboard box",
+      "brand_model": null,
+      "material": "cardboard",
+      "frame_ref": "frames/fr-0012.jpg",
+      "dimensions_cm": null,
+      "dimensions_basis": "no metric scale valid for this object",
+      "status": "needs_appraisal",
+      "replacement_cost": null,
+      "confidence": 0.92,
+      "art_status": null,
+      "claimant_statements": [],
+      "seen_in": [
+        "fr-0012"
+      ],
+      "pricing_note": "no comparable price source for other in US"
+    },
+    {
+      "id": "it-0014",
+      "category": "other",
+      "description": "laundry detergent bottle",
+      "brand_model": null,
+      "material": "plastic",
+      "frame_ref": "frames/fr-0012.jpg",
+      "dimensions_cm": null,
+      "dimensions_basis": "no metric scale valid for this object",
+      "status": "needs_appraisal",
+      "replacement_cost": null,
+      "confidence": 0.9,
+      "art_status": null,
+      "claimant_statements": [],
+      "seen_in": [
+        "fr-0012"
+      ],
+      "pricing_note": "no comparable price source for other in US"
+    },
+    {
+      "id": "it-0015",
+      "category": "other",
+      "description": "small cardboard box",
+      "brand_model": null,
+      "material": "cardboard",
+      "frame_ref": "frames/fr-0012.jpg",
+      "dimensions_cm": null,
+      "dimensions_basis": "no metric scale valid for this object",
+      "status": "needs_appraisal",
+      "replacement_cost": null,
+      "confidence": 0.85,
+      "art_status": null,
+      "claimant_statements": [],
+      "seen_in": [
+        "fr-0012"
+      ],
+      "pricing_note": "no comparable price source for other in US"
+    },
+    {
+      "id": "it-0016",
+      "category": "other",
+      "description": "cardboard box",
+      "brand_model": null,
+      "material": "cardboard",
+      "frame_ref": "frames/fr-0012.jpg",
+      "dimensions_cm": null,
+      "dimensions_basis": "no metric scale valid for this object",
+      "status": "needs_appraisal",
+      "replacement_cost": null,
+      "confidence": 0.8,
+      "art_status": null,
+      "claimant_statements": [],
+      "seen_in": [
+        "fr-0012"
+      ],
+      "pricing_note": "no comparable price source for other in US"
+    }
+  ],
+  "totals": {
+    "book_count": 8,
+    "books_identified": 7,
+    "books_unidentified": 1,
+    "books_needs_appraisal": 0,
+    "books_excluded_by_claimant": 0,
+    "shelf_run_m": 0.23,
+    "books_replacement_cost": "147.94",
+    "books_used_value": null,
+    "items_replacement_cost_low": "122.98",
+    "items_replacement_cost_high": "284.98",
+    "excluded_from_totals": [
+      {
+        "ref_id": "pb-0002",
+        "field": "replacement_cost",
+        "reason": "no verified value"
+      },
+      {
+        "ref_id": "pb-0007",
+        "field": "replacement_cost",
+        "reason": "no verified value"
+      },
+      {
+        "ref_id": "pb-0001",
+        "field": "used_value",
+        "reason": "no verified value"
+      },
+      {
+        "ref_id": "pb-0002",
+        "field": "used_value",
+        "reason": "no verified value"
+      },
+      {
+        "ref_id": "pb-0003",
+        "field": "used_value",
+        "reason": "no verified value"
+      },
+      {
+        "ref_id": "pb-0004",
+        "field": "used_value",
+        "reason": "no verified value"
+      },
+      {
+        "ref_id": "pb-0005",
+        "field": "used_value",
+        "reason": "no verified value"
+      },
+      {
+        "ref_id": "pb-0006",
+        "field": "used_value",
+        "reason": "no verified value"
+      },
+      {
+        "ref_id": "pb-0007",
+        "field": "used_value",
+        "reason": "no verified value"
+      },
+      {
+        "ref_id": "pb-0008",
+        "field": "used_value",
+        "reason": "no verified value"
+      },
+      {
+        "ref_id": "it-0001",
+        "field": "replacement_cost.low",
+        "reason": "needs appraisal"
+      },
+      {
+        "ref_id": "it-0003",
+        "field": "replacement_cost.low",
+        "reason": "needs appraisal"
+      },
+      {
+        "ref_id": "it-0004",
+        "field": "replacement_cost.low",
+        "reason": "needs appraisal"
+      },
+      {
+        "ref_id": "it-0005",
+        "field": "replacement_cost.low",
+        "reason": "needs appraisal"
+      },
+      {
+        "ref_id": "it-0006",
+        "field": "replacement_cost.low",
+        "reason": "needs appraisal"
+      },
+      {
+        "ref_id": "it-0007",
+        "field": "replacement_cost.low",
+        "reason": "needs appraisal"
+      },
+      {
+        "ref_id": "it-0008",
+        "field": "replacement_cost.low",
+        "reason": "needs appraisal"
+      },
+      {
+        "ref_id": "it-0010",
+        "field": "replacement_cost.low",
+        "reason": "needs appraisal"
+      },
+      {
+        "ref_id": "it-0012",
+        "field": "replacement_cost.low",
+        "reason": "needs appraisal"
+      },
+      {
+        "ref_id": "it-0013",
+        "field": "replacement_cost.low",
+        "reason": "needs appraisal"
+      },
+      {
+        "ref_id": "it-0014",
+        "field": "replacement_cost.low",
+        "reason": "needs appraisal"
+      },
+      {
+        "ref_id": "it-0015",
+        "field": "replacement_cost.low",
+        "reason": "needs appraisal"
+      },
+      {
+        "ref_id": "it-0016",
+        "field": "replacement_cost.low",
+        "reason": "needs appraisal"
+      },
+      {
+        "ref_id": "it-0001",
+        "field": "replacement_cost.high",
+        "reason": "needs appraisal"
+      },
+      {
+        "ref_id": "it-0003",
+        "field": "replacement_cost.high",
+        "reason": "needs appraisal"
+      },
+      {
+        "ref_id": "it-0004",
+        "field": "replacement_cost.high",
+        "reason": "needs appraisal"
+      },
+      {
+        "ref_id": "it-0005",
+        "field": "replacement_cost.high",
+        "reason": "needs appraisal"
+      },
+      {
+        "ref_id": "it-0006",
+        "field": "replacement_cost.high",
+        "reason": "needs appraisal"
+      },
+      {
+        "ref_id": "it-0007",
+        "field": "replacement_cost.high",
+        "reason": "needs appraisal"
+      },
+      {
+        "ref_id": "it-0008",
+        "field": "replacement_cost.high",
+        "reason": "needs appraisal"
+      },
+      {
+        "ref_id": "it-0010",
+        "field": "replacement_cost.high",
+        "reason": "needs appraisal"
+      },
+      {
+        "ref_id": "it-0012",
+        "field": "replacement_cost.high",
+        "reason": "needs appraisal"
+      },
+      {
+        "ref_id": "it-0013",
+        "field": "replacement_cost.high",
+        "reason": "needs appraisal"
+      },
+      {
+        "ref_id": "it-0014",
+        "field": "replacement_cost.high",
+        "reason": "needs appraisal"
+      },
+      {
+        "ref_id": "it-0015",
+        "field": "replacement_cost.high",
+        "reason": "needs appraisal"
+      },
+      {
+        "ref_id": "it-0016",
+        "field": "replacement_cost.high",
+        "reason": "needs appraisal"
+      }
+    ]
+  },
+  "measurement": {
+    "coverage": {
+      "measured": 8,
+      "books": 8
+    },
+    "regions": {
+      "region-1": {
+        "card_photos": [
+          "fr-0001"
+        ],
+        "valid": true,
+        "scale_basis": "bank-card-size card assumed to be the standard 85.60 x 53.98 mm (ISO/IEC 7810 ID-1; not measured)",
+        "reference_kind": "id_card",
+        "parallax_error": null,
+        "withheld_books": {},
+        "median_height_cm": 20.25,
+        "reference_photo": "fr-0001",
+        "card_reproj_mm": 0.0,
+        "shelf_run_cm": 22.9,
+        "stacks": 1,
+        "photos": 4
+      },
+      "region-2": {
+        "card_photos": [],
+        "valid": false,
+        "reason": "no scale card seen in this region",
+        "photos": 2
+      },
+      "region-3": {
+        "card_photos": [],
+        "valid": false,
+        "reason": "no scale card seen in this region",
+        "photos": 2
+      }
+    },
+    "scale_card_square_mm": null,
+    "plain_card_long_mm": null,
+    "wall_paper_mm": [
+      180.0,
+      240.0
+    ],
+    "method": "printed ChArUco card on the shelf plane; planar homography per region; withheld where the card is missing, off-plane (parallax) or implausible"
+  },
+  "review_queue": [
+    {
+      "ref_id": "it-0001",
+      "reason": "item needs appraisal: no comparable price source for other in US"
+    },
+    {
+      "ref_id": "it-0003",
+      "reason": "item needs appraisal: no comparable price source for other in US"
+    },
+    {
+      "ref_id": "it-0004",
+      "reason": "item needs appraisal: no comparable price source for other in US"
+    },
+    {
+      "ref_id": "it-0005",
+      "reason": "item needs appraisal: no comparable price source for electronics in US"
+    },
+    {
+      "ref_id": "it-0006",
+      "reason": "item needs appraisal: no comparable price source for electronics in US"
+    },
+    {
+      "ref_id": "it-0007",
+      "reason": "item needs appraisal: no comparable price source for other in US"
+    },
+    {
+      "ref_id": "it-0008",
+      "reason": "item needs appraisal: no comparable price source for other in US"
+    },
+    {
+      "ref_id": "it-0010",
+      "reason": "item needs appraisal: no comparable price source for electronics in US"
+    },
+    {
+      "ref_id": "it-0012",
+      "reason": "item needs appraisal: no comparable price source for appliance in US"
+    },
+    {
+      "ref_id": "it-0013",
+      "reason": "item needs appraisal: no comparable price source for other in US"
+    },
+    {
+      "ref_id": "it-0014",
+      "reason": "item needs appraisal: no comparable price source for other in US"
+    },
+    {
+      "ref_id": "it-0015",
+      "reason": "item needs appraisal: no comparable price source for other in US"
+    },
+    {
+      "ref_id": "it-0016",
+      "reason": "item needs appraisal: no comparable price source for other in US"
+    },
+    {
+      "ref_id": "pb-0001",
+      "reason": "used value: no authorised used-price source yet"
+    },
+    {
+      "ref_id": "pb-0002",
+      "reason": "replacement price: no catalogue edition with an ISBN"
+    },
+    {
+      "ref_id": "pb-0002",
+      "reason": "used value: no authorised used-price source yet"
+    },
+    {
+      "ref_id": "pb-0003",
+      "reason": "used value: no authorised used-price source yet"
+    },
+    {
+      "ref_id": "pb-0004",
+      "reason": "used value: no authorised used-price source yet"
+    },
+    {
+      "ref_id": "pb-0005",
+      "reason": "used value: no authorised used-price source yet"
+    },
+    {
+      "ref_id": "pb-0006",
+      "reason": "used value: no authorised used-price source yet"
+    },
+    {
+      "ref_id": "pb-0007",
+      "reason": "no catalogue match (best score 0.8)"
+    },
+    {
+      "ref_id": "pb-0007",
+      "reason": "no verified replacement price (not_identified)"
+    },
+    {
+      "ref_id": "pb-0008",
+      "reason": "used value: no authorised used-price source yet"
+    }
+  ],
+  "frames": [
+    {
+      "id": "fr-0001",
+      "ref": "frames/fr-0001.jpg",
+      "received_at": "2026-11-20T23:22:58-05:00",
+      "sha256": "e32dd1a16883e575a0591ffeda72ff03b0574944f623465b159f54e87530d9f0",
+      "width": 2160,
+      "height": 3840,
+      "source": "camera_still",
+      "reader_cache": [
+        "fresh"
+      ]
+    },
+    {
+      "id": "fr-0002",
+      "ref": "frames/fr-0002.jpg",
+      "received_at": "2026-11-20T23:23:03-05:00",
+      "sha256": "ece08c45dfae91eded9b92d65dd63b6ecbdb8a0977dcf3b0c4b0ac2108d35d47",
+      "width": 2160,
+      "height": 3840,
+      "source": "camera_still",
+      "reader_cache": null
+    },
+    {
+      "id": "fr-0003",
+      "ref": "frames/fr-0003.jpg",
+      "received_at": "2026-11-20T23:23:07-05:00",
+      "sha256": "081782cdba3a48e22d1505a836fcfb5ecbcf0952da3ce3ba216ed9be0169de9a",
+      "width": 2160,
+      "height": 3840,
+      "source": "camera_still",
+      "reader_cache": [
+        "fresh"
+      ]
+    },
+    {
+      "id": "fr-0004",
+      "ref": "frames/fr-0004.jpg",
+      "received_at": "2026-11-20T23:23:12-05:00",
+      "sha256": "91e5a4c933c44945ecf6721d83a5cd5a70007a8caea2ad0dd65c9ae5e96718a7",
+      "width": 2160,
+      "height": 3840,
+      "source": "camera_still",
+      "reader_cache": [
+        "fresh"
+      ]
+    },
+    {
+      "id": "fr-0005",
+      "ref": "frames/fr-0005.jpg",
+      "received_at": "2026-11-20T23:23:16-05:00",
+      "sha256": "ae5eeac71b29e2fce3f04cbbe0c0fbe2fda2f81783f5490994780bce9f9bc9a7",
+      "width": 2160,
+      "height": 3840,
+      "source": "camera_still",
+      "reader_cache": null
+    },
+    {
+      "id": "fr-0006",
+      "ref": "frames/fr-0006.jpg",
+      "received_at": "2026-11-20T23:23:21-05:00",
+      "sha256": "f630fbc037da9f2e3616d9deb416a4cdc2a60691aa355496c9b9705fc443e29d",
+      "width": 2160,
+      "height": 3840,
+      "source": "camera_still",
+      "reader_cache": null
+    },
+    {
+      "id": "fr-0007",
+      "ref": "frames/fr-0007.jpg",
+      "received_at": "2026-11-20T23:23:27-05:00",
+      "sha256": "234e98e2418df7f13b13854ec02317d9767024ab41af663b95dd39df77322de5",
+      "width": 2160,
+      "height": 3840,
+      "source": "camera_still",
+      "reader_cache": [
+        "fresh"
+      ]
+    },
+    {
+      "id": "fr-0008",
+      "ref": "frames/fr-0008.jpg",
+      "received_at": "2026-11-20T23:23:43-05:00",
+      "sha256": "892d225a460770abe985b8ab351c33ae1718d0363a16b693bb5208ba6560573d",
+      "width": 2160,
+      "height": 3840,
+      "source": "camera_still",
+      "reader_cache": [
+        "fresh"
+      ]
+    },
+    {
+      "id": "fr-0009",
+      "ref": "frames/fr-0009.jpg",
+      "received_at": "2026-11-20T23:23:46-05:00",
+      "sha256": "78f844cf94c3959d4aca9c50a91a20a09c0acc2417eebf2b4d6e4fbc3be12fdb",
+      "width": 2160,
+      "height": 3840,
+      "source": "camera_still",
+      "reader_cache": null
+    },
+    {
+      "id": "fr-0010",
+      "ref": "frames/fr-0010.jpg",
+      "received_at": "2026-11-20T23:23:51-05:00",
+      "sha256": "543f40b8a4f15b786c88d4a44809fd2595f1e9a918d532676690daa896f60154",
+      "width": 2160,
+      "height": 3840,
+      "source": "camera_still",
+      "reader_cache": [
+        "fresh"
+      ]
+    },
+    {
+      "id": "fr-0011",
+      "ref": "frames/fr-0011.jpg",
+      "received_at": "2026-11-20T23:23:57-05:00",
+      "sha256": "2543d610ff7d428231845482a0dd4cdaaf99550ab4fe631cbe73a6f5af1d2977",
+      "width": 2160,
+      "height": 3840,
+      "source": "camera_still",
+      "reader_cache": [
+        "fresh"
+      ]
+    },
+    {
+      "id": "fr-0012",
+      "ref": "frames/fr-0012.jpg",
+      "received_at": "2026-11-20T23:24:01-05:00",
+      "sha256": "0db0859f5fca440dd75dc28c47169526ae6dcb2e36a7abb084600fd2144c1362",
+      "width": 2160,
+      "height": 3840,
+      "source": "camera_still",
+      "reader_cache": [
+        "fresh"
+      ]
+    },
+    {
+      "id": "fr-0013",
+      "ref": "frames/fr-0013.jpg",
+      "received_at": "2026-11-20T23:24:10-05:00",
+      "sha256": "08cd7bdaf10b6e1b4253fab28f0845543eec8d27d67cef39fad253be35761bfd",
+      "width": 2160,
+      "height": 3840,
+      "source": "camera_still",
+      "reader_cache": [
+        "fresh"
+      ]
+    },
+    {
+      "id": "fr-0014",
+      "ref": "frames/fr-0014.jpg",
+      "received_at": "2026-11-20T23:24:15-05:00",
+      "sha256": "25f44bed636a1020f95221bbe7bac2fd3a783145097791375ef87825bcb70611",
+      "width": 2160,
+      "height": 3840,
+      "source": "camera_still",
+      "reader_cache": [
+        "fresh"
+      ]
+    },
+    {
+      "id": "fr-0015",
+      "ref": "frames/fr-0015.jpg",
+      "received_at": "2026-11-20T23:24:19-05:00",
+      "sha256": "e85152ffae2bc5ace19d2b4061a7793db7149b325eecf80c5ffce922a4db63f9",
+      "width": 2160,
+      "height": 3840,
+      "source": "camera_still",
+      "reader_cache": null
+    }
+  ],
+  "claimant_statements": [],
+  "statement_status": [],
+  "pricing_policy": {
+    "replacement_cost": "lowest verified NEW offer for a currently sold equivalent copy in the claimant's market (same work; ISBN checked on the retailer page); asking prices, dated",
+    "foreign_offers": "used only when no local offer exists; converted at the dated ECB reference rate; flagged",
+    "used_value": "requires an authorised used-price source; none configured -> null, excluded, queued",
+    "appraisal": "claimant edition/signed statements, spine edition cues, first published before 1900, or replacement above 250 USD -> needs_appraisal, excluded from totals",
+    "totals": "sum of rows with a verified value; appraisal rows and rows without a value are listed in excluded_from_totals"
+  },
+  "costs": {
+    "actual_charge": "USD 0.00 (free tier; billing not enabled)",
+    "paid_equivalent_usd": "0.0403",
+    "prices_as_of": "2026-11-19",
+    "price_source": "https://aistudio.google.com/docs/pricing (Paid Tier, Standard)",
+    "breakdown": [
+      {
+        "model": "gemini-3.1-flash-lite",
+        "requests": 32,
+        "input_tokens": 40658,
+        "output_tokens": 8060,
+        "usd": "0.0223"
+      },
+      {
+        "model": "gemini-3.5-flash-lite",
+        "requests": 9,
+        "input_tokens": 41395,
+        "output_tokens": 2263,
+        "usd": "0.0181"
+      }
+    ],
+    "unknown_price_models": [],
+    "note": "estimate from logged successful requests; retries that failed are not billed on the paid tier and are excluded"
+  },
+  "spoken_summary": "8 books recorded; 7 identified; 1 not identified; 0 need expert appraisal; replacement value of the books with a verified price: 147.94 USD; other items: 122.98 to 284.98 USD; 23 entries for human review. Used values are not included. A person will review this packet; nothing has been submitted or approved.",
+  "provider_summary": {
+    "hit": 0,
+    "fresh": 10,
+    "refresh": 0,
+    "fixture": 0
+  },
+  "stage_latency_s": {
+    "read_frames_s": [
+      13.7,
+      25.34,
+      15.84,
+      14.33,
+      19.53,
+      16.3,
+      14.25,
+      49.03,
+      47.36,
+      27.31
+    ],
+    "pricing_s": 0.3,
+    "room_s": 13.38,
+    "packet_build_s": 1.438
+  },
+  "timing": {
+    "finish_requested_at": "2026-11-20T23:24:22-05:00",
+    "finish_to_packet_s": 84.81
+  }
+}

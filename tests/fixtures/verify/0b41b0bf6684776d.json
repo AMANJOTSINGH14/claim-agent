@@ -1,0 +1,352 @@
+{
+ "results": {
+  "0": {
+   "verifier_text": "THE SMUGGLERS' CAVES Award",
+   "title_support": 1.0,
+   "text_support": 0.67,
+   "verified": true
+  },
+  "1": {
+   "verifier_text": "Enid Blyton The Secret of CLIFF CASTLE AWARD",
+   "title_support": 1.0,
+   "text_support": 1.0,
+   "verified": true
+  },
+  "2": {
+   "verifier_text": "Enid Blyton ADVENTURES OF THE SIX COUSINS",
+   "title_support": 1.0,
+   "text_support": 1.0,
+   "verified": true
+  },
+  "3": {
+   "verifier_text": "Enid Blyton The Secret of Skytop Hill and other stories Award",
+   "title_support": 1.0,
+   "text_support": 1.0,
+   "verified": true
+  },
+  "4": {
+   "verifier_text": "Enid Blyton The Secret of the LOST NECKLACE AWARD",
+   "title_support": 1.0,
+   "text_support": 1.0,
+   "verified": true
+  },
+  "5": {
+   "verifier_text": "Enid Blyton The Wishing Chair Collection DEAN",
+   "title_support": 1.0,
+   "text_support": 1.0,
+   "verified": true
+  },
+  "6": {
+   "verifier_text": "ADVENTURES OF THE SIX COUSINS",
+   "title_support": 1.0,
+   "text_support": 1.0,
+   "verified": true
+  },
+  "7": {
+   "verifier_text": "Enid Blyton The Fairies' Shoemaker Award",
+   "title_support": 1.0,
+   "text_support": 0.75,
+   "verified": true
+  },
+  "8": {
+   "verifier_text": "Enid Blyton THE WISHING WAND Award",
+   "title_support": 1.0,
+   "text_support": 0.75,
+   "verified": true
+  },
+  "9": {
+   "verifier_text": "The Little Brownie House Award",
+   "title_support": 1.0,
+   "text_support": 1.0,
+   "verified": true
+  },
+  "10": {
+   "verifier_text": "Enid Blyton The Bed That Ran Away AWARD",
+   "title_support": 1.0,
+   "text_support": 0.86,
+   "verified": true
+  },
+  "11": {
+   "verifier_text": "Enid Blyton Mr Pink-Whistle Stories Award",
+   "title_support": 1.0,
+   "text_support": 1.0,
+   "verified": true
+  },
+  "13": {
+   "verifier_text": "THE THREE STRANGE TRAVELLERS Award",
+   "title_support": 1.0,
+   "text_support": 1.0,
+   "verified": true
+  },
+  "14": {
+   "verifier_text": "Enid Blyton THE FAMOUS FIVE 1 Five on A Treasure Island",
+   "title_support": 1.0,
+   "text_support": 1.0,
+   "verified": true
+  },
+  "15": {
+   "verifier_text": "Enid Blyton THE FAMOUS FIVE 2 Five Go Adventuring Again",
+   "title_support": 1.0,
+   "text_support": 1.0,
+   "verified": true
+  },
+  "16": {
+   "verifier_text": "Enid Blyton The Secret of Killimooin",
+   "title_support": 0.5,
+   "text_support": 0.67,
+   "verified": false
+  },
+  "17": {
+   "verifier_text": "Enid Blyton THE FAMOUS FIVE 3 Five Run Away Together",
+   "title_support": 1.0,
+   "text_support": 1.0,
+   "verified": true
+  },
+  "18": {
+   "verifier_text": "Enid Blyton The Secret of Spiggy Holes Award",
+   "title_support": 0.75,
+   "text_support": 0.86,
+   "verified": true
+  },
+  "19": {
+   "verifier_text": "Enid Blyton The Secret of Spiggy Holes",
+   "title_support": 0.8,
+   "text_support": 0.75,
+   "verified": true
+  },
+  "20": {
+   "verifier_text": "Enid Blyton THE FAMOUS FIVE 4 Five Go to Smuggler's Top",
+   "title_support": 1.0,
+   "text_support": 1.0,
+   "verified": true
+  },
+  "21": {
+   "verifier_text": "Enid Blyton THE FAMOUS FIVE 5 Five Go Off in a Caravan",
+   "title_support": 0.89,
+   "text_support": 0.91,
+   "verified": true
+  },
+  "22": {
+   "verifier_text": "Enid Blyton THE FAMOUS FIVE 6 Five on Kirrin Island Again",
+   "title_support": 1.0,
+   "text_support": 1.0,
+   "verified": true
+  },
+  "24": {
+   "verifier_text": "Enid Blyton THE FAMOUS FIVE 7 Five Go Off to Camp",
+   "title_support": 0.89,
+   "text_support": 0.91,
+   "verified": true
+  },
+  "25": {
+   "verifier_text": "Enid Blyton THE FAMOUS FIVE 8 Five Get into trouble",
+   "title_support": 0.88,
+   "text_support": 0.9,
+   "verified": true
+  },
+  "26": {
+   "verifier_text": "THE FAMOUS FIVE 8 Five Fall Into Adventure h",
+   "title_support": 0.86,
+   "text_support": 0.67,
+   "verified": true
+  },
+  "27": {
+   "verifier_text": "THE FAMOUS FIVE 9 Five On A Hike Together h",
+   "title_support": 0.88,
+   "text_support": 0.7,
+   "verified": true
+  },
+  "28": {
+   "verifier_text": "THE FAMOUS FIVE 10 Five Have A Wonderful Time h",
+   "title_support": 0.88,
+   "text_support": 0.7,
+   "verified": true
+  },
+  "29": {
+   "verifier_text": "THE FAMOUS FIVE 11 Five Go Down To The Sea h",
+   "title_support": 0.9,
+   "text_support": 0.75,
+   "verified": true
+  },
+  "31": {
+   "verifier_text": "THE SECRET SEVEN",
+   "title_support": 1.0,
+   "text_support": 1.0,
+   "verified": true
+  },
+  "32": {
+   "verifier_text": "THE FAMOUS FIVE 12 Five Go To Mystery Moor h",
+   "title_support": 0.44,
+   "text_support": 0.36,
+   "verified": false
+  },
+  "33": {
+   "verifier_text": "THE SECRET SEVEN",
+   "title_support": 1.0,
+   "text_support": 1.0,
+   "verified": true
+  },
+  "34": {
+   "verifier_text": "THE SECRET SEVEN",
+   "title_support": 1.0,
+   "text_support": 1.0,
+   "verified": true
+  },
+  "35": {
+   "verifier_text": "THE FAMOUS FIVE 13 Five Have A Secret Trail h",
+   "title_support": 0.75,
+   "text_support": 0.6,
+   "verified": true
+  },
+  "36": {
+   "verifier_text": "THE FAMOUS FIVE 14 Five To The Rescue h",
+   "title_support": 0.5,
+   "text_support": 0.5,
+   "verified": false
+  },
+  "37": {
+   "verifier_text": "THE FAMOUS FIVE 15 Five Run To Adventure h",
+   "title_support": 0.5,
+   "text_support": 0.4,
+   "verified": false
+  },
+  "38": {
+   "verifier_text": "THE FAMOUS FIVE 16 Five In A Fix h",
+   "title_support": 0.43,
+   "text_support": 0.43,
+   "verified": false
+  },
+  "39": {
+   "verifier_text": "THE FAMOUS FIVE 17 Five On A Secret Trail h",
+   "title_support": 0.5,
+   "text_support": 0.5,
+   "verified": false
+  },
+  "40": {
+   "verifier_text": "THE FAMOUS FIVE 18 Five Are Together Again h",
+   "title_support": 0.0,
+   "text_support": 0.0,
+   "verified": false
+  },
+  "41": {
+   "verifier_text": "THE SECRET SEVEN h",
+   "title_support": 1.0,
+   "text_support": 1.0,
+   "verified": true
+  },
+  "42": {
+   "verifier_text": "THE SECRET SEVEN h",
+   "title_support": 1.0,
+   "text_support": 1.0,
+   "verified": true
+  },
+  "43": {
+   "verifier_text": "THE SECRET SEVEN h",
+   "title_support": 0.67,
+   "text_support": 0.67,
+   "verified": true
+  },
+  "44": {
+   "verifier_text": "THE SECRET SEVEN h",
+   "title_support": 0.6,
+   "text_support": 0.6,
+   "verified": true
+  },
+  "46": {
+   "verifier_text": "Mystery",
+   "title_support": 1.0,
+   "text_support": 1.0,
+   "verified": true
+  },
+  "48": {
+   "verifier_text": "St Clare's Again",
+   "title_support": 1.0,
+   "text_support": 1.0,
+   "verified": true
+  },
+  "49": {
+   "verifier_text": "The Six Bad Boys",
+   "title_support": 1.0,
+   "text_support": 1.0,
+   "verified": true
+  },
+  "50": {
+   "verifier_text": "Those Dreadful Children",
+   "title_support": 1.0,
+   "text_support": 0.5,
+   "verified": true
+  },
+  "51": {
+   "verifier_text": "The Family At Red Roofs",
+   "title_support": 1.0,
+   "text_support": 0.62,
+   "verified": true
+  },
+  "53": {
+   "verifier_text": "St Clare's Again",
+   "title_support": 1.0,
+   "text_support": 1.0,
+   "verified": true
+  },
+  "54": {
+   "verifier_text": "The",
+   "title_support": 0.2,
+   "text_support": 0.12,
+   "verified": false
+  },
+  "55": {
+   "verifier_text": "House at the Corner",
+   "title_support": 1.0,
+   "text_support": 0.57,
+   "verified": true
+  },
+  "56": {
+   "verifier_text": "The Put-Em-Rights",
+   "title_support": 1.0,
+   "text_support": 0.57,
+   "verified": true
+  }
+ },
+ "provenance": [
+  {
+   "model": "gemini-3.1-flash-lite",
+   "cache": "fresh",
+   "latency_s": 45.72,
+   "usage": {
+    "prompt": 26005,
+    "response": 826,
+    "thoughts": null,
+    "total": 26831
+   },
+   "crops": 24
+  },
+  {
+   "model": "gemini-3.1-flash-lite",
+   "cache": "fresh",
+   "latency_s": 36.73,
+   "usage": {
+    "prompt": 25882,
+    "response": 725,
+    "thoughts": null,
+    "total": 26607
+   },
+   "crops": 24
+  },
+  {
+   "model": "gemini-3.1-flash-lite",
+   "cache": "fresh",
+   "latency_s": 2.56,
+   "usage": {
+    "prompt": 3349,
+    "response": 86,
+    "thoughts": null,
+    "total": 3435
+   },
+   "crops": 3
+  }
+ ],
+ "verifier_models": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.8-flash"
+ ]
+}

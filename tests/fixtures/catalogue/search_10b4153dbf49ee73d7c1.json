@@ -1,0 +1,56 @@
+{
+ "query": {
+  "title": "five go off to camp",
+  "author": "enid blyton"
+ },
+ "retrieved_at": "2026-11-19T12:12:03-0500",
+ "url": "https://openlibrary.org/search.json?title=five+go+off+to+camp&fields=key%2Ctitle%2Cauthor_name%2Cfirst_publish_year%2Cedition_count&limit=5&author=enid+blyton",
+ "docs": [
+  {
+   "author_name": [
+    "Enid Blyton"
+   ],
+   "edition_count": 30,
+   "first_publish_year": 1948,
+   "key": "/works/OL1948676W",
+   "title": "Five Go Off to Camp"
+  },
+  {
+   "author_name": [
+    "Enid Blyton"
+   ],
+   "edition_count": 2,
+   "first_publish_year": 2005,
+   "key": "/works/OL20679129W",
+   "title": "Five go off to camp / Five get into trouble / Five fall into adventure"
+  },
+  {
+   "author_name": [
+    "Enid Blyton"
+   ],
+   "edition_count": 2,
+   "first_publish_year": 1989,
+   "key": "/works/OL1948629W",
+   "title": "Five go off to camp ; Five get into trouble"
+  },
+  {
+   "author_name": [
+    "Enid Blyton"
+   ],
+   "edition_count": 1,
+   "first_publish_year": 1959,
+   "key": "/works/OL36501983W",
+   "title": "The Famous Five Special. Five Go Off To Camp, Five Go Off In A Caravan, Five Have A Wonderful Time"
+  },
+  {
+   "author_name": [
+    "Enid Blyton",
+    "Eileen Soper"
+   ],
+   "edition_count": 2,
+   "first_publish_year": 1997,
+   "key": "/works/OL39110237W",
+   "title": "Five Go off to Camp"
+  }
+ ]
+}

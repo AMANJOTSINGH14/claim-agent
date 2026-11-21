@@ -1,0 +1,28 @@
+{
+ "query": {
+  "title": "the wishing chair collection",
+  "author": "enid blyton"
+ },
+ "retrieved_at": "2026-11-19T12:10:20-0500",
+ "url": "https://openlibrary.org/search.json?title=the+wishing+chair+collection&fields=key%2Ctitle%2Cauthor_name%2Cfirst_publish_year%2Cedition_count&limit=5&author=enid+blyton",
+ "docs": [
+  {
+   "author_name": [
+    "Enid Blyton"
+   ],
+   "edition_count": 1,
+   "first_publish_year": 2016,
+   "key": "/works/OL27730568W",
+   "title": "The Enid Blyton Faraway Tree & Wishing-Chair Collection"
+  },
+  {
+   "author_name": [
+    "Enid Blyton"
+   ],
+   "edition_count": 3,
+   "first_publish_year": 1988,
+   "key": "/works/OL37540795W",
+   "title": "An Enid Blyton Collection (Adventures of the Wishing-Chair / The Wishing-Chair Again / Stories for Bedtime)"
+  }
+ ]
+}

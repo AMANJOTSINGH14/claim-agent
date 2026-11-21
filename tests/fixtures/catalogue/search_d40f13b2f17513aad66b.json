@@ -1,0 +1,46 @@
+{
+ "query": {
+  "title": "five go down to the sea",
+  "author": "enid blyton"
+ },
+ "retrieved_at": "2026-11-19T12:12:08-0500",
+ "url": "https://openlibrary.org/search.json?title=five+go+down+to+the+sea&fields=key%2Ctitle%2Cauthor_name%2Cfirst_publish_year%2Cedition_count&limit=5&author=enid+blyton",
+ "docs": [
+  {
+   "author_name": [
+    "Enid Blyton"
+   ],
+   "edition_count": 33,
+   "first_publish_year": 1953,
+   "key": "/works/OL1948511W",
+   "title": "Five go down to the sea"
+  },
+  {
+   "author_name": [
+    "Enid Blyton"
+   ],
+   "edition_count": 2,
+   "first_publish_year": 2005,
+   "key": "/works/OL25186838W",
+   "title": "Five on a hike together / Five have a wonderful time /Five go down to the sea"
+  },
+  {
+   "author_name": [
+    "Enid Blyton"
+   ],
+   "edition_count": 2,
+   "first_publish_year": 1991,
+   "key": "/works/OL1948628W",
+   "title": "Five Have a Wonderful Time / Five Go Down to the Sea"
+  },
+  {
+   "author_name": [
+    "Enid Blyton"
+   ],
+   "edition_count": 2,
+   "first_publish_year": 1998,
+   "key": "/works/OL39110023W",
+   "title": "Five Go down to the Sea"
+  }
+ ]
+}

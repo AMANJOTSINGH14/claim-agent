@@ -1,0 +1,55 @@
+{
+ "query": {
+  "title": "five on kirrin island again",
+  "author": "enid blyton"
+ },
+ "retrieved_at": "2026-11-19T12:12:01-0500",
+ "url": "https://openlibrary.org/search.json?title=five+on+kirrin+island+again&fields=key%2Ctitle%2Cauthor_name%2Cfirst_publish_year%2Cedition_count&limit=5&author=enid+blyton",
+ "docs": [
+  {
+   "author_name": [
+    "Enid Blyton"
+   ],
+   "edition_count": 44,
+   "first_publish_year": 1947,
+   "key": "/works/OL1948522W",
+   "title": "Five on Kirrin Island Again"
+  },
+  {
+   "author_name": [
+    "Enid Blyton"
+   ],
+   "edition_count": 2,
+   "first_publish_year": 1995,
+   "key": "/works/OL37540774W",
+   "title": "Five Go to Smuggler's Top / Five Go Off in a Caravan / Five On Kirrin Island Again"
+  },
+  {
+   "author_name": [
+    "Enid Blyton"
+   ],
+   "edition_count": 1,
+   "first_publish_year": 1967,
+   "key": "/works/OL39117510W",
+   "title": "Five on Kirrin Island Again"
+  },
+  {
+   "author_name": [
+    "Enid Blyton"
+   ],
+   "edition_count": 2,
+   "first_publish_year": 2013,
+   "key": "/works/OL44127519W",
+   "title": "Five on Kirrin Island Again"
+  },
+  {
+   "author_name": [
+    "enid blyton"
+   ],
+   "edition_count": 1,
+   "first_publish_year": 1958,
+   "key": "/works/OL43037014W",
+   "title": "five on kirrin island again"
+  }
+ ]
+}

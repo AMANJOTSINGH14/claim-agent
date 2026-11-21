@@ -1,0 +1,55 @@
+{
+ "query": {
+  "title": "five go adventuring again",
+  "author": "enid blyton"
+ },
+ "retrieved_at": "2026-11-19T12:11:47-0500",
+ "url": "https://openlibrary.org/search.json?title=five+go+adventuring+again&fields=key%2Ctitle%2Cauthor_name%2Cfirst_publish_year%2Cedition_count&limit=5&author=enid+blyton",
+ "docs": [
+  {
+   "author_name": [
+    "Enid Blyton"
+   ],
+   "edition_count": 53,
+   "first_publish_year": 1943,
+   "key": "/works/OL1948670W",
+   "title": "Five Go Adventuring Again"
+  },
+  {
+   "author_name": [
+    "Enid Blyton"
+   ],
+   "edition_count": 4,
+   "first_publish_year": 1994,
+   "key": "/works/OL1949714W",
+   "title": "Five on a treasure island / Five go adventuring again / Five run away together"
+  },
+  {
+   "author_name": [
+    "Enid Blyton"
+   ],
+   "edition_count": 3,
+   "first_publish_year": 1986,
+   "key": "/works/OL1948631W",
+   "title": "Five on a Treasure Island / Five Go Adventuring Again"
+  },
+  {
+   "author_name": [
+    "Enid Blyton"
+   ],
+   "edition_count": 1,
+   "first_publish_year": 2004,
+   "key": "/works/OL16250963W",
+   "title": "Five on a treasure island / Five go adventuring again / Five go to billycock hill"
+  },
+  {
+   "author_name": [
+    "Enid Blyton"
+   ],
+   "edition_count": 1,
+   "first_publish_year": 1978,
+   "key": "/works/OL35428686W",
+   "title": "Famous Five go adventuring again Annual"
+  }
+ ]
+}

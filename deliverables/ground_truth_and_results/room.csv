@@ -1,0 +1,7 @@
+key,value,notes
+floor_width_m,0.90,"tape: floor width at the door wall, wall to wall at floor level, operator: 90 cm (2026-11-20)"
+ceiling_height_m,2.27,"floor to ceiling (tape), operator: 227 cm"
+floor_area_m2,,only if the room is not a rectangle (sum of rectangles)
+perimeter_m,,only if the room is not a rectangle
+wall_area_m2,,optional; default = perimeter x ceiling height (openings not subtracted)
+walls_shown_width_m,0.95,"tape: width of the door wall, corner to corner, operator: 95 cm (2026-11-20)"

@@ -1,0 +1,19 @@
+{
+ "query": {
+  "title": "the famous five five have a wonderful time",
+  "author": "enid blyton"
+ },
+ "retrieved_at": "2026-11-19T12:12:06-0500",
+ "url": "https://openlibrary.org/search.json?title=the+famous+five+five+have+a+wonderful+time&fields=key%2Ctitle%2Cauthor_name%2Cfirst_publish_year%2Cedition_count&limit=5&author=enid+blyton",
+ "docs": [
+  {
+   "author_name": [
+    "Enid Blyton"
+   ],
+   "edition_count": 1,
+   "first_publish_year": 1959,
+   "key": "/works/OL36501983W",
+   "title": "The Famous Five Special. Five Go Off To Camp, Five Go Off In A Caravan, Five Have A Wonderful Time"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "query": {
+  "title": "the secret of the lost necklace",
+  "author": "enid blyton"
+ },
+ "retrieved_at": "2026-11-19T12:10:14-0500",
+ "url": "https://openlibrary.org/search.json?title=the+secret+of+the+lost+necklace&fields=key%2Ctitle%2Cauthor_name%2Cfirst_publish_year%2Cedition_count&limit=5&author=enid+blyton",
+ "docs": [
+  {
+   "author_name": [
+    "Enid Blyton"
+   ],
+   "edition_count": 2,
+   "first_publish_year": 2003,
+   "key": "/works/OL17376977W",
+   "title": "The Secret Of The Lost Necklace And Other Stories"
+  },
+  {
+   "author_name": [
+    "Enid Blyton"
+   ],
+   "edition_count": 1,
+   "first_publish_year": 2014,
+   "key": "/works/OL31284552W",
+   "title": "The Secret of the Lost Necklace"
+  }
+ ]
+}

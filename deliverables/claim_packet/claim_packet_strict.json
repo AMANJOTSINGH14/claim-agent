@@ -1,0 +1,491 @@
+{
+  "sweep": {
+    "id": "sw-20261120-232219-4ca088",
+    "captured_at": "2026-11-20T23:22:19-05:00",
+    "device": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6.1 Mobile/15E148 Safari/604.1",
+    "duration_s": 122.5,
+    "country": "US",
+    "currency": "USD"
+  },
+  "room": {
+    "length_m": null,
+    "width_m": 0.84,
+    "height_m": 2.3,
+    "floor_area_m2": null,
+    "wall_area_m2": null,
+    "shelved_wall_area_m2": null,
+    "scale_method": "a sheet of paper (180 x 240 mm, measured by the claimant) stuck flat on each wall; page and wall corners located in the photo, page edges refined; planar homography (no depth sensor); ceiling-edge measurements use architectural lines to constrain perspective",
+    "confidence": null
+  },
+  "books": [
+    {
+      "id": "pb-0001",
+      "shelf": "region-1/row-1",
+      "position": 6,
+      "frame_ref": "frames/fr-0004.jpg",
+      "status": "identified",
+      "title": "The Hiding Place",
+      "author": "Corrie ten Boom, Elizabeth Sherrill, John Sherrill, John Scherrill, Jill De Haan, Daniel Strange",
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": 15.7,
+      "spine_thickness_cm": 1.3,
+      "id_confidence": 1.0,
+      "replacement_cost": {
+        "amount": 9.99,
+        "source": "Barnes & Noble",
+        "url": "https://www.barnesandnoble.com/w/the-hiding-place-corrie-ten-boom/1137831747?ean=9780553256697",
+        "retrieved_at": "2026-11-20T15:08:07-0500",
+        "converted": false
+      },
+      "used_value": null
+    },
+    {
+      "id": "pb-0002",
+      "shelf": "region-1/row-1",
+      "position": 7,
+      "frame_ref": "frames/fr-0001.jpg",
+      "status": "identified",
+      "title": "Holy Bible",
+      "author": "KJV",
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": 16.1,
+      "spine_thickness_cm": 4.6,
+      "id_confidence": 1.0,
+      "replacement_cost": null,
+      "used_value": null
+    },
+    {
+      "id": "pb-0003",
+      "shelf": "region-1/row-1",
+      "position": 5,
+      "frame_ref": "frames/fr-0003.jpg",
+      "status": "identified",
+      "title": "The Ikigai Journey",
+      "author": "Héctor García, Francesc Miralles",
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": 19.6,
+      "spine_thickness_cm": 1.8,
+      "id_confidence": 1.0,
+      "replacement_cost": {
+        "amount": 15.99,
+        "source": "Barnes & Noble",
+        "url": "https://www.barnesandnoble.com/w/the-ikigai-journey-hector-garcia/1135161120?ean=9784805315996",
+        "retrieved_at": "2026-11-20T15:08:08-0500",
+        "converted": false
+      },
+      "used_value": null
+    },
+    {
+      "id": "pb-0004",
+      "shelf": "region-1/row-1",
+      "position": 3,
+      "frame_ref": "frames/fr-0004.jpg",
+      "status": "identified",
+      "title": "No God but one",
+      "author": "Nabeel Qureshi",
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": 20.7,
+      "spine_thickness_cm": 1.6,
+      "id_confidence": 1.0,
+      "replacement_cost": {
+        "amount": 22.99,
+        "source": "Barnes & Noble",
+        "url": "https://www.barnesandnoble.com/w/no-god-but-one-nabeel-qureshi/1122965060?ean=9780310522553",
+        "retrieved_at": "2026-11-20T15:08:08-0500",
+        "converted": false
+      },
+      "used_value": null
+    },
+    {
+      "id": "pb-0005",
+      "shelf": "region-1/row-1",
+      "position": 4,
+      "frame_ref": "frames/fr-0001.jpg",
+      "status": "identified",
+      "title": "With",
+      "author": "Skye Jethani",
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": 20.8,
+      "spine_thickness_cm": 1.4,
+      "id_confidence": 1.0,
+      "replacement_cost": {
+        "amount": 19.99,
+        "source": "Barnes & Noble",
+        "url": "https://www.barnesandnoble.com/w/with-skye-jethani/1102583538?ean=9781595553799",
+        "retrieved_at": "2026-11-20T15:08:08-0500",
+        "converted": false
+      },
+      "used_value": null
+    },
+    {
+      "id": "pb-0006",
+      "shelf": "region-1/row-1",
+      "position": 8,
+      "frame_ref": "frames/fr-0007.jpg",
+      "status": "identified",
+      "title": "Every Man's Bible",
+      "author": "Dean Merrill, Stephen Arterburn",
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": 21.0,
+      "spine_thickness_cm": 3.5,
+      "id_confidence": 1.0,
+      "replacement_cost": {
+        "amount": 59.99,
+        "source": "Barnes & Noble",
+        "url": "https://www.barnesandnoble.com/w/every-mans-bible-nlt-new-living-translation/1148105595?ean=9781496466341",
+        "retrieved_at": "2026-11-20T15:08:52-0500",
+        "converted": false
+      },
+      "used_value": null
+    },
+    {
+      "id": "pb-0007",
+      "shelf": "region-1/row-1",
+      "position": 1,
+      "frame_ref": "frames/fr-0004.jpg",
+      "status": "unidentified",
+      "title": null,
+      "author": null,
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": 19.8,
+      "spine_thickness_cm": 0.8,
+      "id_confidence": null,
+      "replacement_cost": null,
+      "used_value": null
+    },
+    {
+      "id": "pb-0008",
+      "shelf": "region-1/row-1",
+      "position": 2,
+      "frame_ref": "frames/fr-0003.jpg",
+      "status": "identified",
+      "title": "Disciplines of a godly man",
+      "author": "R. Kent Hughes",
+      "edition": null,
+      "isbn": null,
+      "spine_height_cm": 22.9,
+      "spine_thickness_cm": 2.0,
+      "id_confidence": 1.0,
+      "replacement_cost": {
+        "amount": 18.99,
+        "source": "Barnes & Noble",
+        "url": "https://www.barnesandnoble.com/w/disciplines-of-a-godly-man-r-kent-hughes/1116961797?ean=9781433561306",
+        "retrieved_at": "2026-11-20T15:08:12-0500",
+        "converted": false
+      },
+      "used_value": null
+    }
+  ],
+  "items": [
+    {
+      "id": "it-0001",
+      "category": "other",
+      "description": "hand holding a white card",
+      "brand_model": null,
+      "frame_ref": "frames/fr-0003.jpg",
+      "dimensions_cm": null,
+      "status": "needs_appraisal",
+      "replacement_cost": null,
+      "confidence": 0.95
+    },
+    {
+      "id": "it-0002",
+      "category": "shelving",
+      "description": "white shelf unit",
+      "brand_model": null,
+      "frame_ref": "frames/fr-0007.jpg",
+      "dimensions_cm": {
+        "w": 31.3,
+        "h": 50.6,
+        "d": null
+      },
+      "status": "range",
+      "replacement_cost": {
+        "low": 49.99,
+        "high": 79.99,
+        "source": "IKEA (comparable new items)",
+        "url": "https://www.ikea.com/us/en/p/kallax-shelf-unit-white-20631639/",
+        "retrieved_at": "2026-11-19T19:59:08-0500"
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "it-0003",
+      "category": "other",
+      "description": "blue marker pen",
+      "brand_model": null,
+      "frame_ref": "frames/fr-0008.jpg",
+      "dimensions_cm": null,
+      "status": "needs_appraisal",
+      "replacement_cost": null,
+      "confidence": 0.95
+    },
+    {
+      "id": "it-0004",
+      "category": "other",
+      "description": "large white body wash bottle",
+      "brand_model": null,
+      "frame_ref": "frames/fr-0008.jpg",
+      "dimensions_cm": null,
+      "status": "needs_appraisal",
+      "replacement_cost": null,
+      "confidence": 0.95
+    },
+    {
+      "id": "it-0005",
+      "category": "electronics",
+      "description": "black smartphone",
+      "brand_model": null,
+      "frame_ref": "frames/fr-0008.jpg",
+      "dimensions_cm": null,
+      "status": "needs_appraisal",
+      "replacement_cost": null,
+      "confidence": 0.95
+    },
+    {
+      "id": "it-0006",
+      "category": "electronics",
+      "description": "black over-ear headphones",
+      "brand_model": null,
+      "frame_ref": "frames/fr-0008.jpg",
+      "dimensions_cm": null,
+      "status": "needs_appraisal",
+      "replacement_cost": null,
+      "confidence": 0.95
+    },
+    {
+      "id": "it-0007",
+      "category": "other",
+      "description": "brown leather wallet",
+      "brand_model": null,
+      "frame_ref": "frames/fr-0008.jpg",
+      "dimensions_cm": null,
+      "status": "needs_appraisal",
+      "replacement_cost": null,
+      "confidence": 0.95
+    },
+    {
+      "id": "it-0008",
+      "category": "other",
+      "description": "tube of lotion",
+      "brand_model": null,
+      "frame_ref": "frames/fr-0010.jpg",
+      "dimensions_cm": null,
+      "status": "needs_appraisal",
+      "replacement_cost": null,
+      "confidence": 0.95
+    },
+    {
+      "id": "it-0009",
+      "category": "furniture",
+      "description": "black folding chair",
+      "brand_model": null,
+      "frame_ref": "frames/fr-0012.jpg",
+      "dimensions_cm": null,
+      "status": "range",
+      "replacement_cost": {
+        "low": 50.0,
+        "high": 125.0,
+        "source": "IKEA (comparable new items)",
+        "url": "https://www.ikea.com/us/en/p/vihals-chair-green-tibbleby-gray-green-90595124/",
+        "retrieved_at": "2026-11-19T19:27:52-0500"
+      },
+      "confidence": 0.98
+    },
+    {
+      "id": "it-0010",
+      "category": "electronics",
+      "description": "black laptop",
+      "brand_model": "HP Pavilion",
+      "frame_ref": "frames/fr-0012.jpg",
+      "dimensions_cm": null,
+      "status": "needs_appraisal",
+      "replacement_cost": null,
+      "confidence": 0.99
+    },
+    {
+      "id": "it-0011",
+      "category": "lamp",
+      "description": "cylindrical table lamp",
+      "brand_model": null,
+      "frame_ref": "frames/fr-0012.jpg",
+      "dimensions_cm": null,
+      "status": "range",
+      "replacement_cost": {
+        "low": 22.99,
+        "high": 79.99,
+        "source": "IKEA (comparable new items)",
+        "url": "https://www.ikea.com/us/en/p/lersta-floor-reading-lamp-aluminum-chrome-effect-20110903/",
+        "retrieved_at": "2026-11-19T19:28:08-0500"
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "it-0012",
+      "category": "appliance",
+      "description": "air conditioner unit",
+      "brand_model": null,
+      "frame_ref": "frames/fr-0012.jpg",
+      "dimensions_cm": null,
+      "status": "needs_appraisal",
+      "replacement_cost": null,
+      "confidence": 0.95
+    },
+    {
+      "id": "it-0013",
+      "category": "other",
+      "description": "cardboard box",
+      "brand_model": null,
+      "frame_ref": "frames/fr-0012.jpg",
+      "dimensions_cm": null,
+      "status": "needs_appraisal",
+      "replacement_cost": null,
+      "confidence": 0.92
+    },
+    {
+      "id": "it-0014",
+      "category": "other",
+      "description": "laundry detergent bottle",
+      "brand_model": null,
+      "frame_ref": "frames/fr-0012.jpg",
+      "dimensions_cm": null,
+      "status": "needs_appraisal",
+      "replacement_cost": null,
+      "confidence": 0.9
+    },
+    {
+      "id": "it-0015",
+      "category": "other",
+      "description": "small cardboard box",
+      "brand_model": null,
+      "frame_ref": "frames/fr-0012.jpg",
+      "dimensions_cm": null,
+      "status": "needs_appraisal",
+      "replacement_cost": null,
+      "confidence": 0.85
+    },
+    {
+      "id": "it-0016",
+      "category": "other",
+      "description": "cardboard box",
+      "brand_model": null,
+      "frame_ref": "frames/fr-0012.jpg",
+      "dimensions_cm": null,
+      "status": "needs_appraisal",
+      "replacement_cost": null,
+      "confidence": 0.8
+    }
+  ],
+  "totals": {
+    "book_count": 8,
+    "books_identified": 7,
+    "books_unidentified": 1,
+    "shelf_run_m": 0.23,
+    "books_replacement_cost": 147.94,
+    "books_used_value": null,
+    "items_replacement_cost_low": 122.98,
+    "items_replacement_cost_high": 284.98,
+    "excluded_from_totals": 36
+  },
+  "review_queue": [
+    {
+      "ref_id": "it-0001",
+      "reason": "item needs appraisal: no comparable price source for other in US"
+    },
+    {
+      "ref_id": "it-0003",
+      "reason": "item needs appraisal: no comparable price source for other in US"
+    },
+    {
+      "ref_id": "it-0004",
+      "reason": "item needs appraisal: no comparable price source for other in US"
+    },
+    {
+      "ref_id": "it-0005",
+      "reason": "item needs appraisal: no comparable price source for electronics in US"
+    },
+    {
+      "ref_id": "it-0006",
+      "reason": "item needs appraisal: no comparable price source for electronics in US"
+    },
+    {
+      "ref_id": "it-0007",
+      "reason": "item needs appraisal: no comparable price source for other in US"
+    },
+    {
+      "ref_id": "it-0008",
+      "reason": "item needs appraisal: no comparable price source for other in US"
+    },
+    {
+      "ref_id": "it-0010",
+      "reason": "item needs appraisal: no comparable price source for electronics in US"
+    },
+    {
+      "ref_id": "it-0012",
+      "reason": "item needs appraisal: no comparable price source for appliance in US"
+    },
+    {
+      "ref_id": "it-0013",
+      "reason": "item needs appraisal: no comparable price source for other in US"
+    },
+    {
+      "ref_id": "it-0014",
+      "reason": "item needs appraisal: no comparable price source for other in US"
+    },
+    {
+      "ref_id": "it-0015",
+      "reason": "item needs appraisal: no comparable price source for other in US"
+    },
+    {
+      "ref_id": "it-0016",
+      "reason": "item needs appraisal: no comparable price source for other in US"
+    },
+    {
+      "ref_id": "pb-0001",
+      "reason": "used value: no authorised used-price source yet"
+    },
+    {
+      "ref_id": "pb-0002",
+      "reason": "replacement price: no catalogue edition with an ISBN"
+    },
+    {
+      "ref_id": "pb-0002",
+      "reason": "used value: no authorised used-price source yet"
+    },
+    {
+      "ref_id": "pb-0003",
+      "reason": "used value: no authorised used-price source yet"
+    },
+    {
+      "ref_id": "pb-0004",
+      "reason": "used value: no authorised used-price source yet"
+    },
+    {
+      "ref_id": "pb-0005",
+      "reason": "used value: no authorised used-price source yet"
+    },
+    {
+      "ref_id": "pb-0006",
+      "reason": "used value: no authorised used-price source yet"
+    },
+    {
+      "ref_id": "pb-0007",
+      "reason": "no catalogue match (best score 0.8)"
+    },
+    {
+      "ref_id": "pb-0007",
+      "reason": "no verified replacement price (not_identified)"
+    },
+    {
+      "ref_id": "pb-0008",
+      "reason": "used value: no authorised used-price source yet"
+    }
+  ]
+}
